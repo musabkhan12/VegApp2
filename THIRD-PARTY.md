@@ -1,0 +1,3 @@
+- Leaflet 1.9.4 (map), BSD-2-Clause, https://leafletjs.com
+- Baloo 2 (font), SIL Open Font License 1.1, https://github.com/EkType/Baloo2
+- Map data © OpenStreetMap contributors, ODbL. Keep the credit on the map. The free map server is for light use; for heavy traffic use a paid map provider.

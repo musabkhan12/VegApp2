@@ -1,0 +1,18 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      TRUST_PROXY: "1"
+      PORT: "3000"
+    volumes: ["shop-data:/app/data"]
+  web: # gives the site free HTTPS automatically
+    image: caddy:2-alpine
+    restart: unless-stopped
+    command: caddy reverse-proxy --from ${DOMAIN} --to app:3000
+    ports: ["80:80", "443:443"]
+    volumes: ["caddy-data:/data"]
+volumes:
+  shop-data:
+  caddy-data:
