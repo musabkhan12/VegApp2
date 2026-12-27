@@ -1,0 +1,2116 @@
+# English | Hindi | Marathi. See build.js.
+# units and small words
+{} g|{} ग्राम|{} ग्रॅम
+{} kg|{} किलो|{} किलो
+{} piece|{} नग|{} नग
+{} pieces|{} नग|{} नग
+{} bunch|{} जुड़ी|{} जुडी
+{} pc|{} नग|{} नग
+kg|किलो|किलो
+g|ग्राम|ग्रॅम
+piece|नग|नग
+bunch|जुड़ी|जुडी
+{} item|{} चीज़|{} वस्तू
+{} items|{} चीज़ें|{} वस्तू
+{} pack|{} पैक|{} पॅक
+{} order|{} ऑर्डर|{} ऑर्डर
+{} orders|{} ऑर्डर|{} ऑर्डर
+{} home|{} घर|{} घर
+{} homes|{} घर|{} घरे
+{} kinds|{} तरह|{} प्रकार
+{} days|{} दिन|{} दिवस
+{} day|{} दिन|{} दिवस
+{} people|{} लोग|{} जण
+{} stars|{} स्टार|{} स्टार
+{} rating|{} रेटिंग|{} रेटिंग
+{} ratings|{} रेटिंग|{} रेटिंग
+{} m|{} मी|{} मी
+{} dish|{} डिश|{} पदार्थ
+{} dishes|{} डिश|{} पदार्थ
+{} hour|{} घंटा|{} तास
+{} person|{} व्यक्ति|{} व्यक्ती
+today|आज|आज
+tomorrow|कल|उद्या
+on {}|{} को|{} रोजी
+or|या|किंवा
+each|हर एक|प्रत्येकी
+off|छूट|सूट
+Winter|सर्दी|हिवाळा
+Summer|गर्मी|उन्हाळा
+Rain|बारिश|पावसाळा
+Rainy season|बारिश|पावसाळा
+January|जनवरी|जानेवारी
+February|फ़रवरी|फेब्रुवारी
+March|मार्च|मार्च
+April|अप्रैल|एप्रिल
+May|मई|मे
+June|जून|जून
+July|जुलाई|जुलै
+August|अगस्त|ऑगस्ट
+September|सितंबर|सप्टेंबर
+October|अक्टूबर|ऑक्टोबर
+November|नवंबर|नोव्हेंबर
+December|दिसंबर|डिसेंबर
+# kinds of items
+Sabzi|सब्ज़ी|भाजी
+Patta|पत्ते वाली|पालेभाजी
+Masala|तड़का|मसाला
+Fruits|फल|फळे
+All items|सब चीज़ें|सर्व वस्तू
+# local names in English letters
+Tamatar|टमाटर|टोमॅटो
+Pyaaz|प्याज़|कांदा
+Aloo|आलू|बटाटा
+Gajar|गाजर|गाजर
+Baingan|बैंगन|वांगी
+Kheera|खीरा|काकडी
+Shimla Mirch|शिमला मिर्च|ढोबळी मिरची
+Matar|मटर|वाटाणा
+Makai|मकई|मका
+Palak|पालक|पालक
+Dhaniya|धनिया|कोथिंबीर
+Lehsun|लहसुन|लसूण
+Adrak|अदरक|आले
+Hari Mirch|हरी मिर्च|हिरवी मिरची
+Nimbu|नींबू|लिंबू
+Bhindi|भिंडी|भेंडी
+Patta Gobhi|पत्ता गोभी|कोबी
+Chukandar|चुकंदर|बीट
+Khumb|मशरूम|मशरूम
+Kela|केला|केळी
+Seb|सेब|सफरचंद
+Aam|आम|आंबा
+Anaar|अनार|डाळिंब
+Amrood|अमरूद|पेरू
+Papita|पपीता|पपई
+Tarbooz|तरबूज़|कलिंगड
+# language chooser
+Language|भाषा|भाषा
+Choose your language|अपनी भाषा चुनें|तुमची भाषा निवडा
+You can change it any time in My account.|इसे कभी भी मेरा खाता में बदल सकते हैं।|हे कधीही माझे खाते मध्ये बदलता येईल.
+# Hinglish titles for people who read English
+en:Hafte ki tokri|Weekly basket
+en:Taazi sabzi, seedha ghar tak|Fresh vegetables, straight to your door
+en:Aaj kya banega?|What is cooking today?
+en:Poori recipe, poori sabzi|The whole recipe, with all its vegetables
+en:Aaj ka bhaav|Today's prices
+en:Bhaav check|Compare prices
+en:Open Bhaav check|Open the price comparison
+en:Nanded ki har gali tak|To every lane of Nanded
+en:Rasoi|Recipes
+en:Mera hisaab|My spending
+en:Meri Rasoi|My kitchen
+en:Sabzi gyan|Know your vegetables
+en:Aaj kya banayein?|What to cook today?
+en:Khana taiyaar!|Dinner is ready!
+en:Is hafte ka menu|This week's menu
+en:Aaj ka panna|Today's page
+en:Sabzi ki parchi|Your list
+en:Likho, paste karo ya bolo|Write, paste or speak
+en:Bolo|Speak
+en:Budget ki tokri|Budget basket
+en:Itne paise mein|For this much money
+en:Roz ka khana|Everyday cooking
+en:Bachat ka Gullak|Your savings box
+en:Sabzi ek, bill do|One basket, two bills
+en:Aaj ki mandi|Today at the market
+en:Padosi ke saath mangao, sabki delivery free|Order with neighbours, free delivery for all
+en:Parchi do, basket lo|Give a list, get a basket
+en:Parchi do, sabzi lo|Give a list, get your vegetables
+en:Budget aap tay karo|You set the budget
+en:Bhaav pehle, order baad mein|Prices first, then order
+en:Kharab nikle to batao|Not fresh? Tell us
+en:Sabzi yahin se kyun?|Why buy here?
+en:Teen tarike, ek sabzi|Three ways to buy
+en:Bazaar jaane mein kitna lagta hai?|What does a trip to the market cost?
+en:Aur fayde|More good reasons
+en:{} mein sabzi|Vegetables in {}
+en:{} mein tokri|A basket for {}
+en:{} ke upar delivery free|Free delivery above {}
+en:{} kya banayein?|What to cook {}?
+en:Sun rahe hain, tap to stop|Listening, tap to stop
+en:Yahan|Here
+en:kam|less
+en:Kal|Tomorrow
+en:Aaj|Today
+en:Aap|You
+en:Next tokri: {}|Next basket: {}
+en:Gullak|Savings
+Log in or create an account|लॉग इन करें या खाता बनाएँ|लॉग इन करा किंवा खाते उघडा
+Send me a code|मुझे कोड भेजें|मला कोड पाठवा
+Use a password instead|पासवर्ड से लॉग इन करें|पासवर्डने लॉग इन करा
+Log in with a code|कोड से लॉग इन करें|कोडने लॉग इन करा
+Enter the 6 digit code|6 अंक का कोड लिखें|6 अंकी कोड लिहा
+6 digit code|6 अंक का कोड|6 अंकी कोड
+Test mode: the code is in the black server window, not in an SMS.|टेस्ट मोड: कोड SMS में नहीं, काली सर्वर विंडो में है।|टेस्ट मोड: कोड SMS मध्ये नाही, काळ्या सर्व्हर विंडोमध्ये आहे.
+Sent by SMS to {}|{} पर SMS भेजा है|{} वर SMS पाठवला आहे
+Change number|नंबर बदलें|नंबर बदला
+New code in {} seconds|नया कोड {} सेकंड में|नवीन कोड {} सेकंदांत
+Send a new code|नया कोड भेजें|नवीन कोड पाठवा
+Add a password|पासवर्ड जोड़ें|पासवर्ड टाका
+The code could not be sent. Try again, or log in with your password.|कोड नहीं भेजा जा सका। फिर कोशिश करें, या पासवर्ड से लॉग इन करें।|कोड पाठवता आला नाही. पुन्हा प्रयत्न करा, किंवा पासवर्डने लॉग इन करा.
+Login by code is not available. Use your password.|कोड से लॉग इन उपलब्ध नहीं है। पासवर्ड इस्तेमाल करें।|कोडने लॉग इन उपलब्ध नाही. पासवर्ड वापरा.
+Please wait half a minute before asking for a new code.|नया कोड माँगने से पहले आधा मिनट रुकें।|नवीन कोड मागण्याआधी अर्धा मिनिट थांबा.
+This code is too old. Ask for a new one.|यह कोड पुराना हो गया। नया माँगें।|हा कोड जुना झाला. नवीन मागा.
+Too many wrong codes. Ask for a new one.|बहुत बार ग़लत कोड डाला। नया माँगें।|खूप वेळा चुकीचा कोड टाकला. नवीन मागा.
+Wrong code. Please check it again.|ग़लत कोड। एक बार फिर देखें।|चुकीचा कोड. पुन्हा तपासा.
+Guess the price|दाम बताओ|भाव ओळखा
+What does it cost here today?|आज यहाँ इसका दाम क्या है?|आज इथे याचा भाव काय आहे?
+Right! You know your sabzi.|सही! आपको सब्ज़ी की पहचान है।|बरोबर! तुम्हाला भाजीची चांगली ओळख आहे.
+Close! Today it is {}.|क़रीब थे! आज दाम {} है।|जवळ होतात! आज भाव {} आहे.
+{} in a row|लगातार {}|सलग {}
+above {}, once per customer|{} से ऊपर, एक ग्राहक को एक बार|{} च्या वर, एका ग्राहकाला एकदा
+on {}|{} को|{} रोजी
+On {}. {}|{} को। {}|{} रोजी. {}
+New Year's Eve is {}. Friends at home? One big pan of pav bhaji feeds everyone.|साल की आख़िरी शाम {} है। दोस्त घर आ रहे हैं? एक बड़ा तवा पाव भाजी सबके लिए काफ़ी है।|वर्षाची शेवटची संध्याकाळ {} आहे. मित्र घरी येणार? एक मोठा तवा पावभाजी सगळ्यांना पुरते.
+See all|सब देखें|सगळे पहा
+All {}|सभी {}|सर्व {}
+Local bazaar|लोकल बाज़ार|स्थानिक बाजार
+the rains|बारिश|पावसाळा
+Winter and summer|सर्दी और गर्मी|हिवाळा आणि उन्हाळा
+Summer and the rains|गर्मी और बारिश|उन्हाळा आणि पावसाळा
+Winter and the rains|सर्दी और बारिश|हिवाळा आणि पावसाळा
+Summer|गर्मी|उन्हाळा
+The rains|बारिश|पावसाळा
+Good in {}|{} में अच्छा|{} मध्ये छान
+You have {} of {}|{2} में से {1} आपके पास हैं|{2} पैकी {1} तुमच्याकडे आहेत
+Add {}|{} जोड़ें|{} घ्या
+See {}|{} देखें|{} पहा
+{} × {}|{} × {}|{} × {}
+{} × {} kg|{} × {} किलो|{} × {} किलो
+{} × {} g|{} × {} ग्राम|{} × {} ग्रॅम
+{} kg × {}|{} किलो × {}|{} किलो × {}
+{} g × {}|{} ग्राम × {}|{} ग्रॅम × {}
+{} bunch × {}|{} जुड़ी × {}|{} जुडी × {}
+{} pc × {}|{} नग × {}|{} नग × {}
+{} bunches|{} जुड़ी|{} जुड्या
+half a bunch|आधी जुड़ी|अर्धी जुडी
+half a {}|आधा {}|अर्धा {}
+per kg|हर किलो|दर किलो
+per {}|हर {}|दर {}
+{} star|{} स्टार|{} स्टार
+{} stars|{} स्टार|{} स्टार
+Not cooking on {}|{} को खाना नहीं बनाना|{} रोजी स्वयंपाक नाही
+Fresh {}|ताज़ी सब्ज़ी: {}|ताजी भाजी: {}
+{} for {}, {}|{2} के {1}, {3}|{2} चे {1}, {3}
+{} for the {} of {} items we could compare|{} (मिलाई जा सकी {3} में से {2} चीज़ों पर)|{} (तुलना करता आलेल्या {3} पैकी {2} वस्तूंवर)
+{}, for the {} of {} items we could compare|{} (मिलाई जा सकी {3} में से {2} चीज़ों पर)|{} (तुलना करता आलेल्या {3} पैकी {2} वस्तूंवर)
+{} less here, for the {} of {} items we could compare|यहाँ {1} कम ({3} में से {2} चीज़ों की तुलना)|इथे {1} कमी ({3} पैकी {2} वस्तूंची तुलना)
+Prices seen by the shop, oldest {}. Charges on {}.|ये दाम दुकान ने देखे हैं, सबसे पुराना {} का। चार्ज {} को देखे।|हे भाव दुकानाने पाहिले, सर्वात जुना {} चा. शुल्क {} रोजी पाहिले.
+{} of your budget is left. Today's prices. Delivery {} is extra.|आपके बजट में से {} बचे हैं। आज के दाम। डिलीवरी {} अलग।|तुमच्या बजेटमधले {} उरले. आजचे भाव. डिलिव्हरी {} वेगळी.
+Taazi sabzi, seedha ghar tak|ताज़ी सब्ज़ी, सीधे घर तक|ताजी भाजी, थेट घरी
+Saved from order {}|ऑर्डर {} से बचत|ऑर्डर {} मधून बचत
+{} went into your Gullak for next time.|अगली बार के लिए {} आपकी गुल्लक में गए।|पुढच्या वेळेसाठी {} तुमच्या गल्ल्यात जमा झाले.
+Your Sabzi card is full! {} went into your Gullak.|आपका सब्ज़ी कार्ड पूरा हुआ! {} आपकी गुल्लक में गए।|तुमचे भाजी कार्ड पूर्ण झाले! {} तुमच्या गल्ल्यात जमा झाले.
+Delivered. Enjoy your vegetables!|डिलीवर हो गया। ताज़ी सब्ज़ी का मज़ा लें!|डिलिव्हरी झाली. ताज्या भाजीचा आनंद घ्या!
+{} is bringing it. Follow the scooter on the map.|{} ला रहे हैं। नक्शे पर स्कूटर देखें।|{} आणत आहेत. नकाशावर स्कूटर पहा.
+It leaves for your home soon.|यह जल्द आपके घर के लिए निकलेगा।|ती लवकरच तुमच्या घराकडे निघेल.
+Delivery is free now!|अब डिलीवरी मुफ़्त है!|आता डिलिव्हरी मोफत आहे!
+{} joined your Gali order|{} आपके गली ऑर्डर में जुड़े|{} तुमच्या गल्ली ऑर्डरमध्ये आले
+{} homes are ordering together. Your new total is on the order page.|{} घर साथ ऑर्डर कर रहे हैं। नया टोटल ऑर्डर पेज पर है।|{} घरे एकत्र ऑर्डर करत आहेत. नवीन एकूण रक्कम ऑर्डर पानावर आहे.
+{} homes are ordering together.|{} घर साथ ऑर्डर कर रहे हैं।|{} घरे एकत्र ऑर्डर करत आहेत.
+{} more home for free delivery.|मुफ़्त डिलीवरी के लिए {} घर और।|मोफत डिलिव्हरीसाठी अजून {} घर.
+{} more homes for free delivery.|मुफ़्त डिलीवरी के लिए {} घर और।|मोफत डिलिव्हरीसाठी अजून {} घरे.
+We got {} for order {}. We will start packing soon.|ऑर्डर {2} के {1} मिल गए। हम जल्द पैक करेंगे।|ऑर्डर {2} चे {1} मिळाले. आम्ही लवकरच पॅक करू.
+Your weekly basket is set|आपकी हफ़्ते की टोकरी तय हो गई|तुमची आठवड्याची टोपली ठरली
+The first one comes on {}. You can skip or change it until 8 PM the evening before.|पहली टोकरी {} को आएगी। एक शाम पहले 8 बजे तक छोड़ या बदल सकते हैं।|पहिली टोपली {} रोजी येईल. आदल्या संध्याकाळी 8 पर्यंत ती टाळू किंवा बदलू शकता.
+Your weekly basket comes tomorrow|आपकी हफ़्ते की टोकरी कल आएगी|तुमची आठवड्याची टोपली उद्या येईल
+About {} today. Skip or change it before 8 PM.|आज के हिसाब से क़रीब {}। रात 8 बजे से पहले छोड़ या बदल सकते हैं।|आजच्या भावाने सुमारे {}. रात्री 8 च्या आधी टाळा किंवा बदला.
+Your weekly basket is ordered|आपकी हफ़्ते की टोकरी का ऑर्डर हो गया|तुमच्या आठवड्याच्या टोपलीची ऑर्डर झाली
+Order {}, {}, for {}.|ऑर्डर {}, {}, {} के लिए।|ऑर्डर {}, {}, {} साठी.
+Not available this time: {}.|इस बार नहीं मिला: {}।|या वेळी उपलब्ध नाही: {}.
+No weekly basket on {}|{} को हफ़्ते की टोकरी नहीं|{} रोजी आठवड्याची टोपली नाही
+We are sorry: {}. The next one comes on {}.|माफ़ कीजिए: {}। अगली {} को आएगी।|क्षमस्व: {}. पुढची {} रोजी येईल.
+Your weekly basket is on again|आपकी हफ़्ते की टोकरी फिर शुरू हो गई|तुमची आठवड्याची टोपली पुन्हा सुरू झाली
+The next one comes on {}.|अगली {} को आएगी।|पुढची {} रोजी येईल.
+The shop paused your weekly basket|दुकान ने आपकी हफ़्ते की टोकरी रोकी है|दुकानाने तुमची आठवड्याची टोपली थांबवली आहे
+The shop stopped your weekly basket|दुकान ने आपकी हफ़्ते की टोकरी बंद की है|दुकानाने तुमची आठवड्याची टोपली बंद केली आहे
+Please message the shop if you have a question.|कोई सवाल हो तो दुकान को मैसेज करें।|काही प्रश्न असेल तर दुकानाला मेसेज करा.
+Order {}, {}. Pay the rider on delivery.|ऑर्डर {}, {}। डिलीवरी पर राइडर को पैसे दें।|ऑर्डर {}, {}. डिलिव्हरीच्या वेळी रायडरला पैसे द्या.
+Refund of {} sent|{} वापस भेजे गए|{} परत पाठवले
+Your bank can take a few days to show it.|बैंक में दिखने में कुछ दिन लग सकते हैं।|बँकेत दिसायला काही दिवस लागू शकतात.
+Your order is cancelled|आपका ऑर्डर रद्द हो गया|तुमची ऑर्डर रद्द झाली
+Your order was cancelled by the shop|दुकान ने आपका ऑर्डर रद्द किया|दुकानाने तुमची ऑर्डर रद्द केली
+Your refund of {} is being arranged.|आपके {} वापस करने का काम चल रहा है।|तुमचे {} परत करण्याचे काम सुरू आहे.
+Nothing has to be paid.|कुछ देना नहीं है।|काहीही द्यायचे नाही.
+Your rider is almost there|राइडर बस पहुँचने वाले हैं|रायडर पोहोचतच आहेत
+Keep your 4 digit code ready.|अपना 4 अंक का कोड तैयार रखें।|तुमचा 4 अंकी कोड तयार ठेवा.
+Tell us how it was. It takes ten seconds.|बताइए कैसा लगा। दस सेकंड लगेंगे।|कसे वाटले ते सांगा. दहा सेकंद लागतील.
+{} added to your Gullak|{} आपकी गुल्लक में जोड़े गए|{} तुमच्या गल्ल्यात जमा केले
+Fresh ones are coming with your next order|अगले ऑर्डर के साथ ताज़ी सब्ज़ी आएगी|पुढच्या ऑर्डरसोबत ताजी भाजी येईल
+We looked at your report|हमने आपकी शिकायत देखी|आम्ही तुमची तक्रार पाहिली
+Sorry about that. Use it on your next order.|इसके लिए माफ़ी। अगले ऑर्डर में इस्तेमाल करें।|त्याबद्दल क्षमस्व. पुढच्या ऑर्डरमध्ये वापरा.
+Sorry about that. We have noted it for your next order.|इसके लिए माफ़ी। अगले ऑर्डर के लिए लिख लिया है।|त्याबद्दल क्षमस्व. पुढच्या ऑर्डरसाठी नोंद केली आहे.
+Please message the shop so we can talk about it.|दुकान को मैसेज करें, ताकि हम बात कर सकें।|दुकानाला मेसेज करा, म्हणजे आपण बोलू.
+{} is now {}|{} अब {} में|{} आता {} ला
+It was {}. You saved this item, so we are telling you first.|पहले {} था। आपने इसे पसंद में रखा था, इसलिए सबसे पहले आपको बताया।|आधी {} होते. तुम्ही हे आवडीत ठेवले होते, म्हणून तुम्हाला आधी सांगितले.
+A May afternoon|मई की दोपहर|मे महिन्यातील दुपार
+A cold evening|ठंडी शाम|थंडीची संध्याकाळ
+Bajra bhakri with sesame|तिल वाली बाजरे की भाकरी|तीळ लावलेली बाजरीची भाकरी
+Bajra or jowar bhakri|बाजरे या ज्वार की भाकरी|बाजरी किंवा ज्वारीची भाकरी
+Butter pav, onion and lemon|मक्खन पाव, प्याज़ और नींबू|बटर पाव, कांदा आणि लिंबू
+Chai and fried chilli|चाय और तली मिर्च|चहा आणि तळलेली मिरची
+Chai and lemon|चाय और नींबू|चहा आणि लिंबू
+Chapati and dal rice|चपाती और दाल चावल|चपाती आणि वरण भात
+Chapati and dal|चपाती और दाल|चपाती आणि वरण
+Chapati or bhakri|चपाती या भाकरी|चपाती किंवा भाकरी
+Chapati or jeera rice|चपाती या जीरा राइस|चपाती किंवा जिरा राईस
+Chapati or pulao|चपाती या पुलाव|चपाती किंवा पुलाव
+Dahi or kakdi koshimbir|दही या ककड़ी की कोशिंबीर|दही किंवा काकडीची कोशिंबीर
+Every dal and rice|हर दाल और चावल|कोणतीही डाळ आणि भात
+Green chutney|हरी चटनी|हिरवी चटणी
+Hot rice and papad|गरम चावल और पापड़|गरम भात आणि पापड
+Iftar, upvas or a hot afternoon|इफ़्तार, उपवास या गर्म दोपहर|इफ्तार, उपवास किंवा उन्हाळी दुपार
+Jowar bhakri|ज्वार की भाकरी|ज्वारीची भाकरी
+Kakdi koshimbir|ककड़ी की कोशिंबीर|काकडीची कोशिंबीर
+Pulao, khichdi or any thali|पुलाव, खिचड़ी या कोई भी थाली|पुलाव, खिचडी किंवा कोणतीही थाळी
+Rajgira puri or bhagar|राजगिरा पूरी या भगर|राजगिरा पुरी किंवा भगर
+Shukla|शुक्ल|शुक्ल
+Krishna|कृष्ण|कृष्ण
+Shukla Pratipada|शुक्ल प्रतिपदा|शुक्ल प्रतिपदा
+Krishna Pratipada|कृष्ण प्रतिपदा|कृष्ण प्रतिपदा
+Shukla Dwitiya|शुक्ल द्वितीया|शुक्ल द्वितीया
+Krishna Dwitiya|कृष्ण द्वितीया|कृष्ण द्वितीया
+Shukla Tritiya|शुक्ल तृतीया|शुक्ल तृतीया
+Krishna Tritiya|कृष्ण तृतीया|कृष्ण तृतीया
+Shukla Chaturthi|शुक्ल चतुर्थी|शुक्ल चतुर्थी
+Krishna Chaturthi|कृष्ण चतुर्थी|कृष्ण चतुर्थी
+Shukla Panchami|शुक्ल पंचमी|शुक्ल पंचमी
+Krishna Panchami|कृष्ण पंचमी|कृष्ण पंचमी
+Shukla Shashthi|शुक्ल षष्ठी|शुक्ल षष्ठी
+Krishna Shashthi|कृष्ण षष्ठी|कृष्ण षष्ठी
+Shukla Saptami|शुक्ल सप्तमी|शुक्ल सप्तमी
+Krishna Saptami|कृष्ण सप्तमी|कृष्ण सप्तमी
+Shukla Ashtami|शुक्ल अष्टमी|शुक्ल अष्टमी
+Krishna Ashtami|कृष्ण अष्टमी|कृष्ण अष्टमी
+Shukla Navami|शुक्ल नवमी|शुक्ल नवमी
+Krishna Navami|कृष्ण नवमी|कृष्ण नवमी
+Shukla Dashami|शुक्ल दशमी|शुक्ल दशमी
+Krishna Dashami|कृष्ण दशमी|कृष्ण दशमी
+Shukla Ekadashi|शुक्ल एकादशी|शुक्ल एकादशी
+Krishna Ekadashi|कृष्ण एकादशी|कृष्ण एकादशी
+Shukla Dwadashi|शुक्ल द्वादशी|शुक्ल द्वादशी
+Krishna Dwadashi|कृष्ण द्वादशी|कृष्ण द्वादशी
+Shukla Trayodashi|शुक्ल त्रयोदशी|शुक्ल त्रयोदशी
+Krishna Trayodashi|कृष्ण त्रयोदशी|कृष्ण त्रयोदशी
+Shukla Chaturdashi|शुक्ल चतुर्दशी|शुक्ल चतुर्दशी
+Krishna Chaturdashi|कृष्ण चतुर्दशी|कृष्ण चतुर्दशी
+Shukla Purnima|शुक्ल पूर्णिमा|शुक्ल पौर्णिमा
+Krishna Purnima|कृष्ण पूर्णिमा|कृष्ण पौर्णिमा
+Shukla Amavasya|शुक्ल अमावस्या|शुक्ल अमावास्या
+Krishna Amavasya|कृष्ण अमावस्या|कृष्ण अमावास्या
+Add {}, {}|{} जोड़ें, {}|{} घ्या, {}
+{} for {}, {}|{2} के {1}, {3}|{2} चे {1}, {3}
+On {}.|{} को।|{} रोजी.
+Order {}, {} at {}|ऑर्डर {}, {} को {}|ऑर्डर {}, {} रोजी {}
+Prices looked up by the shop, the oldest on {}. Charges on {}. Other apps change by area and hour, and quality can differ.|ये दाम दुकान ने देखे हैं, सबसे पुराना {} को। चार्ज {} को देखे। दूसरी ऐप में दाम इलाके और समय से बदलते हैं, और क्वालिटी अलग हो सकती है।|हे भाव दुकानाने पाहिले आहेत, सर्वात जुना {} रोजी. शुल्क {} रोजी पाहिले. इतर अ‍ॅपमध्ये भाव परिसर आणि वेळेनुसार बदलतात, आणि दर्जा वेगळा असू शकतो.
+Fruits for the week, {} of {}|हफ़्ते भर के फल, {2} में से {1}|आठवड्याची फळे, {2} पैकी {1}
+Taazi sabzi, seedha ghar tak, {} of {}|ताज़ी सब्ज़ी, सीधे घर तक, {2} में से {1}|ताजी भाजी, थेट घरी, {2} पैकी {1}
+You|आप|तुम्ही
+Rider login|राइडर लॉग इन|रायडर लॉग इन
+6 digit PIN|6 अंक का पिन|6 अंकी पिन
+Hello {}|नमस्ते {}|नमस्कार {}
+{} delivery to do|{} डिलीवरी बाक़ी|{} डिलिव्हरी बाकी
+{} deliveries to do|{} डिलीवरी बाक़ी|{} डिलिव्हरी बाकी
+You are free right now|अभी कोई डिलीवरी नहीं|सध्या कोणतीही डिलिव्हरी नाही
+To deliver|देना है|द्यायचे
+Done today|आज हो गए|आज झाले
+Cash with you|आपके पास नक़द|तुमच्याकडे रोख
+Get an alert for each new delivery|हर नई डिलीवरी की सूचना पाएँ|प्रत्येक नवीन डिलिव्हरीची सूचना मिळवा
+Even when the phone is locked.|फ़ोन लॉक हो तब भी।|फोन लॉक असला तरी.
+Keep this screen open while riding, so the customer can see you on the map.|चलाते समय यह स्क्रीन खुली रखें, ताकि ग्राहक आपको नक्शे पर देख सकें।|गाडी चालवताना ही स्क्रीन उघडी ठेवा, म्हणजे ग्राहकाला तुम्ही नकाशावर दिसाल.
+No deliveries yet|अभी कोई डिलीवरी नहीं|अजून डिलिव्हरी नाही
+New ones appear here by themselves.|नई डिलीवरी यहाँ अपने आप आएगी।|नवीन डिलिव्हरी इथे आपोआप येईल.
+Take {}|{} लें|{} घ्या
+{} items in the bag|थैले में {} चीज़ें|पिशवीत {} वस्तू
+Directions|रास्ता देखें|रस्ता पहा
+Call|फ़ोन करें|फोन करा
+Deliver|डिलीवर करें|डिलिव्हर करा
+Can't deliver?|नहीं दे पा रहे?|देता येत नाही?
+I have taken|मैंने ले लिए|मी घेतले
+Already paid online. Do not take money.|ऑनलाइन पेमेंट हो चुका है। पैसे न लें।|ऑनलाइन पैसे भरले आहेत. पैसे घेऊ नका.
+Customer's 4 digit code|ग्राहक का 4 अंक का कोड|ग्राहकाचा 4 अंकी कोड
+Delivered. Well done!|डिलीवर हो गया। शाबाश!|डिलिव्हरी झाली. शाब्बास!
+What is the problem?|क्या दिक़्क़त है?|काय अडचण आहे?
+The shop is told at once. The order stays with you until they decide.|दुकान को तुरंत पता चलता है। फ़ैसले तक ऑर्डर आपके पास रहेगा।|दुकानाला लगेच कळते. निर्णय होईपर्यंत ऑर्डर तुमच्याकडेच राहील.
+Customer does not answer|ग्राहक फ़ोन नहीं उठा रहे|ग्राहक फोन उचलत नाही
+Address not found|पता नहीं मिला|पत्ता सापडला नाही
+Customer refused the order|ग्राहक ने ऑर्डर लेने से मना किया|ग्राहकाने ऑर्डर नाकारली
+Vehicle problem|गाड़ी में ख़राबी|गाडीत बिघाड
+The shop has been told|दुकान को बता दिया|दुकानाला कळवले
+You told the shop: {}|आपने दुकान को बताया: {}|तुम्ही दुकानाला सांगितले: {}
+You have a new delivery|आपके लिए नई डिलीवरी आई है|तुमच्यासाठी नवीन डिलिव्हरी आली आहे
+Turn on location so customers can see you coming|लोकेशन चालू करें, ताकि ग्राहक आपको आते देख सकें|लोकेशन चालू करा, म्हणजे ग्राहकाला तुम्ही येताना दिसाल
+, {} km, about {} min|, {} किमी, क़रीब {} मिनट|, {} किमी, सुमारे {} मिनिटे
+Could not open|नहीं खुला|उघडले नाही
+Wrong number or PIN|नंबर या पिन ग़लत है|नंबर किंवा पिन चुकीचा आहे
+Home|होम|होम
+Only {} packs of {} left today|आज {2} के सिर्फ़ {1} पैक बचे हैं|आज {2} चे फक्त {1} पॅक उरले आहेत
+{} removed|{} हटाया|{} काढले
+Undo|वापस लाएँ|परत आणा
+Sold out|ख़त्म हो गया|संपले
+Remove one {}|एक {} कम करें|एक {} कमी करा
+Add one {}|एक {} और जोड़ें|आणखी एक {} घ्या
+Add {}|{} जोड़ें|{} घ्या
+Add|जोड़ें|घ्या
+Save {}|{} पसंद में रखें|{} आवडीत ठेवा
+{}% off|{}% छूट|{}% सूट
+Only {} left|सिर्फ़ {} बचे|फक्त {} उरले
+See {}|{} देखें|{} पहा
+See all {}|सब {} देखें|सर्व {} पहा
+Go back|वापस जाएँ|मागे जा
+{} off|{} की छूट|{} सूट
+Shop|दुकान|दुकान
+Rasoi|रसोई|स्वयंपाकघर
+Weekly|हर हफ़्ते|दर आठवडा
+Bhaav check|भाव तुलना|भाव तुलना
+Orders|ऑर्डर|ऑर्डर
+Set address|पता डालें|पत्ता टाका
+Where should we deliver?|कहाँ पहुँचाना है?|कुठे पोहोचवायचे?
+Basket|टोकरी|टोपली
+Main|मुख्य|मुख्य
+Search sabzi|सब्ज़ी खोजें|भाजी शोधा
+Search|खोजें|शोधा
+My account|मेरा खाता|माझे खाते
+The shop is closed|दुकान बंद है|दुकान बंद आहे
+Add {} more to order|ऑर्डर के लिए {} और जोड़ें|ऑर्डरसाठी आणखी {} चे घ्या
+Choose time and pay|समय चुनें और पेमेंट करें|वेळ निवडा आणि पैसे भरा
+To pay|कुल देना है|एकूण द्यायचे
+{}, about {}|{}, लगभग {}|{}, सुमारे {}
+Your weekly basket|आपकी हफ़्ते की टोकरी|तुमची आठवड्याची टोपली
+See it {}|देखें|पहा
+{} more for free delivery|{} और लें, डिलीवरी मुफ़्त|आणखी {} चे घ्या, डिलिव्हरी मोफत
+Free delivery unlocked|डिलीवरी मुफ़्त हो गई|डिलिव्हरी मोफत झाली
+Basket {}|टोकरी {}|टोपली {}
+Daily needs|रोज़ की ज़रूरत|रोजची गरज
+Tomato|टमाटर|टोमॅटो
+Onion|प्याज़|कांदा
+Potato|आलू|बटाटा
+Green Chilli|हरी मिर्च|हिरवी मिरची
+Coriander|धनिया|कोथिंबीर
+Ginger|अदरक|आले
+Garlic|लहसुन|लसूण
+Lemon|नींबू|लिंबू
+Offers|ऑफ़र|ऑफर
+Under ₹30|₹30 से कम|₹30 पेक्षा कमी
+Salad|सलाद|सॅलड
+Cucumber|खीरा|काकडी
+Carrot|गाजर|गाजर
+Beetroot|चुकंदर|बीट
+Tadka|तड़का|फोडणी
+Juice|जूस|ज्यूस
+Pomegranate|अनार|डाळिंब
+Apple|सेब|सफरचंद
+Watermelon|तरबूज़|कलिंगड
+Mango|आम|आंबा
+Guava|अमरूद|पेरू
+See now|अभी देखें|आता पहा
+Hafte ki tokri|हफ़्ते की टोकरी|आठवड्याची टोपली
+Your sabzi for the week, on the day you choose|हफ़्ते भर की सब्ज़ी, आपके चुने हुए दिन पर|आठवड्याची भाजी, तुम्ही निवडलेल्या दिवशी
+Make my basket|मेरी टोकरी बनाएँ|माझी टोपली बनवा
+Taazi sabzi, seedha ghar tak|ताज़ी सब्ज़ी, सीधे घर तक|ताजी भाजी, थेट घरापर्यंत
+We are closed right now|अभी दुकान बंद है|सध्या दुकान बंद आहे
+Next delivery: {}|अगली डिलीवरी: {}|पुढची डिलिव्हरी: {}
+New delivery times open soon|डिलीवरी के नए समय जल्द खुलेंगे|डिलिव्हरीच्या नवीन वेळा लवकरच
+Start shopping|ख़रीदारी शुरू करें|खरेदी सुरू करा
+{}. {} for the day?|{}. इस दिन {} बनाएँ?|{}. या दिवशी {} करायचे?
+See the recipe|रेसिपी देखें|रेसिपी पहा
+Up to {}% off today|आज {}% तक की छूट|आज {}% पर्यंत सूट
+Below market price, while stock lasts|बाज़ार से कम दाम, जब तक माल है|बाजारापेक्षा कमी भाव, माल असेपर्यंत
+See offers|ऑफ़र देखें|ऑफर पहा
+Aaj kya banega?|आज क्या बनेगा?|आज काय बनवायचे?
+Pick a dish, get everything it needs|डिश चुनें, सारा सामान पाएँ|पदार्थ निवडा, लागणारे सगळे मिळवा
+Pick a dish|डिश चुनें|पदार्थ निवडा
+Fruits for the week|हफ़्ते भर के फल|आठवड्याची फळे
+{} kinds from {}|{1} तरह के, {2} से शुरू|{1} प्रकार, {2} पासून
+See fruits|फल देखें|फळे पहा
+, {} new|, {} नए|, {} नवीन
+Updates|सूचनाएँ|सूचना
+Updates{}|सूचनाएँ{}|सूचना{}
+Below market price|बाज़ार से कम दाम|बाजारापेक्षा कमी भाव
+Up to {}% off, while stock lasts|{}% तक की छूट, जब तक माल है|{}% पर्यंत सूट, माल असेपर्यंत
+Shop by category|किस्म के हिसाब से देखें|प्रकारानुसार पहा
+Is your gali on our map?|क्या आपकी गली हमारे नक्शे पर है?|तुमची गल्ली आमच्या नकाशावर आहे का?
+See if we deliver there|देखें कि हम वहाँ पहुँचाते हैं या नहीं|आम्ही तिथे पोहोचवतो का ते पहा
+{}, {} of {}|{1}, {3} में से {2}|{1}, {3} पैकी {2}
+The shop is closed right now. You can still see the prices.|अभी दुकान बंद है। दाम आप फिर भी देख सकते हैं।|सध्या दुकान बंद आहे. तरीही भाव पाहता येतील.
+Free delivery above {}|{} से ऊपर डिलीवरी मुफ़्त|{} च्या वर डिलिव्हरी मोफत
+Use {} for {} above {}|{3} से ऊपर {2} के लिए {1} लगाएँ|{3} च्या वर {2} साठी {1} वापरा
+Categories|सब किस्में|सर्व प्रकार
+All|सब|सर्व
+Next delivery|अगली डिलीवरी|पुढची डिलिव्हरी
+Opening soon|जल्द खुलेगी|लवकरच उघडेल
+Closed now|अभी बंद|सध्या बंद
+Set your delivery address|डिलीवरी का पता डालें|डिलिव्हरीचा पत्ता टाका
+Banner {}|बैनर {}|बॅनर {}
+, once per customer|, हर ग्राहक को एक बार|, प्रत्येक ग्राहकाला एकदा
+above {}{}|{} से ऊपर{}|{} च्या वर{}
+Aloo, pyaaz, tamatar and more|आलू, प्याज़, टमाटर और बहुत कुछ|बटाटा, कांदा, टोमॅटो आणि बरेच काही
+Finish your payment|अपना पेमेंट पूरा करें|तुमचे पेमेंट पूर्ण करा
+We got your order|आपका ऑर्डर मिल गया|तुमची ऑर्डर मिळाली
+Your order is packed|आपका ऑर्डर पैक हो गया|तुमची ऑर्डर पॅक झाली
+Your order is on the way|आपका ऑर्डर रास्ते में है|तुमची ऑर्डर वाटेत आहे
+Order {}, {}|ऑर्डर {}, {}|ऑर्डर {}, {}
+Buy again|फिर से ख़रीदें|पुन्हा घ्या
+Best price today|आज का सबसे अच्छा दाम|आजचा सर्वात चांगला भाव
+Most ordered|सबसे ज़्यादा मँगाया गया|सर्वात जास्त मागवलेले
+Poori recipe, poori sabzi|पूरी रेसिपी, पूरी सब्ज़ी|पूर्ण रेसिपी, पूर्ण भाजी
+Pick a dish. Get its sabzi, then cook it with us step by step.|डिश चुनें। उसकी सब्ज़ी लें, फिर हमारे साथ एक-एक कदम पकाएँ।|पदार्थ निवडा. त्याची भाजी घ्या, मग आमच्यासोबत एक-एक पायरीने बनवा.
+All dishes {}|सब डिश {}|सर्व पदार्थ {}
+Find your gali, colony and landmarks on our own map of Nanded.|नांदेड़ के हमारे नक्शे पर अपनी गली, कॉलोनी और मशहूर जगहें खोजें।|नांदेडच्या आमच्या नकाशावर तुमची गल्ली, कॉलनी आणि ओळखीची ठिकाणे शोधा.
+We deliver up to {} km from the shop. Find your gali on our own map of Nanded.|हम दुकान से {} किमी तक पहुँचाते हैं। नांदेड़ के हमारे नक्शे पर अपनी गली खोजें।|आम्ही दुकानापासून {} किमीपर्यंत पोहोचवतो. नांदेडच्या आमच्या नकाशावर तुमची गल्ली शोधा.
+WhatsApp the shop|दुकान को WhatsApp करें|दुकानाला WhatsApp करा
+Install the app|ऐप फ़ोन में लगाएँ|अ‍ॅप फोनमध्ये घ्या
+We deliver up to {} km from the shop.|हम दुकान से {} किमी तक पहुँचाते हैं।|आम्ही दुकानापासून {} किमीपर्यंत पोहोचवतो.
+Nanded by the Godavari: the fort, a temple, the gurudwara, the clock tower and a masjid|गोदावरी किनारे नांदेड़: किला, मंदिर, गुरुद्वारा, घंटाघर और मस्जिद|गोदावरीकाठचे नांदेड: किल्ला, मंदिर, गुरुद्वारा, घड्याळ मनोरा आणि मशीद
+Search "{}"|"{}" खोजें|"{}" शोधा
+Free delivery|मुफ़्त डिलीवरी|मोफत डिलिव्हरी
+above {}|{} से ऊपर|{} च्या वर
+Easy ways to order|ऑर्डर करने के आसान तरीके|ऑर्डर करण्याचे सोपे मार्ग
+Aaj ka bhaav|आज का भाव|आजचा भाव
+Nanded ki har gali tak|नांदेड़ की हर गली तक|नांदेडच्या प्रत्येक गल्लीपर्यंत
+Open the Nanded map|नांदेड़ का नक्शा खोलें|नांदेडचा नकाशा उघडा
+Fresh sabzi, ordered in a minute.|ताज़ी सब्ज़ी, एक मिनट में ऑर्डर।|ताजी भाजी, एका मिनिटात ऑर्डर.
+Help|मदद|मदत
+Track my order|मेरा ऑर्डर कहाँ है|माझी ऑर्डर कुठे आहे
+My addresses|मेरे पते|माझे पत्ते
+Weekly basket|हफ़्ते की टोकरी|आठवड्याची टोपली
+Saved items|पसंद की चीज़ें|आवडीच्या वस्तू
+Why order here|यहीं से क्यों मँगाएँ|इथूनच का मागवायचे
+Mera hisaab|मेरा हिसाब|माझा हिशोब
+Meri Rasoi|मेरी रसोई|माझे स्वयंपाकघर
+Sabzi calendar|सब्ज़ी कैलेंडर|भाजी कॅलेंडर
+Dishes and recipes|डिश और रेसिपी|पदार्थ आणि रेसिपी
+Menu for the week|हफ़्ते का मेन्यू|आठवड्याचा मेन्यू
+Sabzi gyan|सब्ज़ी ज्ञान|भाजी ज्ञान
+Nanded map|नांदेड़ का नक्शा|नांदेडचा नकाशा
+Delivery and refunds|डिलीवरी और पैसे वापसी|डिलिव्हरी आणि पैसे परत
+Give the rider your 4 digit code only after you have checked your bag.|थैली जाँचने के बाद ही राइडर को 4 अंक का कोड दें।|पिशवी तपासल्यावरच रायडरला 4 अंकी कोड द्या.
+Give the rider your 4 digit code only after you have checked your bag.{}|थैली जाँचने के बाद ही राइडर को 4 अंक का कोड दें।{}|पिशवी तपासल्यावरच रायडरला 4 अंकी कोड द्या.{}
+You get free delivery|आपकी डिलीवरी मुफ़्त है|तुमची डिलिव्हरी मोफत आहे
+Items you add show here.|आप जो जोड़ेंगे, यहाँ दिखेगा।|तुम्ही घेतलेल्या वस्तू इथे दिसतील.
+Your basket|आपकी टोकरी|तुमची टोपली
+Everything|सब कुछ|सगळे
+Lowest price|सबसे कम दाम|सर्वात कमी भाव
+Highest price|सबसे ज़्यादा दाम|सर्वात जास्त भाव
+Best rated|सबसे अच्छी रेटिंग|सर्वात चांगले रेटिंग
+Sort by|क्रम|क्रम
+Saved|पसंद|आवडते
+Nothing saved yet|अभी कुछ पसंद में नहीं है|अजून आवडीत काही नाही
+Tap the heart on any item and it waits for you here.|किसी भी चीज़ पर दिल दबाएँ, वह यहाँ मिल जाएगी।|कोणत्याही वस्तूवर हृदय दाबा, ती इथे मिळेल.
+See everything|सब कुछ देखें|सगळे पहा
+Tamatar, bhindi, fruits|टमाटर, भिंडी, फल|टोमॅटो, भेंडी, फळे
+Clear search|खोज मिटाएँ|शोध पुसा
+{} for "{}"|"{2}" के लिए {1}|"{2}" साठी {1}
+No "{}" today|आज "{}" नहीं है|आज "{}" नाही
+Check the spelling or look through everything we have.|शब्द एक बार जाँचें या हमारी सारी चीज़ें देखें।|शब्द एकदा तपासा किंवा आमच्या सगळ्या वस्तू पहा.
+Cook with it|इससे क्या बनाएँ|यापासून काय बनवाल
+Related items|मिलती-जुलती चीज़ें|संबंधित वस्तू
+You may like|आपको पसंद आ सकता है|तुम्हाला आवडेल
+Your last searches|आपकी पिछली खोज|तुमचे मागील शोध
+Clear|मिटाएँ|पुसा
+Popular searches|लोग यह खोजते हैं|लोक हे शोधतात
+Soon|जल्द|लवकरच
+{} packs|{} पैक|{} पॅक
+sold this month|इस महीने बिके|या महिन्यात विकले
+or UPI|या UPI|किंवा UPI
+Cash|नक़द|रोख
+Cash{}|नक़द{}|रोख{}
+pay {}|{} दें|{} द्या
+How to keep it|कैसे रखें|कसे साठवावे
+Goes well with|इसके साथ अच्छा लगे|यासोबत छान
+You save {}|आपकी बचत {}|तुमची बचत {}
+Close|बंद करें|बंद करा
+per {}|प्रति {}|प्रति {}
+next delivery|अगली डिलीवरी|पुढची डिलिव्हरी
+too far for us|हमारे लिए बहुत दूर|आमच्यासाठी खूप दूर
+Change {}|{} बदलें|{} बदला
+Deliver to|यहाँ पहुँचाएँ|इथे पोहोचवा
+Add a new address|नया पता जोड़ें|नवीन पत्ता टाका
+{} above {}{}|{2} से ऊपर {1}{3}|{2} च्या वर {1}{3}
+Apply|लगाएँ|लावा
+Have a code from the shop? Type it above.|दुकान से कोड मिला है? ऊपर लिखें।|दुकानाकडून कोड मिळाला? वर लिहा.
+Type a code|कोड लिखें|कोड लिहा
+Coupon code|कूपन कोड|कूपन कोड
+Coupons|कूपन|कूपन
+{} applied. You save {}|{1} लग गया। आपकी बचत {2}|{1} लागू झाले. तुमची बचत {2}
+Free|मुफ़्त|मोफत
+Coupon|कूपन|कूपन
+Coupon{}|कूपन{}|कूपन{}
+From your Gullak|आपके गुल्लक से|तुमच्या गल्ल्यातून
+You save {} on this order|इस ऑर्डर पर आपकी बचत {}|या ऑर्डरवर तुमची बचत {}
+Items|सामान|वस्तू
+Delivery|डिलीवरी|डिलिव्हरी
+Add {} more to place the order|ऑर्डर देने के लिए {} और जोड़ें|ऑर्डर देण्यासाठी आणखी {} चे घ्या
+Add {} more for free delivery|मुफ़्त डिलीवरी के लिए {} और जोड़ें|मोफत डिलिव्हरीसाठी आणखी {} चे घ्या
+Did you forget these?|ये तो नहीं भूल गए?|हे विसरलात का?
+Needs a basket of {}|{} की टोकरी चाहिए|{} ची टोपली हवी
+Use a coupon|कूपन लगाएँ|कूपन वापरा
+Remove coupon|कूपन हटाएँ|कूपन काढा
+Smallest order {}|कम से कम ऑर्डर {}|किमान ऑर्डर {}
+Free delivery {}|मुफ़्त डिलीवरी {}|मोफत डिलिव्हरी {}
+Get this every week|इसे हर हफ़्ते पाएँ|हे दर आठवड्याला मिळवा
+Make it your weekly basket|इसे अपनी हफ़्ते की टोकरी बनाएँ|ही तुमची आठवड्याची टोपली करा
+Your basket is empty|आपकी टोकरी ख़ाली है|तुमची टोपली रिकामी आहे
+Add a few vegetables and they will wait for you here.|कुछ सब्ज़ियाँ जोड़ें, वे यहाँ मिलेंगी।|काही भाज्या घ्या, त्या इथे दिसतील.
+Shri Nagar|श्री नगर|श्री नगर
+Taroda Naka|तरोडा नाका|तरोडा नाका
+Vazirabad|वज़ीराबाद|वजिराबाद
+Hazur Sahib Nanded Railway Station|हुज़ूर साहिब नांदेड़ रेलवे स्टेशन|हुजूर साहिब नांदेड रेल्वे स्थानक
+Nanded Bus Stand|नांदेड़ बस स्टैंड|नांदेड बस स्थानक
+Anand Nagar|आनंद नगर|आनंद नगर
+Bhagya Nagar|भाग्य नगर|भाग्य नगर
+near {}|{} के पास|{} जवळ
+Pin is set|पिन लग गया|पिन लावली
+Near {}|{} के पास|{} जवळ
+We deliver only in Nanded.|हम सिर्फ़ नांदेड़ में पहुँचाते हैं।|आम्ही फक्त नांदेडमध्ये पोहोचवतो.
+{} km away. We deliver up to {} km.|{} किमी दूर। हम {} किमी तक पहुँचाते हैं।|{} किमी दूर. आम्ही {} किमीपर्यंत पोहोचवतो.
+{} km from the shop. We deliver here.|दुकान से {} किमी। हम यहाँ पहुँचाते हैं।|दुकानापासून {} किमी. आम्ही इथे पोहोचवतो.
+We do not deliver here yet|हम अभी यहाँ नहीं पहुँचाते|आम्ही अजून इथे पोहोचवत नाही
+Move the pin to your gate|पिन को अपने गेट पर लाएँ|पिन तुमच्या गेटवर आणा
+Zoom in closer to your gate|अपने गेट के और पास ज़ूम करें|तुमच्या गेटच्या आणखी जवळ झूम करा
+You are outside Nanded. Search your delivery area instead.|आप नांदेड़ के बाहर हैं। अपना डिलीवरी इलाका खोजें।|तुम्ही नांदेडबाहेर आहात. तुमचा डिलिव्हरी परिसर शोधा.
+This is only roughly your place. Move the map until the pin is on your gate.|यह जगह अंदाज़े से है। नक्शा खिसकाकर पिन को अपने गेट पर लाएँ।|ही जागा अंदाजे आहे. नकाशा सरकवून पिन तुमच्या गेटवर आणा.
+Found you. Check that the pin is on your gate.|आपकी जगह मिल गई। देख लें कि पिन आपके गेट पर है।|तुमची जागा सापडली. पिन तुमच्या गेटवर आहे ना ते पहा.
+Nanded|नांदेड़|नांदेड
+Nothing found. Try your area name, or a landmark near you.|कुछ नहीं मिला। इलाके का नाम या पास की मशहूर जगह लिखें।|काही सापडले नाही. परिसराचे नाव किंवा जवळचे ठिकाण लिहा.
+Known places in Nanded|नांदेड़ की जानी-पहचानी जगहें|नांदेडमधील ओळखीची ठिकाणे
+We do not deliver at this pin. Move it to your gate.|इस पिन पर हम नहीं पहुँचाते। इसे अपने गेट पर लाएँ।|या पिनवर आम्ही पोहोचवत नाही. ती तुमच्या गेटवर आणा.
+Set the pin on your gate first|पहले पिन को अपने गेट पर लगाएँ|आधी पिन तुमच्या गेटवर लावा
+Other|अन्य|इतर
+Change address|पता बदलें|पत्ता बदला
+Checking the place|जगह देख रहे हैं|जागा पाहत आहोत
+Move the map to your home|नक्शे को अपने घर तक खिसकाएँ|नकाशा तुमच्या घरापर्यंत सरकवा
+Delete this address|यह पता हटाएँ|हा पत्ता काढा
+Search area, street or landmark|इलाका, सड़क या मशहूर जगह खोजें|परिसर, रस्ता किंवा ठिकाण शोधा
+Search in Nanded|नांदेड़ में खोजें|नांदेडमध्ये शोधा
+The rider needs your house or flat number|राइडर को आपका घर या फ़्लैट नंबर चाहिए|रायडरला तुमचा घर किंवा फ्लॅट नंबर हवा
+24/B, first floor, Sai Apartment|24/B, पहली मंज़िल, साई अपार्टमेंट|24/B, पहिला मजला, साई अपार्टमेंट
+Save as|इस नाम से रखें|या नावाने ठेवा
+Use my location|मेरी लोकेशन लें|माझे लोकेशन वापरा
+House number, floor, building|घर नंबर, मंज़िल, बिल्डिंग|घर नंबर, मजला, इमारत
+Who will take the order?|ऑर्डर कौन लेगा?|ऑर्डर कोण घेणार?
+Me|मैं|मी
+Someone else|कोई और|दुसरे कोणी
+Name|नाम|नाव
+Mobile number|मोबाइल नंबर|मोबाईल नंबर
+Mobile number{}|मोबाइल नंबर{}|मोबाईल नंबर{}
+Save address|पता सेव करें|पत्ता सेव्ह करा
+Address saved|पता सेव हो गया|पत्ता सेव्ह झाला
+Delete this address?|यह पता हटाएँ?|हा पत्ता काढायचा?
+Delete|हटाएँ|काढा
+Address deleted|पता हटा दिया|पत्ता काढला
+Call when you arrive|पहुँचकर फ़ोन करें|पोहोचल्यावर फोन करा
+Do not ring the bell|घंटी न बजाएँ|बेल वाजवू नका
+Leave with the guard|गार्ड को दे दें|गार्डकडे द्या
+Leave at the door|दरवाज़े पर रख दें|दारात ठेवा
+Add address|पता जोड़ें|पत्ता टाका
+Pay {}|{} दें|{} द्या
+Place order|ऑर्डर दें|ऑर्डर द्या
+Checkout|ऑर्डर पूरा करें|ऑर्डर पूर्ण करा
+Address|पता|पत्ता
+Time|समय|वेळ
+Payment|पेमेंट|पेमेंट
+Have an account?|खाता है?|खाते आहे?
+Log in|लॉग इन करें|लॉग इन करा
+This address is too far. We deliver up to {} km from the shop.|यह पता बहुत दूर है। हम दुकान से {} किमी तक पहुँचाते हैं।|हा पत्ता खूप दूर आहे. आम्ही दुकानापासून {} किमीपर्यंत पोहोचवतो.
+This address is more than {} m from {}. Choose a nearer one, or|यह पता {2} से {1} मी से ज़्यादा दूर है। पास वाला पता चुनें, या|हा पत्ता {2} पासून {1} मी पेक्षा जास्त दूर आहे. जवळचा निवडा, किंवा
+leave the Gali order|गली ऑर्डर छोड़ें|गल्ली ऑर्डर सोडा
+Add your delivery address|अपना डिलीवरी पता जोड़ें|तुमचा डिलिव्हरी पत्ता टाका
+Full|भर गया|भरले
+Day|दिन|दिवस
+No delivery times are open right now. Please check again later.|अभी डिलीवरी का कोई समय खुला नहीं है। थोड़ी देर बाद देखें।|सध्या डिलिव्हरीची वेळ उपलब्ध नाही. थोड्या वेळाने पहा.
+Pay now|अभी पेमेंट करें|आता पैसे भरा
+UPI, card or netbanking|UPI, कार्ड या नेटबैंकिंग|UPI, कार्ड किंवा नेटबँकिंग
+Use my Gullak|मेरा गुल्लक इस्तेमाल करें|माझा गल्ला वापरा
+{} saved|{} जमा|{} जमा
+{} goes into your Gullak when this order is delivered.|ऑर्डर पहुँचने पर {} आपके गुल्लक में आएँगे।|ऑर्डर पोहोचल्यावर {} तुमच्या गल्ल्यात येतील.
+Log in to get {} back in your Gullak.|गुल्लक में {} वापस पाने के लिए लॉग इन करें।|गल्ल्यात {} परत मिळवण्यासाठी लॉग इन करा.
+Blue gate, next to the temple|नीला गेट, मंदिर के पास|निळे गेट, मंदिराजवळ
+Delivery time|डिलीवरी का समय|डिलिव्हरीची वेळ
+Tell the rider|राइडर को बताएँ|रायडरला सांगा
+Anything else? (optional)|और कुछ कहना है? (ज़रूरी नहीं)|आणखी काही? (ऐच्छिक)
+How will you pay?|पेमेंट कैसे करेंगे?|पैसे कसे द्याल?
+Pay on delivery|डिलीवरी पर पेमेंट|डिलिव्हरीच्या वेळी पैसे
+Cash to the rider|राइडर को नक़द|रायडरला रोख
+Change|बदलें|बदला
+Order placed|ऑर्डर हो गया|ऑर्डर झाली
+We will start packing it soon.|हम जल्द पैक करना शुरू करेंगे।|आम्ही लवकरच पॅक करायला सुरुवात करू.
+The payment page did not open. Try again.|पेमेंट पेज नहीं खुला। फिर कोशिश करें।|पेमेंट पेज उघडले नाही. पुन्हा प्रयत्न करा.
+Payment received|पेमेंट मिल गया|पेमेंट मिळाले
+My orders|मेरे ऑर्डर|माझ्या ऑर्डर
+Order again|फिर से मँगाएँ|पुन्हा मागवा
+Could not load your orders|आपके ऑर्डर नहीं खुल पाए|तुमच्या ऑर्डर उघडल्या नाहीत
+Check your internet and open this page again.|इंटरनेट जाँचें और यह पेज फिर खोलें।|इंटरनेट तपासा आणि हे पेज पुन्हा उघडा.
+No orders yet|अभी कोई ऑर्डर नहीं|अजून ऑर्डर नाही
+Your orders and live tracking will show here.|आपके ऑर्डर और लाइव ट्रैकिंग यहाँ दिखेंगे।|तुमच्या ऑर्डर आणि लाइव्ह ट्रॅकिंग इथे दिसेल.
+{} not available today|{} आज उपलब्ध नहीं|{} आज उपलब्ध नाही
+Added to your basket|आपकी टोकरी में जोड़ दिया|तुमच्या टोपलीत टाकले
+Rider is at your gate|राइडर आपके गेट पर है|रायडर तुमच्या गेटवर आहे
+About {} min away|लगभग {} मिनट में|सुमारे {} मिनिटांत
+{} star{}|{} स्टार|{} स्टार
+Back to shop|दुकान पर वापस|दुकानाकडे परत
+Your order|आपका ऑर्डर|तुमची ऑर्डर
+Getting the latest…|ताज़ा जानकारी ला रहे हैं…|ताजी माहिती आणत आहोत…
+Packed and ready|पैक होकर तैयार|पॅक होऊन तयार
+On the way|रास्ते में|वाटेत
+, {} at {}|, {} को {}|, {} रोजी {}
+Received|मिला|मिळाली
+Packed|पैक|पॅक
+Delivered|पहुँच गया|पोहोचली
+Payment is not complete.|पेमेंट पूरा नहीं हुआ।|पेमेंट पूर्ण झाले नाही.
+We hold your vegetables for 20 minutes.|हम आपकी सब्ज़ी 20 मिनट तक रोककर रखेंगे।|आम्ही तुमची भाजी 20 मिनिटे राखून ठेवू.
+Pay {} now|अभी {} दें|आता {} द्या
+The shop is sending your refund of {}.|दुकान आपके {} वापस भेज रही है।|दुकान तुमचे {} परत पाठवत आहे.
+Your refund of {} is on its way to your bank.|आपके {} बैंक में वापस आ रहे हैं।|तुमचे {} बँकेत परत येत आहेत.
+{} was refunded.|{} वापस कर दिए गए।|{} परत केले.
+{} to your door|आपके दरवाज़े तक {}|तुमच्या दारापर्यंत {}
+Following your rider|राइडर के साथ-साथ|रायडरसोबत
+Live|लाइव|लाइव्ह
+Your delivery code|आपका डिलीवरी कोड|तुमचा डिलिव्हरी कोड
+Give it to the rider only after you get your bag|थैली मिलने के बाद ही राइडर को दें|पिशवी मिळाल्यावरच रायडरला द्या
+is bringing your order|आपका ऑर्डर ला रहे हैं|तुमची ऑर्डर आणत आहेत
+Call|फ़ोन करें|फोन करा
+How was your order?|ऑर्डर कैसा रहा?|ऑर्डर कशी होती?
+Tell us more (optional)|और बताएँ (ज़रूरी नहीं)|आणखी सांगा (ऐच्छिक)
+Send rating|रेटिंग भेजें|रेटिंग पाठवा
+You gave {} out of 5. Thank you!|आपने 5 में से {-1} दिए। धन्यवाद!|तुम्ही 5 पैकी {-1} दिले. धन्यवाद!
+Delivery is free for everyone|सबकी डिलीवरी मुफ़्त है|सर्वांची डिलिव्हरी मोफत आहे
+Invite neighbours and delivery gets free|पड़ोसियों को बुलाएँ, डिलीवरी मुफ़्त पाएँ|शेजाऱ्यांना बोलवा, डिलिव्हरी मोफत मिळवा
+See|देखें|पहा
+Invite|बुलाएँ|बोलवा
+Gali order: {} of {} homes|गली ऑर्डर: {2} में से {1} घर|गल्ली ऑर्डर: {2} पैकी {1} घरे
+{} dropped into your Gullak|{} आपके गुल्लक में आए|{} तुमच्या गल्ल्यात आले
+Order these again|ये फिर से मँगाएँ|हे पुन्हा मागवा
+Hello, about order|नमस्ते, ऑर्डर के बारे में|नमस्कार, ऑर्डरबद्दल
+Cancel order|ऑर्डर रद्द करें|ऑर्डर रद्द करा
+Paid|पेमेंट हो गया|पैसे भरले
+Pay the rider on delivery|डिलीवरी पर राइडर को पैसे दें|डिलिव्हरीच्या वेळी रायडरला पैसे द्या
+Order {}{}|ऑर्डर {}{}|ऑर्डर {}{}
+Print bill|बिल प्रिंट करें|बिल प्रिंट करा
+Follow rider|राइडर को देखें|रायडरला पहा
+Cancel this order?|यह ऑर्डर रद्द करें?|ही ऑर्डर रद्द करायची?
+Your money will be refunded by the shop.|दुकान आपके पैसे वापस करेगी।|दुकान तुमचे पैसे परत करेल.
+The vegetables go back to the shop.|सब्ज़ी दुकान में वापस जाएगी।|भाजी दुकानात परत जाईल.
+Thank you for rating|रेटिंग के लिए धन्यवाद|रेटिंगसाठी धन्यवाद
+Order|ऑर्डर|ऑर्डर
+Order not found|ऑर्डर नहीं मिला|ऑर्डर सापडली नाही
+Could not load this order|यह ऑर्डर नहीं खुल पाया|ही ऑर्डर उघडली नाही
+Know when your order moves|ऑर्डर की हर ख़बर पाएँ|ऑर्डरची प्रत्येक बातमी मिळवा
+Packed, on the way, and rider at your gate. Works even when the app is closed.|पैक हुआ, रास्ते में, राइडर गेट पर। ऐप बंद हो तब भी।|पॅक झाली, वाटेत, रायडर गेटवर. अ‍ॅप बंद असले तरी.
+Turn on alerts|सूचना चालू करें|सूचना सुरू करा
+Not now|अभी नहीं|आता नको
+Updates|सूचनाएँ|सूचना
+{} says|{} का कहना है|{} म्हणतात
+No updates yet|अभी कोई सूचना नहीं|अजून सूचना नाही
+When you order, every step shows here: packed, on the way and delivered.|ऑर्डर करने पर हर कदम यहाँ दिखेगा: पैक, रास्ते में और पहुँच गया।|ऑर्डर केल्यावर प्रत्येक टप्पा इथे दिसेल: पॅक, वाटेत आणि पोहोचली.
+Alerts are on|सूचना चालू है|सूचना सुरू आहे
+Turn off|बंद करें|बंद करा
+New password|नया पासवर्ड|नवीन पासवर्ड
+New password (8 or more characters)|नया पासवर्ड (कम से कम 8 अक्षर)|नवीन पासवर्ड (किमान 8 अक्षरे)
+The shop gave you a one-time code. Choose your own password now.|दुकान ने आपको एक बार का कोड दिया था। अब अपना पासवर्ड चुनें।|दुकानाने तुम्हाला एकदाच वापरायचा कोड दिला होता. आता तुमचा पासवर्ड निवडा.
+Save password|पासवर्ड सेव करें|पासवर्ड सेव्ह करा
+Gullak|गुल्लक|गल्ला
+Current password|अभी का पासवर्ड|सध्याचा पासवर्ड
+Your password|आपका पासवर्ड|तुमचा पासवर्ड
+Change my name|मेरा नाम बदलें|माझे नाव बदला
+Your name|आपका नाम|तुमचे नाव
+Save name|नाम सेव करें|नाव सेव्ह करा
+Change password|पासवर्ड बदलें|पासवर्ड बदला
+Delete my account|मेरा खाता मिटाएँ|माझे खाते काढून टाका
+Your login and saved addresses are deleted. The shop keeps the bills of past orders.|आपका लॉग इन और सेव पते मिट जाएँगे। पुराने ऑर्डर के बिल दुकान रखेगी।|तुमचे लॉग इन आणि पत्ते काढले जातील. जुन्या ऑर्डरची बिले दुकान ठेवेल.
+Delete account|खाता मिटाएँ|खाते काढून टाका
+Log out|लॉग आउट करें|लॉग आउट करा
+Create account|खाता बनाएँ|खाते उघडा
+All your orders|आपके सब ऑर्डर|तुमच्या सर्व ऑर्डर
+Saved addresses|सेव किए पते|सेव्ह केलेले पत्ते
+{}% back in Gullak|{}% गुल्लक में वापस|{}% गल्ल्यात परत
+On every phone|हर फ़ोन पर|प्रत्येक फोनवर
+Password (8 or more characters)|पासवर्ड (कम से कम 8 अक्षर)|पासवर्ड (किमान 8 अक्षरे)
+Password|पासवर्ड|पासवर्ड
+I already have an account|मेरा खाता पहले से है|माझे खाते आधीच आहे
+Create a new account|नया खाता बनाएँ|नवीन खाते उघडा
+Hello, I forgot my app password.|नमस्ते, मुझे ऐप का पासवर्ड याद नहीं है।|नमस्कार, मला अ‍ॅपचा पासवर्ड आठवत नाही.
+Ask the shop for a new code|दुकान से नया कोड माँगें|दुकानाकडून नवीन कोड मागा
+Forgot your password? {}.|पासवर्ड भूल गए? {}।|पासवर्ड विसरलात? {}.
+Welcome, {}|स्वागत है, {}|स्वागत आहे, {}
+Name saved|नाम सेव हो गया|नाव सेव्ह झाले
+Password saved|पासवर्ड सेव हो गया|पासवर्ड सेव्ह झाला
+Delete your account?|अपना खाता मिटाएँ?|तुमचे खाते काढायचे?
+This cannot be undone.|यह वापस नहीं होगा।|हे परत आणता येणार नाही.
+Account deleted|खाता मिटा दिया|खाते काढले
+Log out?|लॉग आउट करें?|लॉग आउट करायचे?
+Your orders and addresses are removed from this phone and come back when you log in.|आपके ऑर्डर और पते इस फ़ोन से हट जाएँगे, लॉग इन करने पर वापस आएँगे।|तुमच्या ऑर्डर आणि पत्ते या फोनवरून जातील, लॉग इन केल्यावर परत येतील.
+Log out|लॉग आउट|लॉग आउट
+Something went wrong here|यहाँ कुछ गड़बड़ हो गई|इथे काहीतरी चुकले
+Your basket is safe. Try opening the page again.|आपकी टोकरी सुरक्षित है। पेज फिर से खोलें।|तुमची टोपली सुरक्षित आहे. पेज पुन्हा उघडा.
+Open again|फिर खोलें|पुन्हा उघडा
+{} copied. Use it in your basket.|{} कॉपी हुआ। टोकरी में लगाएँ।|{} कॉपी झाला. टोपलीत वापरा.
+Alerts are on. We will tell you about every order.|सूचना चालू है। हर ऑर्डर की ख़बर देंगे।|सूचना सुरू आहे. प्रत्येक ऑर्डरची माहिती देऊ.
+Alerts are off|सूचना बंद है|सूचना बंद आहे
+{} saved. We tell you when it gets cheaper.|{} पसंद में रखा। सस्ता होते ही बताएँगे।|{} आवडीत ठेवले. स्वस्त झाल्यावर सांगू.
+We could not open the shop|दुकान नहीं खुल पाई|दुकान उघडता आले नाही
+Try again|फिर कोशिश करें|पुन्हा प्रयत्न करा
+Sunday|रविवार|रविवार
+Monday|सोमवार|सोमवार
+Tuesday|मंगलवार|मंगळवार
+Wednesday|बुधवार|बुधवार
+Thursday|गुरुवार|गुरुवार
+Friday|शुक्रवार|शुक्रवार
+Saturday|शनिवार|शनिवार
+Ravi|रवि|रवि
+Som|सोम|सोम
+Mangal|मंगल|मंगळ
+Budh|बुध|बुध
+Guru|गुरु|गुरु
+Shukra|शुक्र|शुक्र
+Shani|शनि|शनि
+For two|दो लोगों के लिए|दोघांसाठी
+Everyday sabzi for 1 to 2 people|1 से 2 लोगों की रोज़ की सब्ज़ी|1 ते 2 जणांची रोजची भाजी
+For a family of four|चार लोगों के परिवार के लिए|चौघांच्या कुटुंबासाठी
+Sabzi, patta and masala for the week|हफ़्ते भर की सब्ज़ी, पत्ता और मसाला|आठवड्याची भाजी, पालेभाजी आणि मसाला
+For a big family|बड़े परिवार के लिए|मोठ्या कुटुंबासाठी
+A full crate, with fruits|पूरी टोकरी, फलों के साथ|पूर्ण टोपली, फळांसह
+Light, fresh and mostly raw|हल्का, ताज़ा, ज़्यादातर कच्चा|हलके, ताजे, बहुतेक कच्चे
+{} kind{}|{1} तरह|{1} प्रकार
+Your basket with {} kinds|{} तरह की आपकी टोकरी|{} प्रकारांची तुमची टोपली
+One less {}|एक {} कम|एक {} कमी
+One more {}|एक {} और|आणखी एक {}
+Paused|रुकी हुई|थांबवलेली
+Comes on {}|{} को आएगी|{} रोजी येईल
+second|दूसरे|एक आड
+Low or sold out right now: {}. We send what is available and charge only for that.|अभी कम या ख़त्म: {}। जो मिलेगा वही भेजेंगे और उसी के पैसे लेंगे।|सध्या कमी किंवा संपले: {}. जे मिळेल तेच पाठवू आणि त्याचेच पैसे घेऊ.
+Start again|फिर शुरू करें|पुन्हा सुरू करा
+Skip this one|इस बार छोड़ें|या वेळी नको
+Pause|रोकें|थांबवा
+{}, every {}{}|{}, हर {}{}|{}, दर {}{}
+about|लगभग|सुमारे
+Change|बदलें|बदला
+Stop|बंद करें|बंद करा
+Your sabzi for the week, at your door on the day you choose. Skip, change or stop it any time.|हफ़्ते भर की सब्ज़ी, आपके चुने दिन पर दरवाज़े तक। जब चाहें छोड़ें, बदलें या बंद करें।|आठवड्याची भाजी, तुम्ही निवडलेल्या दिवशी दारात. हवे तेव्हा वगळा, बदला किंवा बंद करा.
+Choose what goes in|चुनें कि क्या-क्या चाहिए|काय काय हवे ते निवडा
+Add {} more|{} और जोड़ें|आणखी {} घ्या
+Add your address|अपना पता जोड़ें|तुमचा पत्ता टाका
+Save changes|बदलाव सेव करें|बदल सेव्ह करा
+Start my weekly basket|मेरी हफ़्ते की टोकरी शुरू करें|माझी आठवड्याची टोपली सुरू करा
+Make another weekly basket|एक और हफ़्ते की टोकरी बनाएँ|आणखी एक आठवड्याची टोपली बनवा
+Change your basket|अपनी टोकरी बदलें|तुमची टोपली बदला
+Use my basket|मेरी टोकरी से लें|माझ्या टोपलीतून घ्या
+What I bought before|जो पहले ख़रीदा था|जे आधी घेतले होते
+Start with a ready basket|तैयार टोकरी से शुरू करें|तयार टोपलीपासून सुरू करा
+In your basket|आपकी टोकरी में|तुमच्या टोपलीत
+Or pick item by item|या एक-एक चीज़ चुनें|किंवा एक-एक वस्तू निवडा
+Nothing else matches.|और कुछ नहीं मिला।|आणखी काही सापडले नाही.
+Every week|हर हफ़्ते|दर आठवड्याला
+Every second week|एक हफ़्ता छोड़कर|एक आठवडा सोडून
+Keep it as it was|जैसी थी वैसी रखें|होती तशी ठेवा
+Add more sabzi or fruits|और सब्ज़ी या फल जोड़ें|आणखी भाज्या किंवा फळे घ्या
+Find an item to add|जोड़ने के लिए खोजें|घेण्यासाठी शोधा
+How often|कितनी बार|किती वेळा
+Which day?|कौन सा दिन?|कोणता दिवस?
+Where?|कहाँ?|कुठे?
+Note for the rider (optional)|राइडर के लिए नोट (ज़रूरी नहीं)|रायडरसाठी नोंद (ऐच्छिक)
+{} at today's price|आज के भाव से {}|आजच्या भावाने {}
+About, each time|हर बार लगभग|दर वेळी सुमारे
+First one on|पहली टोकरी|पहिली टोपली
+Pay the rider when it comes, at that day's price|आने पर राइडर को उस दिन के भाव से पैसे दें|आल्यावर त्या दिवसाच्या भावाने रायडरला पैसे द्या
+We remind you the day before. Skip or change until 8 PM.|हम एक दिन पहले याद दिलाएँगे। रात 8 बजे तक बदलें या छोड़ें।|आम्ही एक दिवस आधी आठवण करू. रात्री 8 पर्यंत बदला किंवा वगळा.
+Only {} packs of {} right now|अभी {2} के सिर्फ़ {1} पैक हैं|सध्या {2} चे फक्त {1} पॅक आहेत
+Your weekly basket is changed|आपकी हफ़्ते की टोकरी बदल गई|तुमची आठवड्याची टोपली बदलली
+Done. The first basket comes on {}|हो गया। पहली टोकरी {} को आएगी|झाले. पहिली टोपली {} रोजी येईल
+Stop this weekly basket?|यह हफ़्ते की टोकरी बंद करें?|ही आठवड्याची टोपली बंद करायची?
+No more baskets will come. An order that is already made still comes.|आगे कोई टोकरी नहीं आएगी। जो ऑर्डर बन चुका है वह आएगा।|पुढे टोपली येणार नाही. जी ऑर्डर झाली आहे ती येईल.
+Stop it|बंद करें|बंद करा
+Skipped. The next one comes on {}|छोड़ दिया। अगली {} को आएगी|वगळले. पुढची {} रोजी येईल
+Paused. Start it again whenever you like.|रोक दी। जब चाहें फिर शुरू करें।|थांबवली. हवे तेव्हा पुन्हा सुरू करा.
+On again from {}|{} से फिर चालू|{} पासून पुन्हा सुरू
+Your weekly basket is stopped|आपकी हफ़्ते की टोकरी बंद हो गई|तुमची आठवड्याची टोपली बंद झाली
+Next tokri: {}|अगली टोकरी: {}|पुढची टोपली: {}
+Skip or change|छोड़ें या बदलें|वगळा किंवा बदला
+Same day every week, without ordering again|हर हफ़्ते उसी दिन, बार-बार ऑर्डर किए बिना|दर आठवड्याला त्याच दिवशी, पुन्हा ऑर्डर न करता
+Hospitals|अस्पताल|रुग्णालये
+Schools|स्कूल|शाळा
+Temples and masjids|मंदिर और मस्जिद|मंदिरे आणि मशिदी
+Shops|दुकानें|दुकाने
+Food|खाना|जेवण
+Banks and offices|बैंक और दफ़्तर|बँका आणि कार्यालये
+Hotels and halls|होटल और हॉल|हॉटेल आणि हॉल
+Petrol|पेट्रोल|पेट्रोल
+Hospital or clinic|अस्पताल या क्लिनिक|रुग्णालय किंवा क्लिनिक
+Medical store|दवा की दुकान|औषध दुकान
+School or class|स्कूल या क्लास|शाळा किंवा क्लास
+Bank or ATM|बैंक या ATM|बँक किंवा ATM
+Petrol pump|पेट्रोल पंप|पेट्रोल पंप
+Police|पुलिस|पोलीस
+Office|दफ़्तर|कार्यालय
+Park|पार्क|उद्यान
+Cinema|सिनेमा|सिनेमा
+Hotel|होटल|हॉटेल
+Monument|स्मारक|स्मारक
+Railway|रेलवे|रेल्वे
+Bus stop|बस स्टॉप|बस थांबा
+Masjid|मस्जिद|मशीद
+Church|चर्च|चर्च
+Temple|मंदिर|मंदिर
+Gurudwara|गुरुद्वारा|गुरुद्वारा
+Function hall|मंगल कार्यालय|मंगल कार्यालय
+Gym|जिम|जिम
+Salon|सैलून|सलून
+Vehicles|गाड़ियाँ|वाहने
+Business|कारोबार|व्यवसाय
+Gali|गली|गल्ली
+Colony|कॉलोनी|कॉलनी
+Fort|किला|किल्ला
+Ghat|घाट|घाट
+Stadium|स्टेडियम|स्टेडियम
+Statue|मूर्ति|पुतळा
+Airport|हवाई अड्डा|विमानतळ
+{} km|{} किमी|{} किमी
+Street map|सड़क नक्शा|रस्ते नकाशा
+Satellite|सैटेलाइट|सॅटेलाइट
+Gali G{}|गली G{}|गल्ली G{}
+Opens on|इस सड़क पर खुलती है|या रस्त्यावर उघडते
+Meets|इनसे मिलती है|यांना मिळते
+Length|लंबाई|लांबी
+{} m, {} min walk|{} मी, {} मिनट पैदल|{} मी, {} मिनिटे चालत
+Buildings|इमारतें|इमारती
+G{} is our own number for this gali, so you and the rider mean the same one.|G{} इस गली का हमारा अपना नंबर है, ताकि आप और राइडर एक ही गली समझें।|G{} हा या गल्लीचा आमचा स्वतःचा क्रमांक आहे, म्हणजे तुम्ही आणि रायडर एकच गल्ली समजाल.
+Search a gali, colony or shop|गली, कॉलोनी या दुकान खोजें|गल्ली, कॉलनी किंवा दुकान शोधा
+Show on the map|नक्शे पर दिखाएँ|नकाशावर दाखवा
+Where am I?|मैं कहाँ हूँ?|मी कुठे आहे?
+Nanded, gali by gali|नांदेड़, गली-गली|नांदेड, गल्लोगल्ली
+Tap any house, gali or shop on the map to see what it is, what is near it and if we deliver there.|नक्शे पर कोई भी घर, गली या दुकान दबाएँ। देखें वह क्या है, पास में क्या है और हम वहाँ पहुँचाते हैं या नहीं।|नकाशावर कोणतेही घर, गल्ली किंवा दुकान दाबा. ते काय आहे, जवळ काय आहे आणि आम्ही तिथे पोहोचवतो का ते पहा.
+A gali in {}|{} की एक गली|{} मधील एक गल्ली
+This place|यह जगह|ही जागा
+Could not look this up|जानकारी नहीं मिली|माहिती मिळाली नाही
+Outside Nanded|नांदेड़ के बाहर|नांदेडबाहेर
+Our map and our delivery cover only Nanded.|हमारा नक्शा और डिलीवरी सिर्फ़ नांदेड़ के लिए है।|आमचा नकाशा आणि डिलिव्हरी फक्त नांदेडसाठी आहे.
+Place|जगह|ठिकाण
+We deliver here|हम यहाँ पहुँचाते हैं|आम्ही इथे पोहोचवतो
+Too far for us now|अभी हमारे लिए बहुत दूर|सध्या आमच्यासाठी खूप दूर
+{} km from the shop|दुकान से {} किमी|दुकानापासून {} किमी
+{} km from the shop{}|दुकान से {} किमी{}|दुकानापासून {} किमी{}
+Close by|पास में|जवळपास
+Deliver to this place|यहाँ डिलीवरी चाहिए|इथे डिलिव्हरी हवी
+See the satellite photo on Google|Google पर सैटेलाइट फ़ोटो देखें|Google वर सॅटेलाइट फोटो पहा
+You are outside Nanded right now|आप अभी नांदेड़ के बाहर हैं|तुम्ही सध्या नांदेडबाहेर आहात
+Nothing found. Try a colony or landmark close to it.|कुछ नहीं मिला। पास की कॉलोनी या मशहूर जगह लिखें।|काही सापडले नाही. जवळची कॉलनी किंवा ठिकाण लिहा.
+Checked {}|{} को जाँचा|{} रोजी तपासले
+than {}|{} से|{} पेक्षा
+Handling, other charges|हैंडलिंग और दूसरे चार्ज|हाताळणी आणि इतर शुल्क
+Total|कुल|एकूण
+Items only|सिर्फ़ सामान|फक्त वस्तू
+This is your basket, here and there.|यह आपकी टोकरी है, यहाँ और वहाँ।|ही तुमची टोपली आहे, इथे आणि तिथे.
+{} items people order most, at today's price.|लोग जो {} चीज़ें सबसे ज़्यादा लेते हैं, आज के भाव से।|लोक सर्वात जास्त घेतात त्या {} वस्तू, आजच्या भावाने.
+. Delivery and other charges are not counted|। डिलीवरी और दूसरे चार्ज नहीं जोड़े|. डिलिव्हरी आणि इतर शुल्क धरलेले नाही
+Sabzi ek, bill do|सब्ज़ी एक, बिल दो|भाजी एक, बिले दोन
+Yahan|यहाँ|इथे
+kam|कम|कमी
+Prices looked up by the shop, the oldest on {}{}. Other apps change by area and hour, and quality can differ.|ये दाम दुकान ने देखे हैं, सबसे पुराना {} का{}। दूसरी ऐप में दाम इलाके और समय से बदलते हैं, और क्वालिटी अलग हो सकती है।|हे भाव दुकानाने पाहिले आहेत, सर्वात जुना {} चा{}. इतर अ‍ॅपमध्ये भाव परिसर आणि वेळेनुसार बदलतात, आणि दर्जा वेगळा असू शकतो.
+With delivery and charges: {} and {}.|डिलीवरी और चार्ज के साथ: {} और {}।|डिलिव्हरी आणि शुल्कासह: {} आणि {}.
+Without delivery.|डिलीवरी के बिना।|डिलिव्हरीशिवाय.
+{} less than {}|{2} से {1} कम|{2} पेक्षा {1} कमी
+Same items: here {}, there {}. {}|वही सामान: यहाँ {}, वहाँ {}। {}|त्याच वस्तू: इथे {}, तिथे {}. {}
+Here|यहाँ|इथे
+Same weight, checked by us on {}|उतना ही वज़न, हमने {} को जाँचा|तेवढेच वजन, आम्ही {} रोजी तपासले
+Compare everything|सबकी तुलना देखें|सगळ्याची तुलना पहा
+{} less here|यहाँ {} कम|इथे {} कमी
+{} more here|यहाँ {} ज़्यादा|इथे {} जास्त
+The same price|दाम बराबर|भाव सारखाच
+, for the {} of {} items we could compare|, {2} में से {1} चीज़ों की तुलना|, {2} पैकी {1} वस्तूंची तुलना
+not checked|नहीं जाँचा|तपासले नाही
+The table compares items only. Charges are counted in the two bills.|इस तालिका में सिर्फ़ सामान की तुलना है। चार्ज दोनों बिल में जोड़े हैं।|या तक्त्यात फक्त वस्तूंची तुलना आहे. शुल्क दोन्ही बिलांत धरले आहे.
+Delivery and other charges are not counted.|डिलीवरी और दूसरे चार्ज नहीं जोड़े।|डिलिव्हरी आणि इतर शुल्क धरलेले नाही.
+items are cheaper here than every price we checked|चीज़ें यहाँ हर जाँचे हुए दाम से सस्ती हैं|वस्तू इथे तपासलेल्या प्रत्येक भावापेक्षा स्वस्त आहेत
+Item|चीज़|वस्तू
+How we compare|हम तुलना कैसे करते हैं|आम्ही तुलना कशी करतो
+The shop looked up these prices by hand between {} and {}. Each one is changed to our pack size. {} Other apps can show a different price by area and hour, and quality can differ. We are not linked with these apps, and their names belong to their owners.|दुकान ने ये दाम {} और {} के बीच खुद देखे। हर दाम हमारे पैक के वज़न में बदला है। {} दूसरी ऐप में इलाके और समय से दाम अलग हो सकता है, और क्वालिटी भी। हमारा इन ऐप से कोई संबंध नहीं है, उनके नाम उनके मालिकों के हैं।|दुकानाने हे भाव {} आणि {} दरम्यान स्वतः पाहिले. प्रत्येक भाव आमच्या पॅकच्या वजनात बदलला आहे. {} इतर अ‍ॅपमध्ये परिसर आणि वेळेनुसार भाव आणि दर्जा वेगळा असू शकतो. आमचा या अ‍ॅपशी संबंध नाही, त्यांची नावे त्यांच्या मालकांची आहेत.
+No fresh comparison right now|अभी ताज़ी तुलना नहीं है|सध्या ताजी तुलना नाही
+We show a price only on the day we check it and the day after. Please look again soon.|हम दाम सिर्फ़ जाँच के दिन और अगले दिन दिखाते हैं। जल्द फिर देखें।|आम्ही भाव फक्त तपासलेल्या दिवशी आणि दुसऱ्या दिवशी दाखवतो. लवकरच पुन्हा पहा.
+See our prices|हमारे दाम देखें|आमचे भाव पहा
+Check it first|पहले जाँच लें|आधी तपासा
+Use today|आज ही इस्तेमाल करें|आजच वापरा
+Use by tomorrow|कल तक इस्तेमाल करें|उद्यापर्यंत वापरा
+About {} days|लगभग {} दिन|सुमारे {} दिवस
+Use first: {}|पहले यह बनाएँ: {}|आधी हे वापरा: {}
+See what you can cook with {} today|देखें कि आज {} से क्या बन सकता है|आज {} पासून काय बनवता येईल ते पहा
+{} was thrown away|{} फेंकना पड़ा|{} टाकून द्यावे लागले
+Used up|इस्तेमाल हो गया|वापरले
+Use first|पहले इस्तेमाल करें|आधी वापरा
+This week|इस हफ़्ते|या आठवड्यात
+Keeps well|देर तक चलेगा|जास्त टिकेल
+Your kitchen is empty here|आपकी रसोई यहाँ ख़ाली है|तुमचे स्वयंपाकघर इथे रिकामे आहे
+It fills by itself when an order is delivered. You can also add what you already have.|ऑर्डर पहुँचते ही यह अपने आप भरती है। जो घर में है वह भी जोड़ सकते हैं।|ऑर्डर पोहोचताच हे आपोआप भरते. घरात असलेलेही टाकू शकता.
+Add what I have at home|जो घर में है वह जोड़ें|घरात आहे ते टाका
+Saves your {}|आपका {} बचेगा|तुमचे {} वाचेल
+Add {}{}, {}|{}{} जोड़ें, {}|{}{} घ्या, {}
+You have everything|आपके पास सब कुछ है|तुमच्याकडे सगळे आहे
+You have {} of {}{}|{2} में से {1} आपके पास है{3}|{2} पैकी {1} तुमच्याकडे आहे{3}
+Cook with what you have|जो है उसी से बनाएँ|आहे त्यातच बनवा
+Finished at home|घर में ख़त्म|घरात संपले
+Add all|सब जोड़ें|सगळे घ्या
+{} thrown away this month|इस महीने {} फेंका गया|या महिन्यात {} टाकले
+Nothing thrown away this month|इस महीने कुछ नहीं फेंका|या महिन्यात काही टाकले नाही
+Smaller packs of those can help.|उनके छोटे पैक लेना अच्छा रहेगा।|त्यांचे छोटे पॅक घेणे चांगले.
+Well done!|बहुत बढ़िया!|खूप छान!
+{} used up. {}|{} इस्तेमाल हुआ। {}|{} वापरले. {}
+Your delivered sabzi comes here by itself. See what to use first, so nothing goes to waste.|आपकी मँगाई सब्ज़ी यहाँ अपने आप आती है। देखें पहले क्या बनाना है, ताकि कुछ बर्बाद न हो।|तुम्ही मागवलेली भाजी इथे आपोआप येते. आधी काय वापरायचे ते पहा, म्हणजे काही वाया जाणार नाही.
+The days are a guide for sabzi kept in the right place. Trust your eyes and nose. This list stays on this phone.|दिन एक अंदाज़ा हैं, अगर सब्ज़ी सही जगह रखी हो। अपनी आँख और नाक पर भरोसा करें। यह सूची इसी फ़ोन में रहती है।|दिवस अंदाजे आहेत, भाजी योग्य ठिकाणी ठेवली असेल तर. स्वतः पाहून आणि वास घेऊन ठरवा. ही यादी याच फोनमध्ये राहते.
+{} is finished|{} ख़त्म हो गया|{} संपले
+Already in your basket|पहले से टोकरी में है|आधीच टोपलीत आहे
+{} in your Gullak|आपके गुल्लक में {}|तुमच्या गल्ल्यात {}
+Bachat ka Gullak|बचत का गुल्लक|बचतीचा गल्ला
+Use it on your next order|अगले ऑर्डर पर इस्तेमाल करें|पुढच्या ऑर्डरवर वापरा
+{}% of every order comes back to you|हर ऑर्डर का {}% आपको वापस|प्रत्येक ऑर्डरचे {}% तुम्हाला परत
+Open Gullak|गुल्लक खोलें|गल्ला उघडा
+Start saving|बचत शुरू करें|बचत सुरू करा
+Your savings|आपकी बचत|तुमची बचत
+{}% of every delivered order drops in here. Use it on any later order.|हर पहुँचे ऑर्डर का {}% यहाँ आता है। अगले किसी भी ऑर्डर पर इस्तेमाल करें।|पोहोचलेल्या प्रत्येक ऑर्डरचे {}% इथे येते. पुढच्या कोणत्याही ऑर्डरवर वापरा.
+You can use what is inside on any order.|जो इसमें है वह किसी भी ऑर्डर पर इस्तेमाल हो सकता है।|यात असलेले कोणत्याही ऑर्डरवर वापरता येते.
+Your first savings drop in when an order is delivered.|ऑर्डर पहुँचते ही पहली बचत आएगी।|ऑर्डर पोहोचताच पहिली बचत येईल.
+What went in and out|क्या आया, क्या गया|काय आले, काय गेले
+Your Gullak needs an account, so your savings stay yours on every phone.|गुल्लक के लिए खाता चाहिए, ताकि बचत हर फ़ोन पर आपकी रहे।|गल्ल्यासाठी खाते लागते, म्हणजे बचत प्रत्येक फोनवर तुमचीच राहील.
+Log in or create an account|लॉग इन करें या खाता बनाएँ|लॉग इन करा किंवा खाते उघडा
+Gullak is a discount from {}. It cannot be taken out as cash.|गुल्लक {} की ओर से छूट है। इसे नक़द नहीं निकाल सकते।|गल्ला ही {} कडून सूट आहे. ती रोख काढता येत नाही.
+Not fresh? Tell us.|ताज़ा नहीं था? हमें बताएँ।|ताजे नव्हते? आम्हाला सांगा.
+Report it from your order within {} hours. The shop reads every report.|{} घंटे के अंदर अपने ऑर्डर से बताएँ। दुकान हर शिकायत पढ़ती है।|{} तासांच्या आत तुमच्या ऑर्डरमधून सांगा. दुकान प्रत्येक तक्रार वाचते.
+We got your report. The shop will answer soon.|आपकी शिकायत मिल गई। दुकान जल्द जवाब देगी।|तुमची तक्रार मिळाली. दुकान लवकरच उत्तर देईल.
+{} was added to your Gullak. Sorry about that.|{} आपके गुल्लक में जोड़े गए। हमें खेद है।|{} तुमच्या गल्ल्यात टाकले. आम्हाला खेद आहे.
+Fresh ones come with your next order. Sorry about that.|ताज़ी चीज़ें अगले ऑर्डर के साथ आएँगी। हमें खेद है।|ताज्या वस्तू पुढच्या ऑर्डरसोबत येतील. आम्हाला खेद आहे.
+The shop looked at your report. Message the shop if you want to talk about it.|दुकान ने आपकी शिकायत देखी। बात करनी हो तो दुकान को मैसेज करें।|दुकानाने तुमची तक्रार पाहिली. बोलायचे असल्यास दुकानाला मेसेज करा.
+Something was not fresh?|कुछ ताज़ा नहीं था?|काही ताजे नव्हते?
+Tell us until {}, {}|{}, {} तक बताएँ|{}, {} पर्यंत सांगा
+Two tomatoes were soft|दो टमाटर नरम थे|दोन टोमॅटो मऊ होते
+What was not fresh?|क्या ताज़ा नहीं था?|काय ताजे नव्हते?
+What was wrong? (optional)|क्या ख़राबी थी? (ज़रूरी नहीं)|काय खराब होते? (ऐच्छिक)
+Send to the shop|दुकान को भेजें|दुकानाला पाठवा
+Sent. The shop will answer here.|भेज दिया। दुकान यहीं जवाब देगी।|पाठवले. दुकान इथेच उत्तर देईल.
+aadha kilo tamatar 1 kilo pyaz, 1 kilo aloo dhaniya 10 rupaye ka hari mirch 100 gram|आधा किलो टमाटर 1 किलो प्याज, 1 किलो आलू धनिया 10 रुपये का हरी मिर्च 100 ग्राम|अर्धा किलो टोमॅटो 1 किलो कांदा, 1 किलो बटाटा कोथिंबीर 10 रुपयांची हिरवी मिरची 100 ग्रॅम
+Sabzi ki parchi|सब्ज़ी की पर्ची|भाजीची चिठ्ठी
+Bolo|बोलें|बोला
+Speaking uses your browser's own voice service.|बोलने के लिए आपके ब्राउज़र की अपनी आवाज़ सेवा चलती है।|बोलण्यासाठी तुमच्या ब्राउझरची स्वतःची आवाज सेवा वापरली जाते.
+Likho, paste karo ya bolo|लिखें, पेस्ट करें या बोलें|लिहा, पेस्ट करा किंवा बोला
+Example|उदाहरण|उदाहरण
+{} ready|{} तैयार|{} तयार
+Nothing found yet|अभी कुछ नहीं मिला|अजून काही सापडले नाही
+One less|एक कम|एक कमी
+One more|एक और|आणखी एक
+We could not find:|ये नहीं मिले:|हे सापडले नाही:
+Add all to my basket, {}|सब टोकरी में डालें, {}|सगळे टोपलीत टाका, {}
+Your list fills the basket|आपकी पर्ची से टोकरी भरेगी|तुमच्या चिठ्ठीने टोपली भरेल
+Hindi, Marathi, English or a mix. Even "dhaniya 10 rupaye ka" works.|हिंदी, मराठी, अंग्रेज़ी या मिली-जुली। "धनिया 10 रुपये का" भी चलेगा।|हिंदी, मराठी, इंग्रजी किंवा मिश्र. "कोथिंबीर 10 रुपयांची" हेही चालेल.
+The microphone is blocked. Allow it in your browser, or type your list.|माइक बंद है। ब्राउज़र में इजाज़त दें, या पर्ची लिखें।|माइक बंद आहे. ब्राउझरमध्ये परवानगी द्या, किंवा यादी लिहा.
+We did not hear anything. Tap and speak again.|कुछ सुनाई नहीं दिया। दबाकर फिर बोलें।|काही ऐकू आले नाही. दाबून पुन्हा बोला.
+Speaking needs internet. You can still type your list.|बोलने के लिए इंटरनेट चाहिए। आप लिख तो सकते ही हैं।|बोलण्यासाठी इंटरनेट लागते. तुम्ही लिहू शकता.
+Speaking did not work here. You can type your list.|बोलना यहाँ काम नहीं किया। आप पर्ची लिख सकते हैं।|बोलणे इथे चालले नाही. तुम्ही यादी लिहू शकता.
+Sun rahe hain, tap to stop|सुन रहे हैं, रोकने के लिए दबाएँ|ऐकत आहोत, थांबवण्यासाठी दाबा
+Say it like you tell your sabziwala: "aadha kilo tamatar, ek kilo aloo".|जैसे सब्ज़ीवाले को बोलते हैं: "आधा किलो टमाटर, एक किलो आलू"।|भाजीवाल्याला सांगता तसे: "अर्धा किलो टोमॅटो, एक किलो बटाटा".
+{} added to your basket|{} टोकरी में डाले|{} टोपलीत टाकले
+Roz ka khana|रोज़ का खाना|रोजचे जेवण
+Salad and fruit|सलाद और फल|सॅलड आणि फळे
+Most for the money|कम पैसे में ज़्यादा|कमी पैशात जास्त
+Budget ki tokri|बजट की टोकरी|बजेटची टोपली
+{} of your budget is left.|आपके बजट में से {} बचेंगे।|तुमच्या बजेटमधून {} उरतील.
+Delivery is free.|डिलीवरी मुफ़्त है।|डिलिव्हरी मोफत आहे.
+Delivery {} is extra.|डिलीवरी के {} अलग।|डिलिव्हरीचे {} वेगळे.
+Your budget in rupees|आपका बजट रुपयों में|तुमचे बजेट रुपयांत
+Itne paise mein|इतने पैसे में|इतक्या पैशात
+How many people?|कितने लोग?|किती जण?
+What do you like?|क्या पसंद है?|काय आवडते?
+kinds|तरह|प्रकार
+by weight|कुल वज़न|एकूण वजन
+a person a day, for a week|एक व्यक्ति, एक दिन, हफ़्ते भर|एका व्यक्तीला, रोज, आठवडाभर
+Change the mix|चीज़ें बदलें|वस्तू बदला
+Add all, {}|सब जोड़ें, {}|सगळे घ्या, {}
+Today's prices. {}|आज के भाव। {}|आजचे भाव. {}
+{} of {} homes have joined|{2} में से {1} घर जुड़े|{2} पैकी {1} घरे जोडली
+Delivery is free for every home|हर घर की डिलीवरी मुफ़्त|प्रत्येक घराची डिलिव्हरी मोफत
+{} more {} for free delivery|मुफ़्त डिलीवरी के लिए {1} घर और|मोफत डिलिव्हरीसाठी आणखी {1} घरे
+{} ke padosiyon, chalo saath mein sabzi mangate hain! {} ghar order karein to sabki delivery free. {}. {}|{} के पड़ोसियों, चलो साथ में सब्ज़ी मँगाते हैं! {} घर ऑर्डर करें तो सबकी डिलीवरी मुफ़्त। {}. {}|{} चे शेजारी, चला एकत्र भाजी मागवू! {} घरांनी ऑर्डर केली तर सर्वांची डिलिव्हरी मोफत. {}. {}
+Your delivery is free|आपकी डिलीवरी मुफ़्त है|तुमची डिलिव्हरी मोफत आहे
+Gali order, {}|गली ऑर्डर, {}|गल्ली ऑर्डर, {}
+{} started this Gali order for|{} ने यह गली ऑर्डर शुरू किया, समय:|{} यांनी ही गल्ली ऑर्डर सुरू केली, वेळ:
+homes joined.|घर जुड़े।|घरे जोडली.
+Delivery is free for everyone!|सबकी डिलीवरी मुफ़्त है!|सर्वांची डिलिव्हरी मोफत आहे!
+homes joined. {}.|घर जुड़े। {}।|घरे जोडली. {}.
+This Gali order has closed. You can start a new one.|यह गली ऑर्डर बंद हो गया। आप नया शुरू कर सकते हैं।|ही गल्ली ऑर्डर बंद झाली. तुम्ही नवीन सुरू करू शकता.
+Start a new one|नया शुरू करें|नवीन सुरू करा
+Your order is in. Now tell your neighbours.|आपका ऑर्डर हो गया। अब पड़ोसियों को बताएँ।|तुमची ऑर्डर झाली. आता शेजाऱ्यांना सांगा.
+Go to my basket|मेरी टोकरी पर जाएँ|माझ्या टोपलीकडे जा
+Choose my sabzi|मेरी सब्ज़ी चुनें|माझी भाजी निवडा
+Join and choose my sabzi|जुड़ें और सब्ज़ी चुनें|सहभागी व्हा आणि भाजी निवडा
+Send to neighbours on WhatsApp|पड़ोसियों को WhatsApp पर भेजें|शेजाऱ्यांना WhatsApp वर पाठवा
+Copy the link|लिंक कॉपी करें|लिंक कॉपी करा
+Code {}|कोड {}|कोड {}
+Leave this Gali order|यह गली ऑर्डर छोड़ें|ही गल्ली ऑर्डर सोडा
+{} of {}|{2} में से {1}|{2} पैकी {1}
+How it works|यह कैसे चलता है|हे कसे चालते
+Every home orders and pays for its own sabzi.|हर घर अपनी सब्ज़ी का ऑर्डर और पैसे खुद देता है।|प्रत्येक घर स्वतःच्या भाजीची ऑर्डर आणि पैसे देते.
+All orders come at the same time, within {} m of {}.|सब ऑर्डर एक ही समय पर आते हैं, {2} के {1} मी के अंदर।|सर्व ऑर्डर एकाच वेळी येतात, {2} च्या {1} मी आत.
+When {} homes have ordered, delivery is free for all. Until then each order shows the normal fee.|{} घर ऑर्डर कर दें तो सबकी डिलीवरी मुफ़्त। तब तक हर ऑर्डर पर सामान्य चार्ज दिखेगा।|{} घरांनी ऑर्डर केल्यावर सर्वांची डिलिव्हरी मोफत. तोपर्यंत प्रत्येक ऑर्डरवर नेहमीचे शुल्क दिसेल.
+Pay the rider on delivery.|डिलीवरी पर राइडर को पैसे दें।|डिलिव्हरीच्या वेळी रायडरला पैसे द्या.
+Neighbours see only first names, never your number or house.|पड़ोसियों को सिर्फ़ पहला नाम दिखता है, आपका नंबर या घर नहीं।|शेजाऱ्यांना फक्त पहिले नाव दिसते, तुमचा नंबर किंवा घर नाही.
+Aap|आप|तुम्ही
+Gali order|गली ऑर्डर|गल्ली ऑर्डर
+Padosi ke saath mangao, sabki delivery free|पड़ोसी के साथ मँगाएँ, सबकी डिलीवरी मुफ़्त|शेजाऱ्यांसोबत मागवा, सर्वांची डिलिव्हरी मोफत
+The shop has not started Gali orders yet.|दुकान ने अभी गली ऑर्डर शुरू नहीं किए हैं।|दुकानाने अजून गल्ली ऑर्डर सुरू केलेल्या नाहीत.
+Around|आसपास|आसपास
+. Homes within 500 m can join.|। 500 मी के अंदर के घर जुड़ सकते हैं।|. 500 मी आतील घरे सहभागी होऊ शकतात.
+First set your address on the map|पहले नक्शे पर अपना पता डालें|आधी नकाशावर तुमचा पत्ता टाका
+Shanti Apartments, Shri Nagar|शांति अपार्टमेंट, श्री नगर|शांती अपार्टमेंट, श्री नगर
+Start one for your building or gali|अपनी बिल्डिंग या गली के लिए शुरू करें|तुमच्या इमारतीसाठी किंवा गल्लीसाठी सुरू करा
+Building or gali name|बिल्डिंग या गली का नाम|इमारत किंवा गल्लीचे नाव
+Your first name|आपका पहला नाम|तुमचे पहिले नाव
+Start and invite neighbours|शुरू करें और पड़ोसियों को बुलाएँ|सुरू करा आणि शेजाऱ्यांना बोलवा
+Gali order code|गली ऑर्डर कोड|गल्ली ऑर्डर कोड
+Got a code from a neighbour?|पड़ोसी से कोड मिला है?|शेजाऱ्याकडून कोड मिळाला?
+Open|खोलें|उघडा
+You joined {}'s Gali order|आप {} के गली ऑर्डर में जुड़ गए|तुम्ही {} यांच्या गल्ली ऑर्डरमध्ये सहभागी झालात
+Link copied|लिंक कॉपी हो गया|लिंक कॉपी झाली
+Could not copy the link|लिंक कॉपी नहीं हुआ|लिंक कॉपी झाली नाही
+You left the Gali order|आपने गली ऑर्डर छोड़ दिया|तुम्ही गल्ली ऑर्डर सोडली
+We could not find this Gali order|यह गली ऑर्डर नहीं मिला|ही गल्ली ऑर्डर सापडली नाही
+Could not load it|नहीं खुल पाया|उघडले नाही
+Start your own|अपना शुरू करें|स्वतःची सुरू करा
+Aaj ki mandi|आज की मंडी|आजची मंडई
+Photos the shop took today|दुकान की आज की फ़ोटो|दुकानाने आज काढलेले फोटो
+Today at the shop|आज दुकान पर|आज दुकानात
+{} for {}|{2} के लिए {1}|{2} साठी {1}
+Photo before|पिछली फ़ोटो|मागचा फोटो
+Next photo|अगली फ़ोटो|पुढचा फोटो
+Card full! {} is in your Gullak|कार्ड पूरा! {} आपके गुल्लक में|कार्ड पूर्ण! {} तुमच्या गल्ल्यात
+{} more {} for {}|{3} के लिए {1} ऑर्डर और|{3} साठी आणखी {1} ऑर्डर
+Stamp {}|मुहर {}|शिक्का {}
+Log in to collect stamps|मुहर जमा करने के लिए लॉग इन करें|शिक्के जमवण्यासाठी लॉग इन करा
+Sabzi card|सब्ज़ी कार्ड|भाजी कार्ड
+{} over this month's budget|इस महीने के बजट से {} ज़्यादा|या महिन्याच्या बजेटपेक्षा {} जास्त
+{} of your budget is left after this|इसके बाद बजट में {} बचेंगे|यानंतर बजेटमध्ये {} उरतील
+Your sabzi budget: {} a month|आपका सब्ज़ी बजट: {} महीना|तुमचे भाजी बजेट: महिन्याला {}
+You saved|आपने बचाए|तुम्ही वाचवले
+{} over your budget of {}|{2} के बजट से {1} ज़्यादा|{2} बजेटपेक्षा {1} जास्त
+{} left of your {} budget|{2} के बजट में {1} बचे|{2} बजेटमध्ये {1} उरले
+Set|तय करें|ठरवा
+Where it went|पैसा कहाँ गया|पैसे कुठे गेले
+How you saved|कैसे बचाया|कसे वाचवले
+Delivered orders are added here by themselves.|पहुँचे हुए ऑर्डर यहाँ अपने आप जुड़ते हैं।|पोहोचलेल्या ऑर्डर इथे आपोआप येतात.
+Monthly sabzi budget|महीने का सब्ज़ी बजट|महिन्याचे भाजी बजेट
+{} mein sabzi|{} में सब्ज़ी|{} मध्ये भाजी
+{} delivered|{} पहुँचे|{} पोहोचल्या
+{} your monthly budget|महीने का बजट {}|महिन्याचे बजेट {}
+Save|सेव करें|सेव्ह करा
+Your basket then shows what is left before you order.|फिर टोकरी में दिखेगा कि ऑर्डर से पहले कितना बचा है।|मग ऑर्डरआधी किती उरले ते टोपलीत दिसेल.
+Last 6 months|पिछले 6 महीने|मागचे 6 महिने
+This page is made on your phone from your own orders.|यह पेज आपके ऑर्डर से आपके फ़ोन पर ही बनता है।|हे पेज तुमच्या ऑर्डरमधून तुमच्या फोनवरच तयार होते.
+Budget saved|बजट सेव हो गया|बजेट सेव्ह झाले
+{} minutes|{} मिनट|{} मिनिटे
+{} hours|{} घंटे|{} तास
+Bhaav pehle, order baad mein|भाव पहले, ऑर्डर बाद में|भाव आधी, ऑर्डर नंतर
+Every price is open. What you see is what you pay.|हर दाम खुला है। जो दिखता है वही देना है।|प्रत्येक भाव खुला आहे. जे दिसते तेच द्यायचे.
+{} ke upar delivery free|{} के ऊपर डिलीवरी मुफ़्त|{} च्या वर डिलिव्हरी मोफत
+Or order with {} homes in your gali, and it is free for all.|या अपनी गली के {} घरों के साथ मँगाएँ, सबके लिए मुफ़्त।|किंवा तुमच्या गल्लीतील {} घरांसोबत मागवा, सर्वांसाठी मोफत.
+No handling, rain or rush charge at any time.|हैंडलिंग, बारिश या भीड़ का कोई चार्ज कभी नहीं।|हाताळणी, पाऊस किंवा गर्दीचे शुल्क कधीच नाही.
+Kharab nikle to batao|ख़राब निकले तो बताएँ|खराब निघाले तर सांगा
+You have {} hours to tell us from your order.|अपने ऑर्डर से बताने के लिए आपके पास {} घंटे हैं।|तुमच्या ऑर्डरमधून सांगण्यासाठी {} तास आहेत.
+Parchi do, basket lo|पर्ची दें, टोकरी लें|चिठ्ठी द्या, टोपली घ्या
+Write or speak your list. No searching item by item.|पर्ची लिखें या बोलें। एक-एक चीज़ खोजनी नहीं पड़ेगी।|यादी लिहा किंवा बोला. एक-एक वस्तू शोधावी लागणार नाही.
+Budget aap tay karo|बजट आप तय करें|बजेट तुम्ही ठरवा
+Say how much you want to spend, we fill the basket.|बताएँ कितना ख़र्च करना है, टोकरी हम भरेंगे।|किती खर्च करायचा ते सांगा, टोपली आम्ही भरू.
+Sabzi yahin se kyun?|सब्ज़ी यहीं से क्यों?|भाजी इथूनच का?
+See the full comparison|पूरी तुलना देखें|पूर्ण तुलना पहा
+When it comes|कब आती है|कधी येते
+At the time you choose|आपके चुने समय पर|तुम्ही निवडलेल्या वेळी
+When you go|जब आप जाएँ|तुम्ही जाल तेव्हा
+In minutes, if they serve your area|मिनटों में, अगर आपके इलाके में आते हों|मिनिटांत, तुमच्या भागात येत असतील तर
+Your work|आपकी मेहनत|तुमचे कष्ट
+One list, then nothing|एक पर्ची, फिर कुछ नहीं|एक यादी, मग काही नाही
+About {} minutes each time|हर बार लगभग {} मिनट|दर वेळी सुमारे {} मिनिटे
+Search item by item|एक-एक चीज़ खोजना|एक-एक वस्तू शोधणे
+Choosing by hand|हाथ से चुनना|हाताने निवडणे
+No. Not fresh? Tell us within {} hours|नहीं। ताज़ा न हो तो {} घंटे में बताएँ|नाही. ताजे नसेल तर {} तासांत सांगा
+No, the shop packs it|नहीं, दुकान पैक करती है|नाही, दुकान पॅक करते
+Yes, you pick each one|हाँ, एक-एक आप चुनते हैं|हो, प्रत्येक तुम्ही निवडता
+No|नहीं|नाही
+Paying|पेमेंट|पेमेंट
+Cash after you check the bag, or online|थैली देखकर नक़द, या ऑनलाइन|पिशवी पाहून रोख, किंवा ऑनलाइन
+Cash or UPI|नक़द या UPI|रोख किंवा UPI
+Cash or online|नक़द या ऑनलाइन|रोख किंवा ऑनलाइन
+A problem|दिक़्क़त हो तो|अडचण आली तर
+WhatsApp the shop directly|सीधे दुकान को WhatsApp करें|थेट दुकानाला WhatsApp करा
+Tell the shop from your order|अपने ऑर्डर से दुकान को बताएँ|तुमच्या ऑर्डरमधून दुकानाला सांगा
+Go back to the shop|दुकान पर वापस जाना|दुकानात परत जाणे
+Their help chat|उनकी मदद चैट|त्यांची मदत चॅट
+Sabzi for the day or the week|दिन या हफ़्ते भर की सब्ज़ी|दिवसाची किंवा आठवड्याची भाजी
+When you want to touch and choose|जब छूकर चुनना हो|हात लावून निवडायचे असेल तेव्हा
+When you need it right now|जब अभी के अभी चाहिए|लगेच हवे असेल तेव्हा
+Petrol or auto for one trip|एक चक्कर का पेट्रोल या ऑटो|एका फेरीचे पेट्रोल किंवा ऑटो
+Time for one trip|एक चक्कर का समय|एका फेरीचा वेळ
+Trips in a month|महीने में चक्कर|महिन्यातील फेऱ्या
+You keep|आपके बचेंगे|तुमचे वाचतील
+and|और|आणि
+every month.|हर महीने।|दर महिन्याला.
+{} less|{} कम|{} कमी
+The trip costs {}, but takes|चक्कर का ख़र्च {} है, पर समय लगता है|फेरीचा खर्च {} आहे, पण वेळ लागतो
+a month.|हर महीने।|दर महिन्याला.
+Open|खोलें|उघडा
+Open{}|खोलें{}|उघडा{}
+{} of {} items are cheaper here|{2} में से {1} चीज़ें यहाँ सस्ती हैं|{2} पैकी {1} वस्तू इथे स्वस्त आहेत
+than every price we checked in other apps and the bazaar. We show the ones where we are not, too.|दूसरी ऐप और बाज़ार के हर जाँचे दाम से। जहाँ हम सस्ते नहीं हैं, वह भी दिखाते हैं।|इतर अ‍ॅप आणि बाजारात तपासलेल्या प्रत्येक भावापेक्षा. जिथे आम्ही स्वस्त नाही, तेही दाखवतो.
+Open Bhaav check|भाव तुलना खोलें|भाव तुलना उघडा
+orders delivered|ऑर्डर पहुँचाए|ऑर्डर पोहोचवल्या
+came on time|समय पर पहुँचे|वेळेवर पोहोचल्या
+Our real numbers|हमारे असली आँकड़े|आमचे खरे आकडे
+From the shop|दुकान की ओर से|दुकानाकडून
+Comparison of three ways to buy sabzi|सब्ज़ी ख़रीदने के तीन तरीकों की तुलना|भाजी घेण्याच्या तीन पद्धतींची तुलना
+Do not take our word for it. Look at the bill, the time and the way it works.|सिर्फ़ हमारी बात न मानें। बिल, समय और तरीका खुद देखें।|फक्त आमच्या बोलण्यावर जाऊ नका. बिल, वेळ आणि पद्धत स्वतः पहा.
+Teen tarike, ek sabzi|तीन तरीके, एक सब्ज़ी|तीन मार्ग, एक भाजी
+Going to the bazaar|बाज़ार जाना|बाजारात जाणे
+10 minute apps|10 मिनट वाली ऐप|10 मिनिटांची अ‍ॅप
+Bazaar jaane mein kitna lagta hai?|बाज़ार जाने में कितना लगता है?|बाजारात जायला किती लागते?
+Bazaar trips|बाज़ार के चक्कर|बाजाराच्या फेऱ्या
+and {} of your time|और आपका {} समय|आणि तुमचा {} वेळ
+Delivery from here|यहाँ से डिलीवरी|इथून डिलिव्हरी
+or ₹0 when each basket is above {}|या ₹0, जब हर टोकरी {} से ऊपर हो|किंवा ₹0, प्रत्येक टोपली {} च्या वर असेल तर
+The sliders start with example numbers. This is only the cost of getting the sabzi home, not the sabzi itself.|शुरू के आँकड़े उदाहरण हैं। यह सिर्फ़ सब्ज़ी घर लाने का ख़र्च है, सब्ज़ी का नहीं।|सुरुवातीचे आकडे उदाहरण आहेत. हा फक्त भाजी घरी आणण्याचा खर्च आहे, भाजीचा नाही.
+Aur fayde|और फ़ायदे|आणखी फायदे
+Start with today's sabzi|आज की सब्ज़ी से शुरू करें|आजच्या भाजीपासून सुरू करा
+Asha|आशा|आशा
+Imran|इमरान|इम्रान
+Meena|मीना|मीना
+{} homes order together, delivery is free for all|{} घर साथ मँगाएँ, सबकी डिलीवरी मुफ़्त|{} घरे एकत्र मागवतात, सर्वांची डिलिव्हरी मोफत
+Parchi do, sabzi lo|पर्ची दें, सब्ज़ी लें|चिठ्ठी द्या, भाजी घ्या
+Write, paste or speak your list. We fill the basket.|पर्ची लिखें, पेस्ट करें या बोलें। टोकरी हम भरेंगे।|यादी लिहा, पेस्ट करा किंवा बोला. टोपली आम्ही भरू.
+aadha kilo tamatar|आधा किलो टमाटर|अर्धा किलो टोमॅटो
+1 kilo aloo|1 किलो आलू|1 किलो बटाटा
+dhaniya 10 ka|धनिया 10 का|कोथिंबीर 10 ची
+{} mein tokri|{} में टोकरी|{} मध्ये टोपली
+You set the money|पैसे आप तय करें|पैसे तुम्ही ठरवा
+Same day, every week|हर हफ़्ते, उसी दिन|दर आठवड्याला, त्याच दिवशी
+Breakfast|नाश्ता|नाश्ता
+Lunch|दोपहर का खाना|दुपारचे जेवण
+Snack|शाम का नाश्ता|संध्याकाळचा नाश्ता
+Dinner|रात का खाना|रात्रीचे जेवण
+Easy|आसान|सोपे
+Medium|मध्यम|मध्यम
+Needs time|समय लगता है|वेळ लागतो
+{} kg|{} किलो|{} किलो
+Fine for upvas|उपवास में चलेगा|उपवासाला चालते
+No onion, no garlic|बिना प्याज़, बिना लहसुन|कांदा नाही, लसूण नाही
+Quick|झटपट|झटपट
+{}{} min|{}{} मिनट|{}{} मि
+{}, about {} a person|{}, एक व्यक्ति का लगभग {}|{}, एका व्यक्तीला सुमारे {}
+Good in {}|{} में अच्छा|{} मध्ये छान
+Shukla|शुक्ल|शुक्ल
+Krishna|कृष्ण|कृष्ण
+Aaj ka panna|आज का पन्ना|आजचे पान
+{} is {}. {}|{2} को {1} है। {3}|{2} {1} आहे. {3}
+Sabzi that is good in {}, and what to cook with it.|{} में अच्छी मिलने वाली सब्ज़ी, और उससे क्या बनाएँ।|{} मध्ये चांगली मिळणारी भाजी, आणि तिचे काय बनवायचे.
+Get the {} sabzi, {}|{-2} की सब्ज़ी लें, {-1}|{-2} ची भाजी घ्या, {-1}
+Kal|कल|उद्या
+Aaj|आज|आज
+{} kya banayein?|{} क्या बनाएँ?|{} काय बनवायचे?
+All {} dishes {}|सब {} डिश {}|सर्व {} पदार्थ {}
+Open the calendar|कैलेंडर खोलें|कॅलेंडर उघडा
+Sun|रवि|रवि
+Mon|सोम|सोम
+Tue|मंगल|मंगळ
+Wed|बुध|बुध
+Thu|गुरु|गुरु
+Fri|शुक्र|शुक्र
+Sat|शनि|शनि
+Add all, {}|सब जोड़ें, {}|सगळे घ्या, {}
+A normal, good day|एक सामान्य, अच्छा दिन|एक साधा, छान दिवस
+Nothing special on the calendar. Cook what is fresh in {}.|कैलेंडर में आज कुछ ख़ास नहीं। {} की ताज़ी सब्ज़ी बनाएँ।|कॅलेंडरवर खास काही नाही. {} मधली ताजी भाजी बनवा.
+Good to cook that day|उस दिन क्या बनाएँ|त्या दिवशी काय बनवावे
+Month before|पिछला महीना|मागचा महिना
+Next month|अगला महीना|पुढचा महिना
+Festival|त्योहार|सण
+Upvas|उपवास|उपवास
+Special day|ख़ास दिन|खास दिवस
+Small numbers are the tithi at sunrise in Nanded. Festival dates can differ by a day between calendars, and Eid depends on the moon.|छोटे अंक नांदेड़ में सूर्योदय की तिथि हैं। अलग पंचांग में त्योहार एक दिन आगे-पीछे हो सकता है, और ईद चाँद पर निर्भर है।|लहान अंक नांदेडमधील सूर्योदयाची तिथी आहेत. वेगवेगळ्या पंचांगात सण एक दिवस पुढे-मागे असू शकतो, आणि ईद चंद्रावर अवलंबून असते.
+For today|आज के लिए|आजसाठी
+No onion, garlic|बिना प्याज़ लहसुन|कांदा लसूण नाही
+Under 25 min|25 मिनट के अंदर|25 मिनिटांच्या आत
+Tiffin|टिफ़िन|डबा
+Light|हल्का|हलके
+Aaj kya banayein?|आज क्या बनाएँ?|आज काय बनवायचे?
+Pick of the day|आज की पसंद|आजची निवड
+About {} a person|एक व्यक्ति का लगभग {-1}|एका व्यक्तीला सुमारे {-1}
+Nothing here right now. Try another filter.|अभी यहाँ कुछ नहीं। दूसरा चुनाव आज़माएँ।|सध्या इथे काही नाही. दुसरा पर्याय निवडा.
+Seven dinners, one basket|सात रात का खाना, एक टोकरी|सात रात्रींचे जेवण, एक टोपली
+Compare two dishes|दो डिश की तुलना करें|दोन पदार्थांची तुलना करा
+Time, cost and work|समय, ख़र्च और मेहनत|वेळ, खर्च आणि कष्ट
+How to pick, cut and keep|कैसे चुनें, काटें और रखें|कसे निवडावे, चिरावे आणि ठेवावे
+In your basket|आपकी टोकरी में|तुमच्या टोपलीत
+Add {}, {}|{} जोड़ें, {}|{} घ्या, {}
+Fresh|ताज़ा|ताजे
+{} min|{} मिनट|{} मि
+At home|घर में|घरात
+Compare with {}|{} से तुलना करें|{} शी तुलना करा
+Or make this|या यह बनाएँ|किंवा हे बनवा
+People|लोग|माणसे
+One person less|एक व्यक्ति कम|एक जण कमी
+One person more|एक व्यक्ति और|आणखी एक जण
+About {}|लगभग {}|सुमारे {}
+a person|एक व्यक्ति|एका व्यक्तीला
+Method|विधि|कृती
+Cook with me|मेरे साथ पकाएँ|माझ्यासोबत बनवा
+Kitchen tip|रसोई की बात|स्वयंपाकघरातील टीप
+Serve with {}.|इसके साथ परोसें: {}।|यासोबत वाढा: {}.
+Sabzi list|सब्ज़ी की सूची|भाजीची यादी
+For {}. Untick what you have at home.|{} के लिए। जो घर में है उसका निशान हटाएँ।|{} साठी. घरात आहे त्याची खूण काढा.
+From your kitchen|आपकी रसोई से|तुमच्या स्वयंपाकघरातून
+Send the list on WhatsApp|सूची WhatsApp पर भेजें|यादी WhatsApp वर पाठवा
+What is good in it|इसमें क्या अच्छा है|यात काय चांगले आहे
+for {}|{} के लिए|{} साठी
+Ready|तैयार|तयार
+Step {} of {}|कदम {}, कुल {}|पायरी {}, एकूण {}
+Khana taiyaar!|खाना तैयार!|जेवण तयार!
+Serve {} with {}.|{1} को इसके साथ परोसें: {2}।|{1} यासोबत वाढा: {2}.
+Plan the next one|अगली डिश सोचें|पुढचा पदार्थ ठरवा
+Stop timer|टाइमर रोकें|टायमर थांबवा
+Start {} min timer|{-1} मिनट का टाइमर|{-1} मिनिटांचा टायमर
+Read it to me|पढ़कर सुनाएँ|वाचून दाखवा
+Done|हो गया|झाले
+Next step|अगला कदम|पुढची पायरी
+Stop cooking|पकाना बंद करें|स्वयंपाक थांबवा
+Back|पीछे|मागे
+Dish {}|डिश {}|पदार्थ {}
+Quicker|जल्दी बनता है|लवकर होतो
+{} min|{} मिनट|{} मि
+{} min{}|{} मिनट{}|{} मि{}
+Sabzi cost, one person|सब्ज़ी का ख़र्च, एक व्यक्ति|भाजीचा खर्च, एक व्यक्ती
+Cheaper|सस्ता|स्वस्त
+Work|मेहनत|कष्ट
+Less work|कम मेहनत|कमी कष्ट
+Kinds of sabzi|कितनी तरह की सब्ज़ी|किती प्रकारच्या भाज्या
+More variety|ज़्यादा तरह|जास्त प्रकार
+Best for|कब अच्छा|कधी छान
+Good to know|जान लें|माहीत असू द्या
+Deep fried|तला हुआ|तळलेले
+Has onion or garlic|प्याज़ या लहसुन है|कांदा किंवा लसूण आहे
+What is in it|इसमें क्या है|यात काय आहे
+Eat with|इसके साथ खाएँ|यासोबत खा
+Which one today?|आज कौन सा?|आज कोणता?
+Make this|यह बनाएँ|हे बनवा
+Cook at home|घर पर पकाएँ|घरी बनवा
+Not cooking|खाना नहीं बनेगा|स्वयंपाक नाही
+Another dish for {}|{} के लिए दूसरी डिश|{} साठी दुसरा पदार्थ
+{} on {}|{2} को {1}|{2} ला {1}
+All in your basket|सब टोकरी में है|सगळे टोपलीत आहे
+Is hafte ka menu|इस हफ़्ते का मेन्यू|या आठवड्याचा मेन्यू
+One main dish a day for|रोज़ एक मुख्य डिश, इतने लोगों के लिए:|रोज एक मुख्य पदार्थ, इतक्या जणांसाठी:
+One basket for all|सबके लिए एक टोकरी|सगळ्यासाठी एक टोपली
+Leafy sabzi keeps for two or three days. For the later days, order it fresh or use a weekly basket.|पत्तेदार सब्ज़ी दो-तीन दिन ही चलती है। बाद के दिनों के लिए ताज़ी मँगाएँ या हफ़्ते की टोकरी लें।|पालेभाजी दोन-तीन दिवसच टिकते. नंतरच्या दिवसांसाठी ताजी मागवा किंवा आठवड्याची टोपली घ्या.
+{} for the week added|हफ़्ते के लिए {} जोड़े|आठवड्यासाठी {} टाकले
+How to keep|कैसे रखें|कसे ठेवावे
+All year|साल भर|वर्षभर
+Cook with {}|{} से बनाएँ|{} पासून बनवा
+Known for|किसके लिए जाना जाता है|कशासाठी ओळखले जाते
+How to pick|कैसे चुनें|कसे निवडावे
+How to cut|कैसे काटें|कसे चिरावे
+Best season|सबसे अच्छा मौसम|सर्वोत्तम हंगाम
+Food facts come from public tables of the US FDA and the Arkansas Department of Health. They are general facts, not medical advice.|खाने की जानकारी US FDA और Arkansas Department of Health की सार्वजनिक तालिकाओं से है। यह सामान्य जानकारी है, डॉक्टर की सलाह नहीं।|अन्नाची माहिती US FDA आणि Arkansas Department of Health च्या सार्वजनिक तक्त्यांतून आहे. ही सामान्य माहिती आहे, वैद्यकीय सल्ला नाही.
+Watch it being cut|कटते हुए देखें|चिरताना पहा
+More about it|इसके बारे में और|याबद्दल आणखी
+Cutting the {} for {}|{2} के लिए {1} काट रहे हैं|{2} साठी {1} चिरत आहोत
+Cutting a {}|{} काट रहे हैं|{} चिरत आहोत
+Play again|फिर से चलाएँ|पुन्हा दाखवा
+{} for {} added|{2} के लिए {1} जोड़े|{2} साठी {1} टाकले
+All of it is already in your basket|सब पहले से टोकरी में है|सगळे आधीच टोपलीत आहे
+Today|आज|आज
+Tomorrow|कल|उद्या
+{}, {} to {}|{}, {} से {}|{}, {} ते {}
+Waiting for payment|पेमेंट बाक़ी|पेमेंट बाकी
+Order received|ऑर्डर मिला|ऑर्डर मिळाली
+Cancelled|रद्द|रद्द
+No internet. Please check your connection.|इंटरनेट नहीं है। अपना कनेक्शन देखें।|इंटरनेट नाही. तुमचे कनेक्शन तपासा.
+Something went wrong|कुछ गड़बड़ हो गई|काहीतरी चुकले
+Show|दिखाएँ|दाखवा
+{} more digit{} needed|{1} अंक और चाहिए|आणखी {1} अंक हवेत
+Tick this first|पहले इस पर निशान लगाएँ|आधी यावर खूण करा
+Please fill this in|इसे भरें|हे भरा
+Use at least {} {}|कम से कम {} {}|किमान {} {}
+Must be {} or more|{} या उससे ज़्यादा होना चाहिए|{} किंवा जास्त हवे
+Must be {} or less|{} या उससे कम होना चाहिए|{} किंवा कमी हवे
+Enter all {} digits|पूरे {} अंक लिखें|सर्व {} अंक लिहा
+Write a full number|पूरा अंक लिखें|पूर्ण अंक लिहा
+Hide|छिपाएँ|लपवा
+Yes|हाँ|हो
+The map could not open here. You can still use the buttons below.|नक्शा यहाँ नहीं खुला। नीचे के बटन फिर भी चलेंगे।|नकाशा इथे उघडला नाही. खालची बटणे तरी चालतील.
+Rider|राइडर|रायडर
+Location is blocked. Allow it from the icon beside the web address, then try again.|लोकेशन बंद है। वेब पते के पास वाले निशान से इजाज़त दें, फिर कोशिश करें।|लोकेशन बंद आहे. वेब पत्त्याजवळच्या चिन्हातून परवानगी द्या, मग पुन्हा प्रयत्न करा.
+We could not find your location. Search your area or move the map instead.|आपकी लोकेशन नहीं मिली। अपना इलाका खोजें या नक्शा खिसकाएँ।|तुमचे लोकेशन सापडले नाही. तुमचा परिसर शोधा किंवा नकाशा सरकवा.
+This device cannot share its location. Search your area instead.|यह फ़ोन या कंप्यूटर लोकेशन नहीं दे सकता। अपना इलाका खोजें।|हा फोन किंवा संगणक लोकेशन देऊ शकत नाही. तुमचा परिसर शोधा.
+A new version is ready|नया वर्ज़न तैयार है|नवीन आवृत्ती तयार आहे
+Refresh|ताज़ा करें|रिफ्रेश करा
+No internet. Showing the last saved prices.|इंटरनेट नहीं है। पिछले दाम दिख रहे हैं।|इंटरनेट नाही. मागचे भाव दिसत आहेत.
+This browser cannot show alerts here.|इस ब्राउज़र में सूचना नहीं आ सकती।|या ब्राउझरमध्ये सूचना येऊ शकत नाहीत.
+Alerts are blocked. Allow them from the icon beside the web address.|सूचना बंद है। वेब पते के पास वाले निशान से इजाज़त दें।|सूचना बंद आहेत. वेब पत्त्याजवळच्या चिन्हातून परवानगी द्या.
+Alerts could not be turned on. Check your internet and try again.|सूचना चालू नहीं हुई। इंटरनेट देखकर फिर कोशिश करें।|सूचना सुरू झाली नाही. इंटरनेट तपासून पुन्हा प्रयत्न करा.
+Just now|अभी|आत्ताच
+{} min ago|{} मिनट पहले|{} मिनिटांपूर्वी
+Earlier|पहले|आधीच्या
+Rider login|राइडर लॉग इन|रायडर लॉग इन
+6 digit PIN{}|6 अंक का PIN{}|6 अंकी PIN{}
+Turn on location so customers can see you coming|लोकेशन चालू करें ताकि ग्राहक आपको आते देख सके|लोकेशन सुरू करा म्हणजे ग्राहक तुम्हाला येताना पाहू शकेल
+You have a new delivery|आपको नई डिलीवरी मिली है|तुम्हाला नवीन डिलिव्हरी मिळाली
+, {} km, about {} min|, {} किमी, लगभग {} मिनट|, {} किमी, सुमारे {} मि
+{} {} to do|{1} डिलीवरी बाक़ी|{1} डिलिव्हरी बाकी
+You are free right now|अभी आप ख़ाली हैं|सध्या तुम्ही मोकळे आहात
+Get an alert for each new delivery|हर नई डिलीवरी की सूचना पाएँ|प्रत्येक नव्या डिलिव्हरीची सूचना मिळवा
+Even when the phone is locked.|फ़ोन लॉक हो तब भी।|फोन लॉक असला तरी.
+Keep this screen open while riding, so the customer can see you on the map.|चलाते समय यह स्क्रीन खुली रखें, ताकि ग्राहक आपको नक्शे पर देख सके।|गाडी चालवताना ही स्क्रीन उघडी ठेवा, म्हणजे ग्राहक तुम्हाला नकाशावर पाहू शकेल.
+No deliveries yet|अभी कोई डिलीवरी नहीं|अजून डिलिव्हरी नाही
+New ones appear here by themselves.|नई डिलीवरी यहाँ अपने आप आएगी।|नवीन डिलिव्हरी इथे आपोआप येईल.
+, {} km|, {} किमी|, {} किमी
+Take|लेने हैं|घ्यायचे
+You told the shop: {}|आपने दुकान को बताया: {-1}|तुम्ही दुकानाला सांगितले: {-1}
+Order {}, {}{}|ऑर्डर {}, {}{}|ऑर्डर {}, {}{}
+{} items in the bag|थैली में {} चीज़ें|पिशवीत {} वस्तू
+Directions|रास्ता देखें|रस्ता पहा
+Deliver|दे दिया|पोहोचवले
+Can't deliver?|नहीं दे पा रहे?|देता येत नाही?
+Hello {}|नमस्ते {}|नमस्कार {}
+To deliver|देने हैं|द्यायचे
+Done today|आज हो गए|आज झाले
+Cash with you|आपके पास नक़द|तुमच्याकडे रोख
+I have taken|मैंने ले लिए|मी घेतले
+Already paid online. Do not take money.|ऑनलाइन पेमेंट हो चुका है। पैसे न लें।|ऑनलाइन पैसे भरले आहेत. पैसे घेऊ नका.
+Customer's 4 digit code|ग्राहक का 4 अंक का कोड|ग्राहकाचा 4 अंकी कोड
+Delivered. Well done!|पहुँच गया। शाबाश!|पोहोचले. शाब्बास!
+Customer does not answer|ग्राहक फ़ोन नहीं उठा रहा|ग्राहक फोन उचलत नाही
+Address not found|पता नहीं मिला|पत्ता सापडला नाही
+Customer refused the order|ग्राहक ने लेने से मना किया|ग्राहकाने घ्यायला नकार दिला
+Vehicle problem|गाड़ी में ख़राबी|गाडीत बिघाड
+What is the problem?|क्या दिक़्क़त है?|काय अडचण आहे?
+The shop is told at once. The order stays with you until they decide.|दुकान को तुरंत बताया जाएगा। उनके फ़ैसले तक ऑर्डर आपके पास रहेगा।|दुकानाला लगेच कळवले जाईल. त्यांचा निर्णय होईपर्यंत ऑर्डर तुमच्याकडे राहील.
+The shop has been told|दुकान को बता दिया|दुकानाला कळवले
+Alerts are on|सूचना चालू है|सूचना सुरू आहे
+Could not open|नहीं खुल पाया|उघडता आले नाही
+A Gali order is paid on delivery|गली ऑर्डर का पेमेंट डिलीवरी पर होता है|गल्ली ऑर्डरचे पैसे डिलिव्हरीच्या वेळी द्यायचे असतात
+A Gali order needs at least 2 homes|गली ऑर्डर में कम से कम 2 घर चाहिए|गल्ली ऑर्डरसाठी किमान 2 घरे हवीत
+An item is no longer sold. Please refresh.|एक चीज़ अब नहीं बिकती। पेज ताज़ा करें।|एक वस्तू आता विक्रीत नाही. पेज रिफ्रेश करा.
+Choose a delivery time|डिलीवरी का समय चुनें|डिलिव्हरीची वेळ निवडा
+Choose how to pay|पेमेंट का तरीका चुनें|पैसे कसे द्यायचे ते निवडा
+Choose what goes in the basket|चुनें कि टोकरी में क्या चाहिए|टोपलीत काय हवे ते निवडा
+Choose what it is|चुनें कि यह क्या है|हे काय आहे ते निवडा
+Choose what was not good|चुनें कि क्या अच्छा नहीं था|काय चांगले नव्हते ते निवडा
+Enter a valid 10 digit mobile number|सही 10 अंक का मोबाइल नंबर लिखें|योग्य 10 अंकी मोबाईल नंबर लिहा
+Gali orders are not open right now|गली ऑर्डर अभी खुले नहीं हैं|गल्ली ऑर्डर सध्या सुरू नाहीत
+Item not found|यह चीज़ नहीं मिली|ही वस्तू सापडली नाही
+Log in to use your Gullak|गुल्लक इस्तेमाल करने के लिए लॉग इन करें|गल्ला वापरण्यासाठी लॉग इन करा
+Neighbours in a Gali order choose the same delivery time|गली ऑर्डर में सब पड़ोसी एक ही समय चुनते हैं|गल्ली ऑर्डरमध्ये सर्व शेजारी एकच वेळ निवडतात
+Not found|नहीं मिला|सापडले नाही
+Online payment did not start. Try again or choose cash on delivery.|ऑनलाइन पेमेंट शुरू नहीं हुआ। फिर कोशिश करें या डिलीवरी पर नक़द चुनें।|ऑनलाइन पेमेंट सुरू झाले नाही. पुन्हा प्रयत्न करा किंवा डिलिव्हरीच्या वेळी रोख निवडा.
+Online payment is not available|ऑनलाइन पेमेंट उपलब्ध नहीं है|ऑनलाइन पेमेंट उपलब्ध नाही
+PIN must be 6 digits|PIN 6 अंक का होना चाहिए|PIN 6 अंकी हवा
+Payment could not be verified|पेमेंट की पुष्टि नहीं हुई|पेमेंटची खात्री झाली नाही
+Please check the list|अपनी सूची देखें|यादी तपासा
+Please choose a coming date|आने वाली तारीख़ चुनें|येणारी तारीख निवडा
+Please choose a day|दिन चुनें|दिवस निवडा
+Please log in|लॉग इन करें|लॉग इन करा
+Please refresh your basket|अपनी टोकरी ताज़ा करें|तुमची टोपली रिफ्रेश करा
+Please try again|फिर कोशिश करें|पुन्हा प्रयत्न करा
+Prices have changed. Please check your basket again.|दाम बदल गए हैं। टोकरी एक बार फिर देखें।|भाव बदलले आहेत. टोपली पुन्हा एकदा पहा.
+Report not found|शिकायत नहीं मिली|तक्रार सापडली नाही
+Start the basket again first|पहले टोकरी फिर शुरू करें|आधी टोपली पुन्हा सुरू करा
+That delivery time has closed. Please choose another.|यह डिलीवरी समय बंद हो गया। दूसरा चुनें।|ही डिलिव्हरीची वेळ संपली. दुसरी निवडा.
+That delivery time just filled up. Please choose another.|यह डिलीवरी समय अभी भर गया। दूसरा चुनें।|ही डिलिव्हरीची वेळ आत्ताच भरली. दुसरी निवडा.
+That mobile number is already added|यह मोबाइल नंबर पहले से जुड़ा है|हा मोबाईल नंबर आधीच जोडलेला आहे
+The current password is wrong|अभी का पासवर्ड ग़लत है|सध्याचा पासवर्ड चुकीचा आहे
+The map search did not answer. Move the map by hand instead.|नक्शे की खोज ने जवाब नहीं दिया। नक्शा हाथ से खिसकाएँ।|नकाशा शोधाने उत्तर दिले नाही. नकाशा हाताने सरकवा.
+The map search is busy. Try again in a moment.|नक्शे की खोज व्यस्त है। थोड़ी देर में कोशिश करें।|नकाशा शोध व्यस्त आहे. थोड्या वेळाने प्रयत्न करा.
+The shop is closed right now|अभी दुकान बंद है|सध्या दुकान बंद आहे
+This Gali order was not found|यह गली ऑर्डर नहीं मिला|ही गल्ली ऑर्डर सापडली नाही
+This browser cannot receive alerts|इस ब्राउज़र में सूचना नहीं आ सकती|या ब्राउझरमध्ये सूचना येऊ शकत नाहीत
+This coupon does not work|यह कूपन नहीं चलता|हे कूपन चालत नाही
+This number already has 3 weekly baskets. Change one of them instead.|इस नंबर पर पहले से 3 हफ़्ते की टोकरियाँ हैं। उनमें से एक बदलें।|या नंबरवर आधीच 3 आठवड्याच्या टोपल्या आहेत. त्यातील एक बदला.
+This number already has an account. Log in instead.|इस नंबर पर पहले से खाता है। लॉग इन करें।|या नंबरवर आधीच खाते आहे. लॉग इन करा.
+This order can no longer be reported here. Please message the shop.|इस ऑर्डर की शिकायत अब यहाँ नहीं हो सकती। दुकान को मैसेज करें।|या ऑर्डरची तक्रार आता इथे करता येणार नाही. दुकानाला मेसेज करा.
+This order cannot be rated now|इस ऑर्डर को अभी रेटिंग नहीं दे सकते|या ऑर्डरला सध्या रेटिंग देता येणार नाही
+This order has already moved on. Please refresh.|यह ऑर्डर आगे बढ़ चुका है। पेज ताज़ा करें।|ही ऑर्डर पुढे गेली आहे. पेज रिफ्रेश करा.
+This report is already answered|इस शिकायत का जवाब दिया जा चुका है|या तक्रारीचे उत्तर दिले आहे
+This weekly basket was stopped|यह हफ़्ते की टोकरी बंद हो चुकी है|ही आठवड्याची टोपली बंद झाली आहे
+Too large|बहुत बड़ा है|खूप मोठे आहे
+Too many addresses|बहुत ज़्यादा पते हैं|खूप जास्त पत्ते आहेत
+Too many tries. Please wait and try again.|बहुत बार कोशिश हुई। थोड़ा रुककर फिर करें।|खूप वेळा प्रयत्न झाला. थोडे थांबून पुन्हा करा.
+Weekly basket not found|हफ़्ते की टोकरी नहीं मिली|आठवड्याची टोपली सापडली नाही
+Wrong code. Ask the customer for the 4 digit code in their app.|ग़लत कोड। ग्राहक से उनकी ऐप का 4 अंक का कोड पूछें।|चुकीचा कोड. ग्राहकाला त्यांच्या अ‍ॅपमधील 4 अंकी कोड विचारा.
+Wrong number or PIN|ग़लत नंबर या PIN|चुकीचा नंबर किंवा PIN
+Wrong number or password|ग़लत नंबर या पासवर्ड|चुकीचा नंबर किंवा पासवर्ड
+Wrong password|ग़लत पासवर्ड|चुकीचा पासवर्ड
+You have already used this coupon|आप यह कूपन इस्तेमाल कर चुके हैं|तुम्ही हे कूपन आधीच वापरले आहे
+Your Gullak has changed. Please check your basket again.|आपका गुल्लक बदल गया है। टोकरी फिर से देखें।|तुमचा गल्ला बदलला आहे. टोपली पुन्हा पहा.
+Your order is already packed. Please call the shop.|आपका ऑर्डर पैक हो चुका है। दुकान को फ़ोन करें।|तुमची ऑर्डर पॅक झाली आहे. दुकानाला फोन करा.
+Minimum order is ₹{}|कम से कम ऑर्डर ₹{} है|किमान ऑर्डर ₹{} आहे
+Only {} packs are in stock|सिर्फ़ {} पैक बचे हैं|फक्त {} पॅक शिल्लक आहेत
+Please check: {}|एक बार देखें: {}|एकदा तपासा: {}
+Sorry, we deliver only within {} km of the shop|माफ़ करें, हम दुकान से सिर्फ़ {} किमी तक पहुँचाते हैं|माफ करा, आम्ही दुकानापासून फक्त {} किमीपर्यंत पोहोचवतो
+The basket must be at least ₹{}|टोकरी कम से कम ₹{} की होनी चाहिए|टोपली किमान ₹{} ची हवी
+This address is more than {} m from {}. Start a Gali order for your own gali.|यह पता {2} से {1} मी से ज़्यादा दूर है। अपनी गली का ऑर्डर शुरू करें।|हा पत्ता {2} पासून {1} मी पेक्षा जास्त दूर आहे. तुमच्या गल्लीची ऑर्डर सुरू करा.
+This coupon needs an order of ₹{}|इस कूपन के लिए ₹{} का ऑर्डर चाहिए|या कूपनसाठी ₹{} ची ऑर्डर हवी
+Margashirsha|मार्गशीर्ष|मार्गशीर्ष
+Paush|पौष|पौष
+Magh|माघ|माघ
+Phalgun|फाल्गुन|फाल्गुन
+Chaitra|चैत्र|चैत्र
+Vaishakh|वैशाख|वैशाख
+Jyeshtha|ज्येष्ठ|ज्येष्ठ
+Ashadh|आषाढ़|आषाढ
+Shravan|श्रावण|श्रावण
+Bhadrapad|भाद्रपद|भाद्रपद
+Ashwin|आश्विन|आश्विन
+Kartik|कार्तिक|कार्तिक
+Banana|केला|केळी
+Papaya|पपीता|पपई
+Ekadashi|एकादशी|एकादशी
+Many homes keep upvas today. Potato, fruits and kakdi are the usual choice. Rules differ from home to home.|आज कई घरों में उपवास होता है। आलू, फल और खीरा आम तौर पर चलते हैं। नियम हर घर के अलग होते हैं।|आज अनेक घरांत उपवास असतो. बटाटा, फळे आणि काकडी सहसा चालतात. नियम घरोघरी वेगळे असतात.
+Ekadashi is {}. Get your upvas aloo and fruits in time.|एकादशी {} है। उपवास के आलू और फल समय पर मँगाएँ।|एकादशी {} आहे. उपवासाचे बटाटे आणि फळे वेळेत मागवा.
+Sankashti Chaturthi|संकष्टी चतुर्थी|संकष्टी चतुर्थी
+Upvas until the moon is seen, then a full meal without onion and garlic in many homes.|चाँद दिखने तक उपवास, फिर कई घरों में बिना प्याज़-लहसुन का खाना।|चंद्रोदयापर्यंत उपवास, मग अनेक घरांत कांदा-लसूण नसलेले जेवण.
+Sankashti is {}. Sabzi for the upvas and for the thali after moonrise.|संकष्टी {} है। उपवास और चाँद निकलने के बाद की थाली के लिए सब्ज़ी।|संकष्टी {} आहे. उपवासासाठी आणि चंद्रोदयानंतरच्या ताटासाठी भाजी.
+Angarki Chaturthi|अंगारकी चतुर्थी|अंगारकी चतुर्थी
+A Sankashti that falls on a Tuesday. The only one in 2027.|मंगलवार को आने वाली संकष्टी। 2027 में सिर्फ़ एक।|मंगळवारी येणारी संकष्टी. 2027 मध्ये फक्त एक.
+Angarki Chaturthi is {}. Get your upvas aloo and fruits in time.|अंगारकी चतुर्थी {} है। उपवास के आलू और फल समय पर मँगाएँ।|अंगारकी चतुर्थी {} आहे. उपवासाचे बटाटे आणि फळे वेळेत मागवा.
+New Year's Eve|साल की आख़िरी शाम|वर्षाची शेवटची संध्याकाळ
+Friends at home? One big pan of pav bhaji feeds everyone.|दोस्त घर पर? पाव भाजी का एक बड़ा तवा सबका पेट भर देगा।|मित्र घरी? पावभाजीचा एक मोठा तवा सगळ्यांना पुरेल.
+Capsicum|शिमला मिर्च|ढोबळी मिरची
+Green Peas|मटर|वाटाणा
+New Year's Eve is {}. Pav bhaji party? The sabzi is one tap away.|साल की आख़िरी शाम {} है। पाव भाजी पार्टी? सब्ज़ी एक टैप में।|वर्षाची शेवटची संध्याकाळ {} आहे. पावभाजी पार्टी? भाजी एका टॅपवर.
+New Year|नया साल|नवीन वर्ष
+Start the year with something sweet and something green.|साल की शुरुआत कुछ मीठे और कुछ हरे से करें।|वर्षाची सुरुवात काहीतरी गोड आणि हिरव्याने करा.
+Spinach|पालक|पालक
+New Year is {}. Winter carrots are here, so gajar halwa it is.|नया साल {} है। सर्दी की गाजर आ गई है, तो गाजर हलवा हो जाए।|नवीन वर्ष {} आहे. हिवाळी गाजरे आली आहेत, मग गाजर हलवा होऊ दे.
+Bhogi|भोगी|भोगी
+The day of Bhogichi bhaji: every winter sabzi in one pan, with bajra bhakri and sesame.|भोगी की भाजी का दिन: सर्दी की हर सब्ज़ी एक साथ, तिल वाली बाजरे की भाकरी के साथ।|भोगीच्या भाजीचा दिवस: हिवाळ्यातील सर्व भाज्या एकत्र, तीळ लावलेल्या बाजरीच्या भाकरीसोबत.
+Brinjal|बैंगन|वांगी
+Bhogi is {}. All the sabzi for Bhogichi bhaji, in one tap.|भोगी {} है। भोगी की भाजी की सारी सब्ज़ी, एक टैप में।|भोगी {} आहे. भोगीच्या भाजीसाठी सगळी भाजी, एका टॅपवर.
+Makar Sankranti|मकर संक्रांति|मकर संक्रांत
+Tilgul ghya, god god bola. Kites outside, winter sabzi inside.|तिलगुल घ्या, गोड गोड बोला। बाहर पतंग, अंदर सर्दी की सब्ज़ी।|तिळगूळ घ्या, गोड गोड बोला. बाहेर पतंग, घरात हिवाळी भाजी.
+Makar Sankranti is {}. Tilgul ghya, god god bola!|मकर संक्रांति {} है। तिलगुल घ्या, गोड गोड बोला!|मकर संक्रांत {} आहे. तिळगूळ घ्या, गोड गोड बोला!
+Republic Day|गणतंत्र दिवस|प्रजासत्ताक दिन
+A holiday morning asks for poha and time at the table.|छुट्टी की सुबह पोहा और सबके साथ समय माँगती है।|सुट्टीची सकाळ म्हणजे पोहे आणि सगळ्यांसोबत वेळ.
+Republic Day is {}. Holiday breakfast: kanda poha.|गणतंत्र दिवस {} है। छुट्टी का नाश्ता: कांदा पोहा।|प्रजासत्ताक दिन {} आहे. सुट्टीचा नाश्ता: कांदा पोहे.
+Ganesh Jayanti|गणेश जयंती|गणेश जयंती
+Maghi Ganpati. A thali without onion and garlic in many homes.|माघी गणपति। कई घरों में बिना प्याज़-लहसुन की थाली।|माघी गणपती. अनेक घरांत कांदा-लसूण नसलेले ताट.
+Cabbage|पत्ता गोभी|पत्ता कोबी
+Ganesh Jayanti is {}. Sabzi for a no onion, no garlic thali.|गणेश जयंती {} है। बिना प्याज़-लहसुन की थाली के लिए सब्ज़ी।|गणेश जयंती {} आहे. कांदा-लसूण नसलेल्या ताटासाठी भाजी.
+Vasant Panchami|वसंत पंचमी|वसंत पंचमी
+Yellow clothes and yellow food.|पीले कपड़े और पीला खाना।|पिवळे कपडे आणि पिवळे जेवण.
+Sweet Corn|मकई|मका
+Vasant Panchami is {}. Something yellow on the plate?|वसंत पंचमी {} है। थाली में कुछ पीला?|वसंत पंचमी {} आहे. ताटात काहीतरी पिवळे?
+Shiv Jayanti|शिव जयंती|शिवजयंती
+Jai Shivray! Bhakri, bharit and kanda for the day.|जय शिवराय! आज भाकरी, भरीत और कांदा।|जय शिवराय! आज भाकरी, भरीत आणि कांदा.
+Shiv Jayanti is {}. Baingan bharta and bhakri for the table.|शिव जयंती {} है। बैंगन भरता और भाकरी हो जाए।|शिवजयंती {} आहे. वांग्याचे भरीत आणि भाकरी होऊ दे.
+Maha Shivratri|महाशिवरात्रि|महाशिवरात्री
+A full day of upvas for many homes. Potato, fruits and dahi.|कई घरों में पूरे दिन का उपवास। आलू, फल और दही।|अनेक घरांत दिवसभर उपवास. बटाटा, फळे आणि दही.
+Maha Shivratri is {}. Upvas aloo and fruits, delivered in time.|महाशिवरात्रि {} है। उपवास के आलू और फल, समय पर।|महाशिवरात्री {} आहे. उपवासाचे बटाटे आणि फळे, वेळेत.
+Ramzan|रमज़ान|रमजान
+Fruits, lemon and pakora sabzi for iftar. The first day depends on the moon.|इफ़्तार के लिए फल, नींबू और पकौड़े की सब्ज़ी। पहला दिन चाँद पर निर्भर है।|इफ्तारसाठी फळे, लिंबू आणि भज्यांची भाजी. पहिला दिवस चंद्रावर अवलंबून.
+Ramzan Mubarak. Fresh fruits and lemon for iftar, every day.|रमज़ान मुबारक। इफ़्तार के लिए ताज़े फल और नींबू, रोज़।|रमजान मुबारक. इफ्तारसाठी ताजी फळे आणि लिंबू, रोज.
+Ramzan Eid|रमज़ान ईद|रमजान ईद
+Eid Mubarak! Onion, coriander and lemon for the big meal. The day depends on the moon.|ईद मुबारक! दावत के लिए प्याज़, धनिया और नींबू। दिन चाँद पर निर्भर है।|ईद मुबारक! मेजवानीसाठी कांदा, कोथिंबीर आणि लिंबू. दिवस चंद्रावर अवलंबून.
+Eid is {}, if the moon is seen. Eid Mubarak from all of us.|चाँद दिखा तो ईद {} है। हम सबकी ओर से ईद मुबारक।|चंद्र दिसला तर ईद {} आहे. आम्हा सर्वांकडून ईद मुबारक.
+Holi and Dhulivandan|होली और धूलिवंदन|होळी आणि धूलिवंदन
+Colours outside, bhaji and something cold inside. Calendars differ by a day this year.|बाहर रंग, अंदर भजिया और कुछ ठंडा। इस साल पंचांगों में एक दिन का फ़र्क है।|बाहेर रंग, घरात भजी आणि काहीतरी थंड. यंदा पंचांगांत एका दिवसाचा फरक आहे.
+Holi is {}. Onion and palak for a hot plate of bhaji.|होली {} है। गरम भजिया के लिए प्याज़ और पालक।|होळी {} आहे. गरम भज्यांसाठी कांदा आणि पालक.
+Rang Panchami|रंग पंचमी|रंगपंचमी
+The second round of colours in Maharashtra.|महाराष्ट्र में रंगों का दूसरा दिन।|महाराष्ट्रात रंगांचा दुसरा दिवस.
+Rang Panchami is {}. Pav bhaji after the colours?|रंग पंचमी {} है। रंगों के बाद पाव भाजी?|रंगपंचमी {} आहे. रंग खेळल्यावर पावभाजी?
+Good Friday|गुड फ़्राइडे|गुड फ्रायडे
+A quiet day. Simple food suits it.|शांत दिन। सादा खाना अच्छा लगता है।|शांत दिवस. साधे जेवण छान.
+Good Friday is {}.|गुड फ़्राइडे {} है।|गुड फ्रायडे {} आहे.
+Gudi Padwa|गुड़ी पड़वा|गुढीपाडवा
+The Marathi new year. Batata bhaji, puri and shrikhand.|मराठी नया साल। बटाटा भाजी, पूरी और श्रीखंड।|मराठी नववर्ष. बटाटा भाजी, पुरी आणि श्रीखंड.
+Gudi Padwa is {}. Batata for the puri bhaji thali.|गुड़ी पड़वा {} है। पूरी भाजी की थाली के लिए आलू।|गुढीपाडवा {} आहे. पुरी भाजीच्या ताटासाठी बटाटा.
+Dr. Ambedkar Jayanti|डॉ. आंबेडकर जयंती|डॉ. आंबेडकर जयंती
+Jai Bhim! A day of gatherings and shared meals.|जय भीम! मिलने और साथ खाने का दिन।|जय भीम! एकत्र येण्याचा आणि एकत्र जेवण्याचा दिवस.
+Dr. Ambedkar Jayanti is {}. Sabzi and fruits for a big table.|डॉ. आंबेडकर जयंती {} है। सबके खाने के लिए सब्ज़ी और फल।|डॉ. आंबेडकर जयंती {} आहे. सर्वांच्या जेवणासाठी भाजी आणि फळे.
+Ram Navami|राम नवमी|राम नवमी
+Upvas or a simple thali, with fruit for prasad.|उपवास या सादी थाली, प्रसाद में फल।|उपवास किंवा साधे ताट, प्रसादाला फळे.
+Ram Navami is {}. Fruits for prasad and aloo for the upvas.|राम नवमी {} है। प्रसाद के फल और उपवास के आलू।|राम नवमी {} आहे. प्रसादाची फळे आणि उपवासाचे बटाटे.
+Hanuman Jayanti|हनुमान जयंती|हनुमान जयंती
+Bananas for prasad, and a no onion, no garlic meal.|प्रसाद के केले और बिना प्याज़-लहसुन का खाना।|प्रसादाची केळी आणि कांदा-लसूण नसलेले जेवण.
+Hanuman Jayanti is {}. Fresh bananas for prasad.|हनुमान जयंती {} है। प्रसाद के लिए ताज़े केले।|हनुमान जयंती {} आहे. प्रसादासाठी ताजी केळी.
+Maharashtra Day|महाराष्ट्र दिवस|महाराष्ट्र दिन
+Jai Maharashtra! Poha in the morning, bharli vangi for lunch.|जय महाराष्ट्र! सुबह पोहा, दोपहर में भरली वांगी।|जय महाराष्ट्र! सकाळी पोहे, दुपारी भरली वांगी.
+Maharashtra Day is {}. Kanda poha and bharli vangi. Jai Maharashtra!|महाराष्ट्र दिवस {} है। कांदा पोहा और भरली वांगी। जय महाराष्ट्र!|महाराष्ट्र दिन {} आहे. कांदा पोहे आणि भरली वांगी. जय महाराष्ट्र!
+Akshaya Tritiya|अक्षय तृतीया|अक्षय्य तृतीया
+The day many homes in Maharashtra start with mango.|महाराष्ट्र के कई घरों में इसी दिन से आम शुरू होता है।|महाराष्ट्रात अनेक घरांत याच दिवशी आंब्याची सुरुवात होते.
+Akshaya Tritiya is {}. The day for mangoes.|अक्षय तृतीया {} है। आम का दिन।|अक्षय्य तृतीया {} आहे. आंब्याचा दिवस.
+Bakri Eid|बकरी ईद|बकरी ईद
+Eid Mubarak! Onion, ginger, garlic and lemon for the kitchen. The day depends on the moon.|ईद मुबारक! रसोई के लिए प्याज़, अदरक, लहसुन और नींबू। दिन चाँद पर निर्भर है।|ईद मुबारक! स्वयंपाकासाठी कांदा, आले, लसूण आणि लिंबू. दिवस चंद्रावर अवलंबून.
+Bakri Eid is {}, if the moon is seen. Eid Mubarak from all of us.|चाँद दिखा तो बकरी ईद {} है। हम सबकी ओर से ईद मुबारक।|चंद्र दिसला तर बकरी ईद {} आहे. आम्हा सर्वांकडून ईद मुबारक.
+Buddha Purnima|बुद्ध पूर्णिमा|बुद्ध पौर्णिमा
+Simple food, shared with others.|सादा खाना, सबके साथ बाँटकर।|साधे जेवण, सर्वांसोबत वाटून.
+Buddha Purnima is {}.|बुद्ध पूर्णिमा {} है।|बुद्ध पौर्णिमा {} आहे.
+Vat Purnima|वट पूर्णिमा|वटपौर्णिमा
+Five fruits for the puja. Mango and banana lead the plate.|पूजा के लिए पाँच फल। थाली में आम और केला सबसे आगे।|पूजेसाठी पाच फळे. ताटात आंबा आणि केळी आधी.
+Vat Purnima is {}. Fruits for the puja thali.|वट पूर्णिमा {} है। पूजा की थाली के लिए फल।|वटपौर्णिमा {} आहे. पूजेच्या ताटासाठी फळे.
+Ashadhi Ekadashi|आषाढ़ी एकादशी|आषाढी एकादशी
+Vitthal Vitthal! The biggest upvas of the year in Maharashtra.|विठ्ठल विठ्ठल! महाराष्ट्र का साल का सबसे बड़ा उपवास।|विठ्ठल विठ्ठल! महाराष्ट्रातील वर्षाचा सर्वात मोठा उपवास.
+Ashadhi Ekadashi is {}. Order your upvas aloo and fruits early.|आषाढ़ी एकादशी {} है। उपवास के आलू और फल पहले से मँगाएँ।|आषाढी एकादशी {} आहे. उपवासाचे बटाटे आणि फळे आधीच मागवा.
+Guru Purnima|गुरु पूर्णिमा|गुरुपौर्णिमा
+Fruit for the guru, and a warm meal in the rain.|गुरु के लिए फल, और बारिश में गरम खाना।|गुरूंसाठी फळे, आणि पावसात गरम जेवण.
+Guru Purnima is {}. Fresh fruit makes a good gift.|गुरु पूर्णिमा {} है। ताज़े फल अच्छी भेंट हैं।|गुरुपौर्णिमा {} आहे. ताजी फळे छान भेट आहे.
+Many homes leave onion and garlic this month. Look for "No onion, no garlic" dishes.|इस महीने कई घरों में प्याज़-लहसुन नहीं खाते। "बिना प्याज़, बिना लहसुन" वाली डिश देखें।|या महिन्यात अनेक घरांत कांदा-लसूण खात नाहीत. "कांदा नाही, लसूण नाही" पदार्थ पहा.
+Shravan is here. See our no onion, no garlic dishes.|श्रावण आ गया। बिना प्याज़-लहसुन की डिश देखें।|श्रावण आला. कांदा-लसूण नसलेले पदार्थ पहा.
+Nag Panchami|नाग पंचमी|नागपंचमी
+Many homes do not cut or fry on this day. Get your sabzi cut and cooked the evening before.|कई घरों में इस दिन काटना और तलना नहीं होता। सब्ज़ी एक शाम पहले ही काटकर पका लें।|अनेक घरांत या दिवशी चिरत किंवा तळत नाहीत. भाजी आदल्या संध्याकाळीच चिरून शिजवा.
+Nag Panchami is {}. Not cutting sabzi that day? Order a day early.|नाग पंचमी {} है। उस दिन सब्ज़ी नहीं काटते? एक दिन पहले मँगाएँ।|नागपंचमी {} आहे. त्या दिवशी भाजी चिरत नाही? एक दिवस आधी मागवा.
+Independence Day|स्वतंत्रता दिवस|स्वातंत्र्य दिन
+Orange carrot, white onion, green capsicum: a tricolour pulao.|नारंगी गाजर, सफ़ेद प्याज़, हरी शिमला मिर्च: तिरंगा पुलाव।|केशरी गाजर, पांढरा कांदा, हिरवी ढोबळी मिरची: तिरंगा पुलाव.
+Independence Day is {}. Tricolour pulao for the family?|स्वतंत्रता दिवस {} है। परिवार के लिए तिरंगा पुलाव?|स्वातंत्र्य दिन {} आहे. कुटुंबासाठी तिरंगा पुलाव?
+Raksha Bandhan and Narali Purnima|रक्षाबंधन और नारली पूर्णिमा|रक्षाबंधन आणि नारळी पौर्णिमा
+Brothers and sisters at one table.|भाई-बहन एक ही थाली के आसपास।|भाऊ-बहीण एकाच पंगतीत.
+Raksha Bandhan is {}. Sabzi for a full family table.|रक्षाबंधन {} है। पूरे परिवार के खाने की सब्ज़ी।|रक्षाबंधन {} आहे. संपूर्ण कुटुंबाच्या जेवणाची भाजी.
+Janmashtami|जन्माष्टमी|जन्माष्टमी
+Upvas until midnight, then gopalkala with pomegranate and cucumber.|आधी रात तक उपवास, फिर अनार और खीरे वाला गोपालकाला।|मध्यरात्रीपर्यंत उपवास, मग डाळिंब आणि काकडीचा गोपाळकाला.
+Janmashtami is {}. Kakdi and anaar for the gopalkala.|जन्माष्टमी {} है। गोपालकाला के लिए खीरा और अनार।|जन्माष्टमी {} आहे. गोपाळकाल्यासाठी काकडी आणि डाळिंब.
+Pola|पोला|पोळा
+The day we thank the bulls who bring our food.|अन्न लाने वाले बैलों को धन्यवाद देने का दिन।|अन्न पिकवणाऱ्या बैलांचे आभार मानण्याचा दिवस.
+Pola is {}. Thank you to every farmer.|पोला {} है। हर किसान को धन्यवाद।|पोळा {} आहे. प्रत्येक शेतकऱ्याचे आभार.
+Hartalika|हरतालिका|हरतालिका
+A strict fast for many. Fruits for the puja and for after.|कई महिलाओं का कड़ा उपवास। पूजा और उसके बाद के लिए फल।|अनेकांचा कडक उपवास. पूजेसाठी आणि नंतरसाठी फळे.
+Hartalika is {}. Fruits for the puja.|हरतालिका {} है। पूजा के लिए फल।|हरतालिका {} आहे. पूजेसाठी फळे.
+Ganesh Chaturthi|गणेश चतुर्थी|गणेश चतुर्थी
+Ganpati Bappa Morya! A no onion, no garlic thali and fruits for prasad.|गणपति बप्पा मोरया! बिना प्याज़-लहसुन की थाली और प्रसाद के फल।|गणपती बाप्पा मोरया! कांदा-लसूण नसलेले ताट आणि प्रसादाची फळे.
+Ganesh Chaturthi is {}. Sabzi for the naivedya thali. Ganpati Bappa Morya!|गणेश चतुर्थी {} है। नैवेद्य की थाली के लिए सब्ज़ी। गणपति बप्पा मोरया!|गणेश चतुर्थी {} आहे. नैवेद्याच्या ताटासाठी भाजी. गणपती बाप्पा मोरया!
+Rishi Panchami|ऋषि पंचमी|ऋषिपंचमी
+The day of rushichi bhaji, a mixed sabzi without onion or oil in many homes.|ऋषि की भाजी का दिन, कई घरों में बिना प्याज़ और तेल की मिली-जुली सब्ज़ी।|ऋषीच्या भाजीचा दिवस, अनेक घरांत कांदा आणि तेल नसलेली मिश्र भाजी.
+Okra|भिंडी|भेंडी
+Rishi Panchami is {}. Fresh leaves and makai for the rushichi bhaji.|ऋषि पंचमी {} है। ऋषि की भाजी के लिए ताज़ा पत्ता और मकई।|ऋषिपंचमी {} आहे. ऋषीच्या भाजीसाठी ताजी पालेभाजी आणि मका.
+Ganeshotsav|गणेशोत्सव|गणेशोत्सव
+Guests every day. Keep fruits for prasad and sabzi for one more plate.|रोज़ मेहमान। प्रसाद के फल और एक थाली ज़्यादा की सब्ज़ी रखें।|रोज पाहुणे. प्रसादाची फळे आणि एका ताटाची जास्त भाजी ठेवा.
+Ganpati Bappa Morya! Fruits for prasad, delivered before aarti.|गणपति बप्पा मोरया! प्रसाद के फल, आरती से पहले घर पर।|गणपती बाप्पा मोरया! प्रसादाची फळे, आरतीआधी घरी.
+Anant Chaturdashi|अनंत चतुर्दशी|अनंत चतुर्दशी
+Pudhchya varshi lavkar ya! A quick meal before the visarjan.|पुढच्या वर्षी लवकर या! विसर्जन से पहले झटपट खाना।|पुढच्या वर्षी लवकर या! विसर्जनाआधी झटपट जेवण.
+Anant Chaturdashi is {}. A quick meal before visarjan?|अनंत चतुर्दशी {} है। विसर्जन से पहले झटपट खाना?|अनंत चतुर्दशी {} आहे. विसर्जनाआधी झटपट जेवण?
+Ghatasthapana|घटस्थापना|घटस्थापना
+Navratri begins. Nine days of upvas for many homes.|नवरात्रि शुरू। कई घरों में नौ दिन का उपवास।|नवरात्र सुरू. अनेक घरांत नऊ दिवसांचा उपवास.
+Navratri begins {}. Upvas aloo and fruits for nine days.|नवरात्रि {} से शुरू है। नौ दिन के उपवास के आलू और फल।|नवरात्र {} सुरू होत आहे. नऊ दिवसांच्या उपवासाचे बटाटे आणि फळे.
+Navratri|नवरात्रि|नवरात्र
+Upvas and garba. Potato, fruits and dahi keep you going.|उपवास और गरबा। आलू, फल और दही से ताक़त बनी रहती है।|उपवास आणि गरबा. बटाटा, फळे आणि दही ताकद देतात.
+Navratri upvas? Aloo, kakdi and fruits, fresh every day.|नवरात्रि का उपवास? आलू, खीरा और फल, रोज़ ताज़े।|नवरात्रीचा उपवास? बटाटा, काकडी आणि फळे, रोज ताजी.
+Dasara|दशहरा|दसरा
+Sone ghya, sonyasarkhe raha! Puri, batata bhaji and shrikhand.|सोनं घ्या, सोन्यासारखं राहा! पूरी, बटाटा भाजी और श्रीखंड।|सोनं घ्या, सोन्यासारखं राहा! पुरी, बटाटा भाजी आणि श्रीखंड.
+Dasara is {}. Sabzi for the festive thali.|दशहरा {} है। त्योहार की थाली के लिए सब्ज़ी।|दसरा {} आहे. सणाच्या ताटासाठी भाजी.
+Kojagiri Paurnima|कोजागिरी पूर्णिमा|कोजागिरी पौर्णिमा
+Masala milk under the full moon, with something hot on the side.|पूरे चाँद में मसाला दूध, साथ में कुछ गरम।|पौर्णिमेच्या चांदण्यात मसाला दूध, सोबत काहीतरी गरम.
+Kojagiri is {}. Kanda bhaji with the masala milk?|कोजागिरी {} है। मसाला दूध के साथ कांदा भजी?|कोजागिरी {} आहे. मसाला दुधासोबत कांदा भजी?
+Dhanteras|धनतेरस|धनत्रयोदशी
+Diwali begins. Fill the vegetable basket before the busy days.|दिवाली शुरू। भीड़ के दिनों से पहले सब्ज़ी की टोकरी भर लें।|दिवाळी सुरू. गडबडीच्या दिवसांआधी भाजीची टोपली भरा.
+Dhanteras is {}. Fill your sabzi basket before the Diwali rush.|धनतेरस {} है। दिवाली की भीड़ से पहले सब्ज़ी भर लें।|धनत्रयोदशी {} आहे. दिवाळीच्या गर्दीआधी भाजी भरून ठेवा.
+Diwali, Lakshmi Pujan|दिवाली, लक्ष्मी पूजन|दिवाळी, लक्ष्मीपूजन
+Shubh Deepavali! Fruits for the puja and a light sabzi between the faral.|शुभ दीपावली! पूजा के फल और फराल के बीच हल्की सब्ज़ी।|शुभ दीपावली! पूजेची फळे आणि फराळासोबत हलकी भाजी.
+Diwali is {}. Fruits for Lakshmi Pujan. Shubh Deepavali!|दिवाली {} है। लक्ष्मी पूजन के लिए फल। शुभ दीपावली!|दिवाळी {} आहे. लक्ष्मीपूजनासाठी फळे. शुभ दीपावली!
+Diwali Padwa|दिवाली पड़वा|दिवाळी पाडवा
+A new page in the account book, and a big family meal.|नया बही-खाता और पूरे परिवार का खाना।|नवीन वही आणि संपूर्ण कुटुंबाचे जेवण.
+Mushroom|मशरूम|मशरूम
+Diwali Padwa is {}. A special dinner at home?|दिवाली पड़वा {} है। घर पर ख़ास डिनर?|दिवाळी पाडवा {} आहे. घरी खास जेवण?
+Bhaubeej|भाई दूज|भाऊबीज
+The day brothers come home to eat.|भाई के घर आकर खाने का दिन।|भाऊ घरी जेवायला येण्याचा दिवस.
+Bhaubeej is {}. Sabzi for his favourite dish.|भाई दूज {} है। उसकी पसंद की डिश के लिए सब्ज़ी।|भाऊबीज {} आहे. त्याच्या आवडत्या पदार्थासाठी भाजी.
+Kartiki Ekadashi|कार्तिकी एकादशी|कार्तिकी एकादशी
+Vitthal Vitthal! Upvas in many homes.|विठ्ठल विठ्ठल! कई घरों में उपवास।|विठ्ठल विठ्ठल! अनेक घरांत उपवास.
+Kartiki Ekadashi is {}. Upvas aloo and fruits, in time.|कार्तिकी एकादशी {} है। उपवास के आलू और फल, समय पर।|कार्तिकी एकादशी {} आहे. उपवासाचे बटाटे आणि फळे, वेळेत.
+Guru Nanak Jayanti|गुरु नानक जयंती|गुरू नानक जयंती
+Waheguru! Nanded and Hazur Sahib are full of light. Simple langar food at home.|वाहेगुरु! नांदेड़ और हुज़ूर साहिब रोशनी से भरे हैं। घर पर सादा लंगर का खाना।|वाहेगुरू! नांदेड आणि हुजूर साहिब प्रकाशाने उजळले आहेत. घरी साधे लंगरचे जेवण.
+Guru Nanak Jayanti is {}. Lakh lakh vadhaiyan!|गुरु नानक जयंती {} है। लख लख वधाइयाँ!|गुरू नानक जयंती {} आहे. लख लख वधाइयाँ!
+Champa Shashthi|चंपा षष्ठी|चंपाषष्ठी
+Yelkot yelkot Jai Malhar! Bharit and rodga for Khandoba.|येळकोट येळकोट जय मल्हार! खंडोबा के लिए भरीत और रोडगा।|येळकोट येळकोट जय मल्हार! खंडोबासाठी भरीत आणि रोडगा.
+Champa Shashthi is {}. Big brinjals for the bharit.|चंपा षष्ठी {} है। भरीत के लिए बड़े बैंगन।|चंपाषष्ठी {} आहे. भरितासाठी मोठी वांगी.
+Datta Jayanti|दत्त जयंती|दत्त जयंती
+Digambara Digambara! A simple thali and fruit for prasad.|दिगंबरा दिगंबरा! सादी थाली और प्रसाद के फल।|दिगंबरा दिगंबरा! साधे ताट आणि प्रसादाची फळे.
+Datta Jayanti is {}. Fruits for prasad.|दत्त जयंती {} है। प्रसाद के लिए फल।|दत्त जयंती {} आहे. प्रसादासाठी फळे.
+Christmas|क्रिसमस|नाताळ
+Merry Christmas! Something special for dinner.|मेरी क्रिसमस! रात के खाने में कुछ ख़ास।|नाताळच्या शुभेच्छा! रात्रीच्या जेवणात काहीतरी खास.
+Broccoli|ब्रोकली|ब्रोकोली
+Christmas is {}. Mushroom masala for a special dinner?|क्रिसमस {} है। ख़ास डिनर के लिए मशरूम मसाला?|नाताळ {} आहे. खास जेवणासाठी मशरूम मसाला?
+Pratipada|प्रतिपदा|प्रतिपदा
+Dwitiya|द्वितीया|द्वितीया
+Tritiya|तृतीया|तृतीया
+Chaturthi|चतुर्थी|चतुर्थी
+Panchami|पंचमी|पंचमी
+Shashthi|षष्ठी|षष्ठी
+Saptami|सप्तमी|सप्तमी
+Ashtami|अष्टमी|अष्टमी
+Navami|नवमी|नवमी
+Dashami|दशमी|दशमी
+Dwadashi|द्वादशी|द्वादशी
+Trayodashi|त्रयोदशी|त्रयोदशी
+Chaturdashi|चतुर्दशी|चतुर्दशी
+Purnima|पूर्णिमा|पौर्णिमा
+Amavasya|अमावस्या|अमावस्या
+Bhogichi bhaji|भोगी की भाजी|भोगीची भाजी
+Bajra bhakri with sesame|तिल वाली बाजरे की भाकरी|तीळ लावलेली बाजरीची भाकरी
+The mixed winter sabzi of Bhogi, the day before Makar Sankranti.|मकर संक्रांति से एक दिन पहले भोगी की मिली-जुली सर्दी की सब्ज़ी।|मकर संक्रांतीच्या आदल्या दिवशीची हिवाळ्यातील मिश्र भाजी.
+Add green chana, val or ber if you have them. More kinds make a better Bhogi bhaji.|हरा चना, वाल या बेर हों तो डालें। जितनी तरह की सब्ज़ी, उतनी अच्छी भोगी की भाजी।|हरभरा, वाल किंवा बोरे असतील तर घाला. जितके प्रकार जास्त, तितकी भोगीची भाजी छान.
+quarters|चार टुकड़े|चार फोडी
+thick rounds|मोटे गोल|जाड चकत्या
+shelled|छिले हुए|सोललेले
+cubes|चौकोर टुकड़े|चौकोनी तुकडे
+chopped|कटा हुआ|चिरलेले
+crushed|कुटा हुआ|ठेचलेले
+2 tbsp sesame seeds|2 बड़े चम्मच तिल|2 मोठे चमचे तीळ
+3 tbsp peanuts|3 बड़े चम्मच मूँगफली|3 मोठे चमचे शेंगदाणे
+2 tbsp dry coconut|2 बड़े चम्मच सूखा नारियल|2 मोठे चमचे सुके खोबरे
+1 tbsp goda or garam masala|1 बड़ा चम्मच गोडा या गरम मसाला|1 मोठा चमचा गोडा किंवा गरम मसाला
+1 tsp mustard seeds|1 छोटा चम्मच राई|1 छोटा चमचा मोहरी
+A little jaggery and tamarind|थोड़ा गुड़ और इमली|थोडा गूळ आणि चिंच
+3 tbsp oil, turmeric, salt|3 बड़े चम्मच तेल, हल्दी, नमक|3 मोठे चमचे तेल, हळद, मीठ
+Roast and grind|भूनें और पीसें|भाजून वाटा
+Roast the sesame, peanuts and coconut on a low flame until they smell nutty. Cool, then grind to a coarse powder.|तिल, मूँगफली और नारियल धीमी आँच पर ख़ुशबू आने तक भूनें। ठंडा करके दरदरा पीसें।|तीळ, शेंगदाणे आणि खोबरे मंद आचेवर खमंग भाजा. थंड करून जाडसर वाटा.
+Cut the sabzi|सब्ज़ी काटें|भाजी चिरा
+Quarter the brinjals and drop them in salted water so they stay light. Cut carrots and potatoes to the same size.|बैंगन के चार टुकड़े करके नमक के पानी में डालें, ताकि काले न हों। गाजर और आलू एक ही आकार में काटें।|वांग्याच्या चार फोडी करून मिठाच्या पाण्यात टाका, म्हणजे काळी पडणार नाहीत. गाजर आणि बटाटे एकसारखे चिरा.
+Start the tadka|तड़का लगाएँ|फोडणी द्या
+Heat oil, add mustard seeds and let them crackle. Fry the onion until soft, then the ginger and chilli.|तेल गरम करें, राई तड़काएँ। प्याज़ नरम होने तक भूनें, फिर अदरक और मिर्च डालें।|तेल तापवा, मोहरी तडतडू द्या. कांदा मऊ होईपर्यंत परता, मग आले आणि मिरची घाला.
+Add the hard sabzi|सख़्त सब्ज़ी डालें|कडक भाज्या घाला
+Add carrot, potato, peas, turmeric, salt and a cup of hot water. Cover and cook.|गाजर, आलू, मटर, हल्दी, नमक और एक कप गरम पानी डालें। ढककर पकाएँ।|गाजर, बटाटा, वाटाणा, हळद, मीठ आणि एक कप गरम पाणी घाला. झाकून शिजवा.
+Add the brinjal|बैंगन डालें|वांगी घाला
+Stir in the drained brinjal and the masala. Cover until everything is just soft.|पानी निकाला हुआ बैंगन और मसाला मिलाएँ। सब कुछ नरम होने तक ढककर पकाएँ।|पाणी काढलेली वांगी आणि मसाला घाला. सगळे मऊ होईपर्यंत झाकून शिजवा.
+Finish|आख़िर में|शेवटी
+Mix in the ground powder, jaggery and tamarind. Simmer until thick, then add coriander.|पिसा मसाला, गुड़ और इमली मिलाएँ। गाढ़ा होने तक पकाएँ, फिर धनिया डालें।|वाटलेले कूट, गूळ आणि चिंच घाला. घट्ट होईपर्यंत शिजवा, मग कोथिंबीर घाला.
+Aloo matar|आलू मटर|बटाटा वाटाणा
+Chapati or jeera rice|चपाती या जीरा राइस|चपाती किंवा जिरा राइस
+Easy for children and good the next day too.|बच्चों को पसंद, और अगले दिन भी अच्छी लगती है।|मुलांना आवडते, आणि दुसऱ्या दिवशीही छान लागते.
+Hot water keeps the potatoes from turning hard.|गरम पानी से आलू सख़्त नहीं होते।|गरम पाण्याने बटाटे कडक होत नाहीत.
+grated|कद्दूकस किया|किसलेले
+1 tsp cumin|1 छोटा चम्मच जीरा|1 छोटा चमचा जिरे
+1 tsp red chilli powder|1 छोटा चम्मच लाल मिर्च पाउडर|1 छोटा चमचा लाल तिखट
+2 tsp coriander powder|2 छोटे चम्मच धनिया पाउडर|2 छोटे चमचे धणे पूड
+Half tsp garam masala|आधा छोटा चम्मच गरम मसाला|अर्धा छोटा चमचा गरम मसाला
+2 tbsp oil, turmeric, salt|2 बड़े चम्मच तेल, हल्दी, नमक|2 मोठे चमचे तेल, हळद, मीठ
+Fry the onion|प्याज़ भूनें|कांदा परता
+Heat oil, add cumin, then the onion. Fry until golden.|तेल गरम करें, जीरा डालें, फिर प्याज़। सुनहरा होने तक भूनें।|तेल तापवा, जिरे घाला, मग कांदा. सोनेरी होईपर्यंत परता.
+Make the masala|मसाला बनाएँ|मसाला करा
+Add ginger, tomato, all the powders except garam masala, and salt. Cook until the oil shows at the sides.|अदरक, टमाटर, गरम मसाला छोड़कर सब पाउडर और नमक डालें। किनारों पर तेल दिखने तक पकाएँ।|आले, टोमॅटो, गरम मसाला सोडून सर्व पूड आणि मीठ घाला. कडेला तेल दिसेपर्यंत शिजवा.
+Add aloo and matar|आलू और मटर डालें|बटाटा आणि वाटाणा घाला
+Stir the potatoes and peas in the masala for a minute, so each piece is coated.|आलू और मटर को एक मिनट मसाले में चलाएँ, ताकि हर टुकड़े पर मसाला लगे।|बटाटा आणि वाटाणा एक मिनिट मसाल्यात परता, म्हणजे प्रत्येक तुकड्याला मसाला लागेल.
+Simmer|धीमी आँच पर पकाएँ|मंद आचेवर शिजवा
+Add one and a half cups of hot water. Cover and cook until a potato breaks easily.|डेढ़ कप गरम पानी डालें। आलू आसानी से टूटने तक ढककर पकाएँ।|दीड कप गरम पाणी घाला. बटाटा सहज मोडेपर्यंत झाकून शिजवा.
+Crush two potato pieces to thicken the gravy. Add garam masala and coriander.|रस गाढ़ा करने के लिए आलू के दो टुकड़े मसल दें। गरम मसाला और धनिया डालें।|रस्सा घट्ट होण्यासाठी बटाट्याचे दोन तुकडे मोडा. गरम मसाला आणि कोथिंबीर घाला.
+Pav bhaji|पाव भाजी|पावभाजी
+Butter pav, onion and lemon|मक्खन लगा पाव, प्याज़ और नींबू|लोणी लावलेले पाव, कांदा आणि लिंबू
+Seven sabzis in one pan. Made for a weekend evening.|एक तवे पर सात सब्ज़ियाँ। छुट्टी की शाम के लिए।|एका तव्यात सात भाज्या. सुट्टीच्या संध्याकाळसाठी.
+A wide pan matters more than extra butter. The bhaji should fry, not boil.|ज़्यादा मक्खन से ज़्यादा ज़रूरी है चौड़ा तवा। भाजी भुननी चाहिए, उबलनी नहीं।|जास्त लोण्यापेक्षा रुंद तवा महत्त्वाचा. भाजी परतली पाहिजे, उकळली नाही.
+boiled|उबला हुआ|उकडलेले
+finely chopped|बारीक कटा|बारीक चिरलेले
+wedges|फाँकें|फोडी
+8 pav|8 पाव|8 पाव
+3 tbsp butter|3 बड़े चम्मच मक्खन|3 मोठे चमचे लोणी
+2 tbsp pav bhaji masala|2 बड़े चम्मच पाव भाजी मसाला|2 मोठे चमचे पावभाजी मसाला
+1 tbsp ginger garlic paste|1 बड़ा चम्मच अदरक लहसुन पेस्ट|1 मोठा चमचा आले लसूण पेस्ट
+Salt|नमक|मीठ
+Boil|उबालें|उकडा
+Pressure cook the potatoes and peas until very soft. Drain and mash.|आलू और मटर को कुकर में बहुत नरम होने तक पकाएँ। पानी निकालकर मसलें।|बटाटे आणि वाटाणे कुकरमध्ये अगदी मऊ शिजवा. पाणी काढून कुस्करा.
+Fry the capsicum|शिमला मिर्च भूनें|ढोबळी मिरची परता
+Melt butter on a wide tawa or pan. Fry half the onion, then the capsicum, until soft.|चौड़े तवे पर मक्खन पिघलाएँ। आधा प्याज़, फिर शिमला मिर्च नरम होने तक भूनें।|रुंद तव्यावर लोणी वितळवा. अर्धा कांदा, मग ढोबळी मिरची मऊ होईपर्यंत परता.
+Cook the tomato|टमाटर पकाएँ|टोमॅटो शिजवा
+Add the paste, tomato, masala, chilli powder and salt. Mash as it cooks down.|पेस्ट, टमाटर, मसाला, मिर्च पाउडर और नमक डालें। पकते-पकते मसलते जाएँ।|पेस्ट, टोमॅटो, मसाला, तिखट आणि मीठ घाला. शिजताना कुस्करत रहा.
+Bring it together|सब मिलाएँ|सगळे एकत्र करा
+Add the mashed sabzi and a cup of water. Keep mashing and stirring until smooth and glossy.|मसली सब्ज़ी और एक कप पानी डालें। चिकना और चमकदार होने तक मसलते और चलाते रहें।|कुस्करलेली भाजी आणि एक कप पाणी घाला. एकजीव आणि चकचकीत होईपर्यंत कुस्करत ढवळा.
+Toast and serve|सेंकें और परोसें|भाजून वाढा
+Toast the pav in butter. Serve with raw onion, coriander and lemon.|पाव मक्खन में सेंकें। कच्चे प्याज़, धनिया और नींबू के साथ परोसें।|पाव लोण्यात भाजा. कच्चा कांदा, कोथिंबीर आणि लिंबासोबत वाढा.
+Baingan bharta|बैंगन भरता|वांग्याचे भरीत
+Bajra or jowar bhakri|बाजरे या ज्वार की भाकरी|बाजरी किंवा ज्वारीची भाकरी
+Smoky winter food, and the dish of Champa Shashthi.|सर्दी का धुएँदार स्वाद, चंपा षष्ठी की ख़ास डिश।|हिवाळ्यातील धुरकट चव, चंपाषष्ठीचा खास पदार्थ.
+A light brinjal has fewer seeds. Pick one that feels light for its size.|हल्के बैंगन में बीज कम होते हैं। आकार के हिसाब से हल्का चुनें।|हलक्या वांग्यात बिया कमी असतात. आकाराच्या मानाने हलके निवडा.
+whole|साबुत|अख्खे
+sliced|पतला कटा|काप
+3 tbsp oil|3 बड़े चम्मच तेल|3 मोठे चमचे तेल
+Half tsp turmeric|आधा छोटा चम्मच हल्दी|अर्धा छोटा चमचा हळद
+Roast|भूनें|भाजा
+Rub oil on the brinjal and make two cuts to look inside. Roast on the open flame, turning, until the skin is black and the inside is soft.|बैंगन पर तेल लगाएँ और अंदर देखने के लिए दो चीरे लगाएँ। सीधी आँच पर घुमाते हुए भूनें, जब तक छिलका काला और अंदर नरम न हो।|वांग्याला तेल लावा आणि आत पाहण्यासाठी दोन चिरा द्या. थेट आचेवर फिरवत भाजा, साल काळी आणि आतून मऊ होईपर्यंत.
+Peel and mash|छीलें और मसलें|सोलून कुस्करा
+Cover for five minutes, peel off the skin and mash with a fork.|पाँच मिनट ढकें, छिलका निकालें और काँटे से मसलें।|पाच मिनिटे झाका, साल काढा आणि काट्याने कुस्करा.
+Make the tadka|तड़का बनाएँ|फोडणी करा
+Heat oil, add cumin and garlic, then onion and chilli. Fry until the onion is pink.|तेल गरम करें, जीरा और लहसुन डालें, फिर प्याज़ और मिर्च। प्याज़ गुलाबी होने तक भूनें।|तेल तापवा, जिरे आणि लसूण घाला, मग कांदा आणि मिरची. कांदा गुलाबी होईपर्यंत परता.
+Mix|मिलाएँ|एकत्र करा
+Add tomato, turmeric and salt until soft. Add the brinjal and fry until it leaves the sides.|टमाटर, हल्दी और नमक नरम होने तक पकाएँ। बैंगन डालकर किनारे छोड़ने तक भूनें।|टोमॅटो, हळद आणि मीठ मऊ होईपर्यंत शिजवा. वांगे घालून कडा सुटेपर्यंत परता.
+Top with plenty of coriander.|ऊपर से ढेर सारा धनिया डालें।|वरून भरपूर कोथिंबीर घाला.
+Bharli vangi|भरली वांगी|भरली वांगी
+Jowar bhakri|ज्वार की भाकरी|ज्वारीची भाकरी
+The stuffed brinjal of Marathwada, for guests and Sundays.|मराठवाड़ा का भरवाँ बैंगन, मेहमानों और रविवार के लिए।|मराठवाड्याची भरली वांगी, पाहुण्यांसाठी आणि रविवारसाठी.
+Small brinjals of the same size cook evenly.|एक जैसे छोटे बैंगन बराबर पकते हैं।|एकसारखी छोटी वांगी सारखी शिजतात.
+slit in a cross|प्लस के आकार में चीरा|अधिक चिन्हाची चीर
+peeled|छिला हुआ|सोललेले
+4 tbsp peanuts|4 बड़े चम्मच मूँगफली|4 मोठे चमचे शेंगदाणे
+3 tbsp dry coconut|3 बड़े चम्मच सूखा नारियल|3 मोठे चमचे सुके खोबरे
+1 tbsp sesame|1 बड़ा चम्मच तिल|1 मोठा चमचा तीळ
+1 tbsp goda masala|1 बड़ा चम्मच गोडा मसाला|1 मोठा चमचा गोडा मसाला
+Tamarind and jaggery|इमली और गुड़|चिंच आणि गूळ
+4 tbsp oil, salt|4 बड़े चम्मच तेल, नमक|4 मोठे चमचे तेल, मीठ
+Slit the brinjals|बैंगन में चीरा लगाएँ|वांग्यांना चीर द्या
+Cut a cross from the bottom, keep the stem on. Leave in salted water.|नीचे से प्लस के आकार में काटें, डंठल रहने दें। नमक के पानी में रखें।|खालून अधिक चिन्हासारखे चिरा, देठ ठेवा. मिठाच्या पाण्यात ठेवा.
+Roast onion, coconut, peanuts and sesame one after another until golden.|प्याज़, नारियल, मूँगफली और तिल एक-एक करके सुनहरा भूनें।|कांदा, खोबरे, शेंगदाणे आणि तीळ एकामागून एक सोनेरी भाजा.
+Grind the filling|मसाला पीसें|सारण वाटा
+Grind with garlic, ginger, masala, chilli powder, tamarind, jaggery, salt and coriander. Use very little water.|लहसुन, अदरक, मसाला, मिर्च पाउडर, इमली, गुड़, नमक और धनिये के साथ पीसें। पानी बहुत कम डालें।|लसूण, आले, मसाला, तिखट, चिंच, गूळ, मीठ आणि कोथिंबीर घालून वाटा. पाणी अगदी कमी घाला.
+Fill|भरें|भरा
+Press the masala into each brinjal. Keep what is left for the gravy.|हर बैंगन में मसाला भरें। बचा हुआ रस के लिए रखें।|प्रत्येक वांग्यात मसाला भरा. उरलेला रश्श्यासाठी ठेवा.
+Cook slowly|धीरे-धीरे पकाएँ|हळूहळू शिजवा
+Fry the brinjals in oil for three minutes, add the left masala and a cup of hot water. Cover and cook on a low flame, turning once.|बैंगन को तीन मिनट तेल में भूनें, बचा मसाला और एक कप गरम पानी डालें। ढककर धीमी आँच पर पकाएँ, एक बार पलटें।|वांगी तीन मिनिटे तेलात परता, उरलेला मसाला आणि एक कप गरम पाणी घाला. झाकून मंद आचेवर शिजवा, एकदा उलटा.
+Bhindi masala|भिंडी मसाला|भेंडी मसाला
+Chapati and dal|चपाती और दाल|चपाती आणि वरण
+A dry sabzi that travels well in a tiffin.|सूखी सब्ज़ी, टिफ़िन के लिए बढ़िया।|कोरडी भाजी, डब्यासाठी छान.
+Water makes bhindi sticky. Salt goes in at the end.|पानी से भिंडी चिपचिपी होती है। नमक आख़िर में डालें।|पाण्याने भेंडी चिकट होते. मीठ शेवटी घाला.
+short pieces|छोटे टुकड़े|छोटे तुकडे
+slit|चीरा लगा|चीर दिलेली
+1 tsp coriander powder|1 छोटा चम्मच धनिया पाउडर|1 छोटा चमचा धणे पूड
+Half tsp amchur|आधा छोटा चम्मच अमचूर|अर्धा छोटा चमचा आमचूर
+Turmeric, chilli powder, salt|हल्दी, मिर्च पाउडर, नमक|हळद, तिखट, मीठ
+Dry it well|अच्छी तरह सुखाएँ|नीट कोरडी करा
+Wash the bhindi whole, wipe each one dry, then cut.|भिंडी साबुत धोएँ, एक-एक पोंछें, फिर काटें।|भेंडी अख्खी धुवा, एक-एक पुसा, मग चिरा.
+Fry the bhindi|भिंडी भूनें|भेंडी परता
+Fry in two spoons of oil on a high flame, without a lid, until the threads are gone. Take out.|दो चम्मच तेल में तेज़ आँच पर बिना ढके भूनें, जब तक लार ख़त्म न हो। निकाल लें।|दोन चमचे तेलात मोठ्या आचेवर झाकण न ठेवता तार जाईपर्यंत परता. काढून ठेवा.
+In the same pan add cumin, onion and chilli. Then tomato and the powders.|उसी कड़ाही में जीरा, प्याज़ और मिर्च डालें। फिर टमाटर और पाउडर।|त्याच कढईत जिरे, कांदा आणि मिरची घाला. मग टोमॅटो आणि पूड.
+Return the bhindi, add salt and amchur, and toss for two minutes.|भिंडी वापस डालें, नमक और अमचूर मिलाकर दो मिनट चलाएँ।|भेंडी परत घाला, मीठ आणि आमचूर घालून दोन मिनिटे परता.
+Aloo palak|आलू पालक|बटाटा पालक
+Chapati or bhakri|चपाती या भाकरी|चपाती किंवा भाकरी
+Two bunches of palak disappear into one quick sabzi.|पालक की दो जुड़ियाँ, एक झटपट सब्ज़ी।|पालकाच्या दोन जुड्या, एक झटपट भाजी.
+No lid after the palak goes in. It stays green.|पालक डालने के बाद न ढकें। हरा रहेगा।|पालक घातल्यावर झाकू नका. हिरवा राहतो.
+small cubes|छोटे चौकोर टुकड़े|छोटे चौकोनी तुकडे
+2 tbsp oil|2 बड़े चम्मच तेल|2 मोठे चमचे तेल
+Wash the palak|पालक धोएँ|पालक धुवा
+Wash in three changes of water, shake dry and chop.|तीन बार पानी बदलकर धोएँ, झटककर काटें।|तीन वेळा पाणी बदलून धुवा, झटकून चिरा.
+Fry the potato|आलू भूनें|बटाटा परता
+Heat oil, add cumin and potato with turmeric and salt. Cover and fry until almost soft.|तेल में जीरा, फिर आलू, हल्दी और नमक डालें। लगभग नरम होने तक ढककर पकाएँ।|तेलात जिरे, मग बटाटा, हळद आणि मीठ घाला. जवळपास मऊ होईपर्यंत झाकून शिजवा.
+Add flavour|स्वाद बढ़ाएँ|चव वाढवा
+Push to one side, fry garlic, chilli and onion in the middle, then mix.|आलू एक तरफ़ करें, बीच में लहसुन, मिर्च और प्याज़ भूनें, फिर मिलाएँ।|बटाटा एका बाजूला करा, मध्ये लसूण, मिरची आणि कांदा परता, मग एकत्र करा.
+Add the palak|पालक डालें|पालक घाला
+Add the leaves on a high flame, without a lid, until the water dries.|तेज़ आँच पर पत्ते डालें, बिना ढके पानी सूखने तक पकाएँ।|मोठ्या आचेवर पाने घाला, झाकण न ठेवता पाणी आटेपर्यंत शिजवा.
+Patta gobhi matar|पत्ता गोभी मटर|कोबी वाटाणा
+Chapati and dal rice|चपाती और दाल चावल|चपाती आणि वरण भात
+On the plate in 20 minutes, without onion or garlic.|20 मिनट में थाली में, बिना प्याज़-लहसुन।|20 मिनिटांत ताटात, कांदा-लसूण न घालता.
+Salt after two minutes, not before. The cabbage stays crisp.|नमक दो मिनट बाद डालें, पहले नहीं। गोभी करारी रहेगी।|मीठ दोन मिनिटांनी घाला, आधी नाही. कोबी कुरकुरीत राहतो.
+fine shreds|बारीक लच्छे|बारीक चिरलेला
+thin sticks|पतली लंबी|पातळ लांब तुकडे
+A pinch of hing|चुटकी भर हींग|चिमूटभर हिंग
+Shred|बारीक काटें|बारीक चिरा
+Cut the cabbage as fine as you can. Fine shreds cook in minutes.|गोभी जितनी बारीक हो सके काटें। बारीक लच्छे मिनटों में पकते हैं।|कोबी शक्य तितका बारीक चिरा. बारीक कोबी काही मिनिटांत शिजतो.
+Heat oil, add mustard, hing, chilli and turmeric.|तेल गरम करें, राई, हींग, मिर्च और हल्दी डालें।|तेल तापवा, मोहरी, हिंग, मिरची आणि हळद घाला.
+Add peas and carrot with a spoon of water and cover.|मटर और गाजर एक चम्मच पानी के साथ डालें और ढकें।|वाटाणा आणि गाजर चमचाभर पाण्यासह घाला आणि झाका.
+Add the cabbage|पत्ता गोभी डालें|कोबी घाला
+Add cabbage and salt. Cook on a high flame and stop while it still has a bite.|गोभी और नमक डालें। तेज़ आँच पर पकाएँ, थोड़ी करारी रहते ही बंद करें।|कोबी आणि मीठ घाला. मोठ्या आचेवर शिजवा, थोडा कुरकुरीत असतानाच थांबा.
+Add coriander, and fresh coconut if you like.|धनिया डालें, चाहें तो ताज़ा नारियल भी।|कोथिंबीर घाला, आवडत असल्यास ओले खोबरेही.
+Mushroom masala|मशरूम मसाला|मशरूम मसाला
+Chapati or pulao|चपाती या पुलाव|चपाती किंवा पुलाव
+A restaurant style dinner at home.|घर पर होटल जैसा डिनर।|घरी हॉटेलसारखे जेवण.
+Do not crowd the pan, or the mushrooms boil instead of frying.|कड़ाही में भीड़ न करें, वरना मशरूम भुनने की जगह उबलते हैं।|कढईत गर्दी करू नका, नाहीतर मशरूम परतण्याऐवजी उकळतात.
+pureed|पिसा हुआ|वाटलेले
+10 cashews, soaked|10 काजू, भीगे हुए|10 काजू, भिजवलेले
+1 tsp chilli powder|1 छोटा चम्मच मिर्च पाउडर|1 छोटा चमचा तिखट
+Half tsp garam masala, salt|आधा छोटा चम्मच गरम मसाला, नमक|अर्धा छोटा चमचा गरम मसाला, मीठ
+Clean|साफ़ करें|साफ करा
+Wipe the mushrooms with a damp cloth, then quarter.|मशरूम गीले कपड़े से पोंछें, फिर चार टुकड़े करें।|मशरूम ओल्या कपड्याने पुसा, मग चार तुकडे करा.
+Fry the mushrooms|मशरूम भूनें|मशरूम परता
+Fry on a high flame until the water dries and the edges turn brown. Take out.|तेज़ आँच पर पानी सूखने और किनारे भूरे होने तक भूनें। निकाल लें।|मोठ्या आचेवर पाणी आटून कडा तपकिरी होईपर्यंत परता. काढून ठेवा.
+Make the gravy|ग्रेवी बनाएँ|ग्रेव्ही करा
+Fry the onion until brown, then garlic and ginger. Add tomato and the powders until the oil shows.|प्याज़ भूरा होने तक भूनें, फिर लहसुन और अदरक। टमाटर और पाउडर डालकर तेल दिखने तक पकाएँ।|कांदा तपकिरी होईपर्यंत परता, मग लसूण आणि आले. टोमॅटो आणि पूड घालून तेल दिसेपर्यंत शिजवा.
+Make it creamy|मलाईदार बनाएँ|घट्टसर करा
+Add the cashew paste and a cup of hot water. Simmer.|काजू पेस्ट और एक कप गरम पानी डालें। धीमी आँच पर पकाएँ।|काजू पेस्ट आणि एक कप गरम पाणी घाला. मंद आचेवर शिजवा.
+Return the mushrooms, cook three minutes, add garam masala and coriander.|मशरूम वापस डालें, तीन मिनट पकाएँ, गरम मसाला और धनिया डालें।|मशरूम परत घाला, तीन मिनिटे शिजवा, गरम मसाला आणि कोथिंबीर घाला.
+Veg pulao|वेज पुलाव|व्हेज पुलाव
+Kakdi koshimbir|ककड़ी कोशिंबीर|काकडी कोशिंबीर
+One pot, four sabzis and no roti to roll.|एक बर्तन, चार सब्ज़ियाँ, और रोटी बेलनी नहीं।|एक भांडे, चार भाज्या, आणि पोळ्या लाटायला नको.
+Resting is what keeps the grains apart.|थोड़ी देर रखने से दाने अलग-अलग रहते हैं।|थोडा वेळ ठेवल्याने दाणे मोकळे राहतात.
+2 cups basmati rice|2 कप बासमती चावल|2 कप बासमती तांदूळ
+2 tbsp ghee|2 बड़े चम्मच घी|2 मोठे चमचे तूप
+1 bay leaf, 4 cloves, 1 cinnamon|1 तेजपत्ता, 4 लौंग, 1 दालचीनी|1 तमालपत्र, 4 लवंगा, 1 दालचिनी
+Soak|भिगोएँ|भिजवा
+Wash the rice until the water is clear, then soak.|पानी साफ़ होने तक चावल धोएँ, फिर भिगोएँ।|पाणी स्वच्छ होईपर्यंत तांदूळ धुवा, मग भिजवा.
+Fry the masala|मसाला भूनें|मसाला परता
+Heat ghee with the whole spices and cumin. Fry the onion until golden, then the ginger.|घी में खड़े मसाले और जीरा गरम करें। प्याज़ सुनहरा भूनें, फिर अदरक।|तुपात खडे मसाले आणि जिरे गरम करा. कांदा सोनेरी परता, मग आले.
+Add the sabzi|सब्ज़ी डालें|भाज्या घाला
+Fry carrot, peas and capsicum for two minutes.|गाजर, मटर और शिमला मिर्च दो मिनट भूनें।|गाजर, वाटाणा आणि ढोबळी मिरची दोन मिनिटे परता.
+Cook the rice|चावल पकाएँ|भात शिजवा
+Add drained rice, salt and three and a half cups of hot water. Boil, then cover on the lowest flame.|चावल, नमक और साढ़े तीन कप गरम पानी डालें। उबाल आने पर ढककर सबसे धीमी आँच पर पकाएँ।|तांदूळ, मीठ आणि साडेतीन कप गरम पाणी घाला. उकळी आल्यावर झाकून अगदी मंद आचेवर शिजवा.
+Rest|रहने दें|तसेच ठेवा
+Turn off and leave covered. Loosen with a fork.|आँच बंद करें और ढका रहने दें। काँटे से हल्के से अलग करें।|आच बंद करा आणि झाकून ठेवा. काट्याने हलकेच मोकळा करा.
+Kanda poha|कांदा पोहा|कांदा पोहे
+Chai and lemon|चाय और नींबू|चहा आणि लिंबू
+Maharashtra's own breakfast, ready in 15 minutes.|महाराष्ट्र का अपना नाश्ता, 15 मिनट में तैयार।|महाराष्ट्राचा आपला नाश्ता, 15 मिनिटांत तयार.
+Rinse, do not soak. Soaked poha turns to paste.|सिर्फ़ धोएँ, भिगोएँ नहीं। भीगा पोहा लेई बन जाता है।|फक्त धुवा, भिजवू नका. भिजलेले पोहे चिकट होतात.
+tiny cubes|बहुत छोटे टुकड़े|अगदी छोटे तुकडे
+juice|रस|रस
+3 cups thick poha|3 कप मोटा पोहा|3 कप जाड पोहे
+2 tbsp peanuts|2 बड़े चम्मच मूँगफली|2 मोठे चमचे शेंगदाणे
+8 curry leaves|8 करी पत्ते|8 कढीपत्ते
+Half tsp turmeric, sugar, salt|आधा छोटा चम्मच हल्दी, चीनी, नमक|अर्धा छोटा चमचा हळद, साखर, मीठ
+Wet the poha|पोहा गीला करें|पोहे भिजवा
+Rinse in a sieve for a few seconds, drain, and add salt and a pinch of sugar.|छलनी में कुछ सेकंड धोएँ, पानी निकालें, नमक और चुटकी भर चीनी डालें।|चाळणीत काही सेकंद धुवा, निथळा, मीठ आणि चिमूटभर साखर घाला.
+Fry|भूनें|परता
+Heat oil, fry the peanuts and take them out. Add mustard, curry leaves and chilli.|तेल में मूँगफली भूनकर निकालें। राई, करी पत्ता और मिर्च डालें।|तेलात शेंगदाणे परतून काढा. मोहरी, कढीपत्ता आणि मिरची घाला.
+Cook onion and potato|प्याज़ और आलू पकाएँ|कांदा आणि बटाटा शिजवा
+Add potato until soft, then onion until pink. Add turmeric.|आलू नरम होने तक, फिर प्याज़ गुलाबी होने तक भूनें। हल्दी डालें।|बटाटा मऊ होईपर्यंत, मग कांदा गुलाबी होईपर्यंत परता. हळद घाला.
+Steam|भाप दें|वाफ द्या
+Mix in the poha gently. Cover on a low flame.|पोहा हल्के हाथ से मिलाएँ। धीमी आँच पर ढकें।|पोहे हलक्या हाताने मिसळा. मंद आचेवर झाका.
+Lemon, coriander and the peanuts on top.|ऊपर से नींबू, धनिया और मूँगफली।|वरून लिंबू, कोथिंबीर आणि शेंगदाणे.
+Sabudana khichdi|साबूदाना खिचड़ी|साबुदाणा खिचडी
+Dahi or kakdi koshimbir|दही या ककड़ी कोशिंबीर|दही किंवा काकडी कोशिंबीर
+The upvas dish of every Maharashtrian home.|हर मराठी घर की उपवास की डिश।|प्रत्येक मराठी घरातील उपवासाचा पदार्थ.
+Soak with water just to the top of the pearls. More water makes it sticky.|पानी साबूदाने के बराबर ही रखें। ज़्यादा पानी से चिपचिपा होता है।|पाणी साबुदाण्याच्या बरोबरीनेच ठेवा. जास्त पाण्याने चिकट होतो.
+2 cups sabudana, soaked overnight|2 कप साबूदाना, रात भर भीगा|2 कप साबुदाणा, रात्रभर भिजवलेला
+1 cup roasted peanut powder|1 कप भुनी मूँगफली का चूरा|1 कप भाजलेल्या शेंगदाण्यांचे कूट
+3 tbsp ghee|3 बड़े चम्मच घी|3 मोठे चमचे तूप
+Sendha salt, a little sugar|सेंधा नमक, थोड़ी चीनी|सैंधव मीठ, थोडी साखर
+Check the sabudana|साबूदाना देखें|साबुदाणा तपासा
+A soaked pearl should press flat between two fingers. Mix with peanut powder, salt and sugar.|भीगा दाना दो उँगलियों में दब जाना चाहिए। मूँगफली का चूरा, नमक और चीनी मिलाएँ।|भिजलेला दाणा दोन बोटांत दाबला गेला पाहिजे. शेंगदाण्याचे कूट, मीठ आणि साखर मिसळा.
+Heat ghee, add cumin and chilli, then potato. Cover until soft.|घी गरम करें, जीरा और मिर्च, फिर आलू डालें। नरम होने तक ढकें।|तूप तापवा, जिरे आणि मिरची, मग बटाटा घाला. मऊ होईपर्यंत झाका.
+Add the sabudana|साबूदाना डालें|साबुदाणा घाला
+Mix on a low flame, turning from the bottom, until the pearls turn clear.|धीमी आँच पर नीचे से पलटते हुए मिलाएँ, जब तक दाने पारदर्शी न हों।|मंद आचेवर खालून उलटत मिसळा, दाणे पारदर्शक होईपर्यंत.
+Cover for two minutes. Add lemon, and coriander if your home eats it in upvas.|दो मिनट ढकें। नींबू डालें, और घर में उपवास में चलता हो तो धनिया।|दोन मिनिटे झाका. लिंबू घाला, आणि घरी उपवासाला चालत असल्यास कोथिंबीर.
+Upvas batata bhaji|उपवास की आलू भाजी|उपवासाची बटाटा भाजी
+Rajgira puri or bhagar|राजगिरा पूरी या भगर|राजगिरा पुरी किंवा भगर
+Four things from the kitchen, done in 20 minutes.|रसोई की चार चीज़ें, 20 मिनट में तैयार।|स्वयंपाकघरातील चार गोष्टी, 20 मिनिटांत तयार.
+Boil the potatoes the evening before. Cold potatoes keep their shape.|आलू एक शाम पहले उबालें। ठंडे आलू टूटते नहीं।|बटाटे आदल्या संध्याकाळी उकडा. थंड बटाटे मोडत नाहीत.
+boiled cubes|उबले चौकोर टुकड़े|उकडलेले चौकोनी तुकडे
+3 tbsp peanut powder|3 बड़े चम्मच मूँगफली का चूरा|3 मोठे चमचे शेंगदाण्याचे कूट
+Sendha salt|सेंधा नमक|सैंधव मीठ
+Boil and cut|उबालें और काटें|उकडून चिरा
+Boil the potatoes, cool, peel and cut into cubes.|आलू उबालें, ठंडा करें, छीलें और चौकोर काटें।|बटाटे उकडा, थंड करा, सोला आणि चौकोनी चिरा.
+Heat ghee, add cumin and chilli.|घी गरम करें, जीरा और मिर्च डालें।|तूप तापवा, जिरे आणि मिरची घाला.
+Add potato and sendha salt. Fry until the edges turn golden.|आलू और सेंधा नमक डालें। किनारे सुनहरे होने तक भूनें।|बटाटा आणि सैंधव मीठ घाला. कडा सोनेरी होईपर्यंत परता.
+Add peanut powder and lemon, and coriander if your home eats it in upvas.|मूँगफली का चूरा और नींबू डालें, और घर में उपवास में चलता हो तो धनिया।|शेंगदाण्याचे कूट आणि लिंबू घाला, आणि घरी उपवासाला चालत असल्यास कोथिंबीर.
+Pulao, khichdi or any thali|पुलाव, खिचड़ी या कोई भी थाली|पुलाव, खिचडी किंवा कोणतेही ताट
+Cool, quick and fine for upvas.|ठंडी, झटपट, उपवास में भी चलेगी।|थंड, झटपट, उपवासालाही चालते.
+Salt pulls water out of kakdi, so add it last.|नमक से ककड़ी पानी छोड़ती है, इसलिए आख़िर में डालें।|मिठाने काकडीला पाणी सुटते, म्हणून शेवटी घाला.
+fine cubes|बारीक टुकड़े|बारीक तुकडे
+1 cup dahi|1 कप दही|1 कप दही
+1 tsp ghee, half tsp cumin|1 छोटा चम्मच घी, आधा छोटा चम्मच जीरा|1 छोटा चमचा तूप, अर्धा छोटा चमचा जिरे
+Salt or sendha salt, sugar|नमक या सेंधा नमक, चीनी|मीठ किंवा सैंधव मीठ, साखर
+Cut the kakdi|ककड़ी काटें|काकडी चिरा
+Taste a slice first, bitter ones go out. Cut very fine and squeeze lightly.|पहले एक टुकड़ा चखें, कड़वी हो तो न लें। बहुत बारीक काटकर हल्का निचोड़ें।|आधी एक तुकडा चाखा, कडू असेल तर घेऊ नका. अगदी बारीक चिरून हलकेच पिळा.
+Mix with dahi, peanut powder, a little sugar and lemon.|दही, मूँगफली का चूरा, थोड़ी चीनी और नींबू मिलाएँ।|दही, शेंगदाण्याचे कूट, थोडी साखर आणि लिंबू मिसळा.
+Add the tadka|तड़का डालें|फोडणी घाला
+Heat ghee, add cumin and chilli and pour it over.|घी गरम करें, जीरा और मिर्च डालें और ऊपर से डाल दें।|तूप तापवा, जिरे आणि मिरची घाला आणि वरून ओता.
+Serve|परोसें|वाढा
+Salt goes in just before eating.|नमक खाने से ठीक पहले डालें।|मीठ अगदी जेवणाआधी घाला.
+Kachumber salad|कचूमर सलाद|कचुंबर सॅलड
+Every dal and rice|हर दाल-चावल के साथ|प्रत्येक वरण-भातासोबत
+No cooking at all, and five colours on the plate.|पकाना बिलकुल नहीं, और थाली में पाँच रंग।|शिजवणे अजिबात नाही, आणि ताटात पाच रंग.
+Eat within half an hour of cutting.|काटने के आधे घंटे में खा लें।|चिरल्यावर अर्ध्या तासात खा.
+Half tsp roasted cumin powder|आधा छोटा चम्मच भुना जीरा पाउडर|अर्धा छोटा चमचा भाजलेली जिरे पूड
+Black salt|काला नमक|काळे मीठ
+Cut small|छोटा काटें|छोटे चिरा
+Cut everything to the size of a pea. Keep the beetroot apart.|सब कुछ मटर के आकार का काटें। चुकंदर अलग रखें।|सगळे वाटाण्याएवढे चिरा. बीट वेगळे ठेवा.
+Add lemon, cumin powder and black salt.|नींबू, जीरा पाउडर और काला नमक डालें।|लिंबू, जिरे पूड आणि काळे मीठ घाला.
+Add the beetroot|चुकंदर डालें|बीट घाला
+Put it on top at the end, so the salad does not turn pink.|आख़िर में ऊपर से डालें, ताकि सलाद गुलाबी न हो।|शेवटी वरून घाला, म्हणजे सॅलड गुलाबी होणार नाही.
+Tomato saar|टमाटर सार|टोमॅटो सार
+Hot rice and papad|गरम चावल और पापड़|गरम भात आणि पापड
+A light, warm bowl for cold or rainy nights.|ठंडी या बारिश की रात के लिए हल्का, गरम कटोरा।|थंडीच्या किंवा पावसाच्या रात्रीसाठी हलकी, गरम वाटी.
+Red, soft tomatoes are best here. This is where the ripe ones go.|लाल, नरम टमाटर यहाँ सबसे अच्छे। पके हुए यहीं काम आते हैं।|लाल, मऊ टोमॅटो इथे सर्वात छान. पिकलेले इथेच वापरा.
+halves|आधे कटे|अर्धे चिरलेले
+2 tbsp coconut or coconut milk|2 बड़े चम्मच नारियल या नारियल का दूध|2 मोठे चमचे खोबरे किंवा नारळाचे दूध
+1 tbsp ghee|1 बड़ा चम्मच घी|1 मोठा चमचा तूप
+1 tsp cumin, 8 curry leaves|1 छोटा चम्मच जीरा, 8 करी पत्ते|1 छोटा चमचा जिरे, 8 कढीपत्ते
+Jaggery, salt|गुड़, नमक|गूळ, मीठ
+Boil the tomatoes|टमाटर उबालें|टोमॅटो उकडा
+Boil with a cup of water until the skins open. Cool and peel.|एक कप पानी में छिलका खुलने तक उबालें। ठंडा करके छीलें।|एक कप पाण्यात साल सुटेपर्यंत उकडा. थंड करून सोला.
+Blend|पीसें|वाटा
+Blend with coconut until smooth. Strain if you like it thin.|नारियल के साथ चिकना पीसें। पतला पसंद हो तो छान लें।|खोबऱ्यासोबत बारीक वाटा. पातळ आवडत असल्यास गाळा.
+Heat ghee, add cumin, curry leaves, garlic, ginger and chilli.|घी गरम करें, जीरा, करी पत्ता, लहसुन, अदरक और मिर्च डालें।|तूप तापवा, जिरे, कढीपत्ता, लसूण, आले आणि मिरची घाला.
+Add the tomato, two cups of water, jaggery and salt. Do not let it boil hard.|टमाटर, दो कप पानी, गुड़ और नमक डालें। ज़ोर से न उबालें।|टोमॅटो, दोन कप पाणी, गूळ आणि मीठ घाला. जोरात उकळू नका.
+Coriander on top.|ऊपर से धनिया।|वरून कोथिंबीर.
+Kanda bhaji|कांदा भजी|कांदा भजी
+Chai and fried chilli|चाय और तली मिर्च|चहा आणि तळलेली मिरची
+Rain outside, bhaji inside.|बाहर बारिश, अंदर भजी।|बाहेर पाऊस, घरात भजी.
+Less besan, more onion. The threads should show.|बेसन कम, प्याज़ ज़्यादा। लच्छे दिखने चाहिए।|बेसन कमी, कांदा जास्त. कांद्याचे काप दिसले पाहिजेत.
+thin slices|पतले लच्छे|पातळ काप
+1 cup besan|1 कप बेसन|1 कप बेसन
+2 tbsp rice flour|2 बड़े चम्मच चावल का आटा|2 मोठे चमचे तांदळाचे पीठ
+Half tsp ajwain|आधा छोटा चम्मच अजवाइन|अर्धा छोटा चमचा ओवा
+Oil to fry, salt|तलने के लिए तेल, नमक|तळण्यासाठी तेल, मीठ
+Slice and salt|काटें और नमक लगाएँ|चिरून मीठ लावा
+Slice the onions thin, add salt and separate the rings. Leave them to give water.|प्याज़ पतला काटें, नमक डालें और लच्छे अलग करें। पानी छोड़ने दें।|कांदा पातळ चिरा, मीठ घाला आणि काप मोकळे करा. पाणी सुटू द्या.
+Add besan, rice flour, ajwain, chilli and coriander. Use the water from the onion, and only a spoon more.|बेसन, चावल का आटा, अजवाइन, मिर्च और धनिया डालें। प्याज़ का ही पानी लें, ऊपर से बस एक चम्मच।|बेसन, तांदळाचे पीठ, ओवा, मिरची आणि कोथिंबीर घाला. कांद्याचेच पाणी वापरा, वरून फक्त एक चमचा.
+Drop small loose bunches in medium hot oil. Turn until crisp and golden.|मध्यम गरम तेल में छोटे ढीले गुच्छे डालें। करारे और सुनहरे होने तक पलटें।|मध्यम गरम तेलात छोटे मोकळे गोळे सोडा. कुरकुरीत आणि सोनेरी होईपर्यंत उलटा.
+Drain|तेल निकालें|तेल निथळा
+Lift out on paper and serve at once.|काग़ज़ पर निकालें और तुरंत परोसें।|कागदावर काढा आणि लगेच वाढा.
+Palak pakora|पालक पकौड़ा|पालक भजी
+Green chutney|हरी चटनी|हिरवी चटणी
+Even children who leave palak finish these.|जो बच्चे पालक छोड़ देते हैं, वे भी इसे ख़त्म कर देते हैं।|पालक न खाणारी मुलेही हे संपवतात.
+Wet leaves make a runny batter. Dry them in a cloth.|गीले पत्तों से घोल पतला होता है। कपड़े से सुखाएँ।|ओल्या पानांनी पीठ पातळ होते. कापडाने कोरडी करा.
+Prepare the palak|पालक तैयार करें|पालक तयार करा
+Wash, dry well and chop.|धोएँ, अच्छी तरह सुखाएँ और काटें।|धुवा, नीट कोरडी करा आणि चिरा.
+Mix everything with besan and rice flour. Add water a spoon at a time to a thick batter.|सब कुछ बेसन और चावल के आटे में मिलाएँ। एक-एक चम्मच पानी डालकर गाढ़ा घोल बनाएँ।|सगळे बेसन आणि तांदळाच्या पिठात मिसळा. एक-एक चमचा पाणी घालून घट्ट पीठ करा.
+Drop spoonfuls in medium hot oil and turn until crisp.|मध्यम गरम तेल में चम्मच से डालें, करारा होने तक पलटें।|मध्यम गरम तेलात चमच्याने सोडा, कुरकुरीत होईपर्यंत उलटा.
+Drain and eat hot.|तेल निकालकर गरम खाएँ।|तेल निथळून गरम खा.
+Gajar halwa|गाजर हलवा|गाजर हलवा
+A cold evening|ठंडी शाम|थंडीची संध्याकाळ
+Winter carrots are sweet, so this is the season for it.|सर्दी की गाजर मीठी होती है, यही इसका मौसम है।|हिवाळ्यातील गाजरे गोड असतात, हाच याचा हंगाम.
+Use a heavy pan and stir from the bottom once the milk thickens.|भारी कड़ाही लें, दूध गाढ़ा होने पर नीचे से चलाते रहें।|जड कढई घ्या, दूध घट्ट झाल्यावर खालून ढवळत रहा.
+1 litre full milk|1 लीटर फ़ुल क्रीम दूध|1 लिटर फुल क्रीम दूध
+4 tbsp ghee|4 बड़े चम्मच घी|4 मोठे चमचे तूप
+Three quarters cup sugar|पौन कप चीनी|पाऊण कप साखर
+Cardamom powder|इलायची पाउडर|वेलची पूड
+Cashews and raisins|काजू और किशमिश|काजू आणि मनुका
+Grate|कद्दूकस करें|किसा
+Peel and grate the carrots.|गाजर छीलें और कद्दूकस करें।|गाजरे सोलून किसा.
+Fry the carrot in half the ghee until the raw smell goes.|आधे घी में गाजर भूनें, जब तक कच्ची महक न जाए।|अर्ध्या तुपात गाजर परता, कच्चा वास जाईपर्यंत.
+Cook in milk|दूध में पकाएँ|दुधात शिजवा
+Add the milk. Cook on a medium flame, stirring now and then, until it dries.|दूध डालें। मध्यम आँच पर बीच-बीच में चलाते हुए सूखने तक पकाएँ।|दूध घाला. मध्यम आचेवर अधूनमधून ढवळत आटेपर्यंत शिजवा.
+Add sugar|चीनी डालें|साखर घाला
+Add sugar and the rest of the ghee. Stir until it leaves the sides.|चीनी और बाक़ी घी डालें। किनारे छोड़ने तक चलाएँ।|साखर आणि उरलेले तूप घाला. कडा सुटेपर्यंत ढवळा.
+Add cardamom and fried nuts.|इलायची और तले मेवे डालें।|वेलची आणि तळलेला सुकामेवा घाला.
+Fruit chaat|फ्रूट चाट|फ्रूट चाट
+Iftar, upvas or a hot afternoon|इफ़्तार, उपवास या गरम दोपहर|इफ्तार, उपवास किंवा गरम दुपार
+No flame needed, and fine for upvas with sendha salt.|गैस की ज़रूरत नहीं, सेंधा नमक से उपवास में भी चलेगी।|गॅस नको, सैंधव मीठ घालून उपवासालाही चालते.
+Use what is ripe today. Any three fruits make a good chaat.|आज जो पका हो वही लें। कोई भी तीन फल अच्छी चाट बनाते हैं।|आज जे पिकले असेल ते घ्या. कोणतीही तीन फळे छान चाट बनवतात.
+rounds|गोल टुकड़े|चकत्या
+seeds|दाने|दाणे
+1 tsp chaat masala, or sendha salt in upvas|1 छोटा चम्मच चाट मसाला, या उपवास में सेंधा नमक|1 छोटा चमचा चाट मसाला, किंवा उपवासाला सैंधव मीठ
+A little sugar or honey|थोड़ी चीनी या शहद|थोडी साखर किंवा मध
+Start with the lemon|नींबू से शुरू करें|लिंबापासून सुरुवात करा
+Squeeze the lemon in a big bowl. Apple and banana dropped in it stay white.|बड़े कटोरे में नींबू निचोड़ें। सेब और केला इसमें डालने से काले नहीं होते।|मोठ्या भांड्यात लिंबू पिळा. सफरचंद आणि केळी त्यात टाकल्यास काळी पडत नाहीत.
+Cut the fruit|फल काटें|फळे चिरा
+Cut everything into bites and add it to the bowl. Banana goes last.|सब फल छोटे टुकड़ों में काटकर कटोरे में डालें। केला आख़िर में।|सर्व फळे छोटी चिरून भांड्यात टाका. केळी शेवटी.
+Season|मसाला डालें|मसाला घाला
+Add masala, cumin and a little sugar. Toss gently.|मसाला, जीरा और थोड़ी चीनी डालें। हल्के से मिलाएँ।|मसाला, जिरे आणि थोडी साखर घाला. हलकेच मिसळा.
+Cool|ठंडा करें|थंड करा
+Ten minutes in the fridge, then serve.|दस मिनट फ्रिज में रखें, फिर परोसें।|दहा मिनिटे फ्रिजमध्ये ठेवा, मग वाढा.
+Mango lassi|मैंगो लस्सी|मँगो लस्सी
+A May afternoon|मई की दोपहर|मे महिन्यातील दुपार
+Mango season is short.|आम का मौसम छोटा होता है।|आंब्याचा हंगाम छोटा असतो.
+Taste before adding sugar. Ripe mangoes need very little.|चीनी से पहले चखें। पके आम में बहुत कम चाहिए।|साखरेआधी चाखा. पिकलेल्या आंब्याला फारच कमी लागते.
+pulp|गूदा|गर
+2 cups thick dahi|2 कप गाढ़ा दही|2 कप घट्ट दही
+Half cup cold milk|आधा कप ठंडा दूध|अर्धा कप थंड दूध
+2 tbsp sugar|2 बड़े चम्मच चीनी|2 मोठे चमचे साखर
+A pinch of cardamom|चुटकी भर इलायची|चिमूटभर वेलची
+Take the pulp|गूदा निकालें|गर काढा
+Wash the mangoes, keep them in water for a while, then take out the pulp.|आम धोएँ, थोड़ी देर पानी में रखें, फिर गूदा निकालें।|आंबे धुवा, थोडा वेळ पाण्यात ठेवा, मग गर काढा.
+Blend with dahi, milk, sugar and cardamom until smooth.|दही, दूध, चीनी और इलायची के साथ चिकना पीसें।|दही, दूध, साखर आणि वेलचीसोबत एकजीव फिरवा.
+Serve cold|ठंडी परोसें|थंड वाढा
+Pour over ice, with small mango pieces on top.|बर्फ़ पर डालें, ऊपर आम के छोटे टुकड़े।|बर्फावर ओता, वर आंब्याचे छोटे तुकडे.
+Vitamin C and vitamin A|विटामिन C और विटामिन A|व्हिटॅमिन C आणि व्हिटॅमिन A
+Firm, red all over, with a fresh smell at the stem.|सख़्त, पूरा लाल, डंठल के पास ताज़ी ख़ुशबू।|घट्ट, पूर्ण लाल, देठाजवळ ताजा वास.
+Use a sharp knife and cut across the middle for salad, from top to bottom for gravy.|तेज़ चाकू लें। सलाद के लिए बीच से, ग्रेवी के लिए ऊपर से नीचे काटें।|धारदार सुरी घ्या. सॅलडसाठी मधून, ग्रेव्हीसाठी वरून खाली चिरा.
+Fibre and some vitamin C|फ़ाइबर और थोड़ा विटामिन C|फायबर आणि थोडे व्हिटॅमिन C
+Dry skin, hard neck, no green shoot.|सूखा छिलका, सख़्त गर्दन, हरा अंकुर नहीं।|कोरडी साल, घट्ट मान, हिरवा कोंब नको.
+Keep the root end on till last. It holds the layers and saves your eyes.|जड़ वाला सिरा आख़िर तक रखें। परतें जुड़ी रहती हैं और आँखें कम जलती हैं।|मुळाकडचा भाग शेवटपर्यंत ठेवा. पाकळ्या एकत्र राहतात आणि डोळे कमी चुरचुरतात.
+Potassium and vitamin C|पोटैशियम और विटामिन C|पोटॅशियम आणि व्हिटॅमिन C
+Firm, with no green skin and no shoots.|सख़्त, छिलका हरा न हो, अंकुर न हों।|घट्ट, साल हिरवी नको, कोंब नकोत.
+Same size cubes cook in the same time. Keep cut pieces in water.|एक जैसे टुकड़े एक साथ पकते हैं। कटे टुकड़े पानी में रखें।|एकसारखे तुकडे एकाच वेळी शिजतात. चिरलेले तुकडे पाण्यात ठेवा.
+Very rich in vitamin A|विटामिन A से भरपूर|व्हिटॅमिन A भरपूर
+Bright, hard and not too thick.|चमकीली, सख़्त, बहुत मोटी नहीं।|चमकदार, घट्ट, फार जाड नको.
+Cut a flat side first, so it does not roll.|पहले एक तरफ़ से सपाट काटें, ताकि लुढ़के नहीं।|आधी एक बाजू सपाट चिरा, म्हणजे घरंगळणार नाही.
+Low in calories, with fibre|कम कैलोरी, फ़ाइबर के साथ|कमी कॅलरी, फायबरसह
+Shiny, tight and light for its size.|चमकदार, कसा हुआ, आकार के हिसाब से हल्का।|चमकदार, घट्ट, आकाराच्या मानाने हलके.
+Drop cut pieces in salted water, or they turn brown.|कटे टुकड़े नमक के पानी में डालें, वरना काले हो जाते हैं।|चिरलेले तुकडे मिठाच्या पाण्यात टाका, नाहीतर काळे पडतात.
+Mostly water, very few calories|ज़्यादातर पानी, बहुत कम कैलोरी|बहुतेक पाणी, अगदी कमी कॅलरी
+Firm and slim, with small seeds.|सख़्त और पतला, छोटे बीज वाला।|घट्ट आणि बारीक, लहान बिया असलेली.
+Cut the tip and taste it. Then cut thin rounds.|सिरा काटकर चखें। फिर पतले गोल काटें।|टोक कापून चाखा. मग पातळ चकत्या करा.
+Very rich in vitamin C|विटामिन C से भरपूर|व्हिटॅमिन C भरपूर
+Tight, shiny skin and a green stem.|कसा, चमकदार छिलका और हरा डंठल।|घट्ट, चमकदार साल आणि हिरवा देठ.
+Cut off the top, pull out the seeds, then slice from the inside.|ऊपर से काटें, बीज निकालें, फिर अंदर की तरफ़ से काटें।|वरचा भाग कापा, बिया काढा, मग आतल्या बाजूने चिरा.
+Fibre and folate|फ़ाइबर और फ़ोलेट|फायबर आणि फोलेट
+Full, bright pods that snap.|भरी, चमकीली फलियाँ जो चट से टूटें।|भरलेल्या, चमकदार शेंगा ज्या कटकन तुटतात.
+Shell just before cooking. Half a kilo of pods gives about one cup.|पकाने से ठीक पहले छीलें। आधा किलो फली से लगभग एक कप निकलता है।|शिजवण्याआधीच सोला. अर्धा किलो शेंगांतून सुमारे एक कप दाणे निघतात.
+Very rich in vitamin C, with folate|विटामिन C से भरपूर, फ़ोलेट के साथ|व्हिटॅमिन C भरपूर, फोलेटसह
+Tight, dark green heads. No yellow.|कसा, गहरा हरा फूल। पीला नहीं।|घट्ट, गडद हिरवा गड्डा. पिवळा नको.
+Cut small florets. The peeled stem is good too.|छोटे फूल काटें। छिला डंठल भी अच्छा होता है।|छोटे तुरे कापा. सोललेला देठही छान लागतो.
+Fibre and energy|फ़ाइबर और ऊर्जा|फायबर आणि ऊर्जा
+Green, damp husk and full rows.|हरा, नम छिलका और भरी कतारें।|हिरवे, ओलसर साल आणि भरलेल्या ओळी.
+Stand the cob up and cut downwards.|भुट्टा खड़ा रखें और ऊपर से नीचे काटें।|कणीस उभे धरा आणि वरून खाली कापा.
+Vitamin A, folate and potassium|विटामिन A, फ़ोलेट और पोटैशियम|व्हिटॅमिन A, फोलेट आणि पोटॅशियम
+Crisp, dark leaves with thin stems.|करारे, गहरे पत्ते, पतले डंठल।|टवटवीत, गडद पाने, बारीक देठ.
+Wash three times, then roll the leaves and slice.|तीन बार धोएँ, फिर पत्ते लपेटकर काटें।|तीन वेळा धुवा, मग पाने गुंडाळून चिरा.
+A little goes a long way, for smell and colour|थोड़ा ही काफ़ी, ख़ुशबू और रंग के लिए|थोडीच पुरे, वास आणि रंगासाठी
+Green stems and dry leaves.|हरे डंठल और सूखे पत्ते।|हिरवे देठ आणि कोरडी पाने.
+Use the stems too. That is where the flavour is.|डंठल भी डालें। स्वाद वहीं है।|देठही वापरा. चव तिथेच आहे.
+Strong flavour, so you need less salt|तेज़ स्वाद, इसलिए नमक कम लगता है|तीव्र चव, म्हणून मीठ कमी लागते
+Hard, heavy bulbs.|सख़्त, भारी गाँठें।|घट्ट, जड गड्डे.
+Press with the flat of the knife and the skin comes off.|चाकू के चपटे हिस्से से दबाएँ, छिलका निकल जाता है।|सुरीच्या सपाट भागाने दाबा, साल निघते.
+Warm flavour for chai and gravy|चाय और ग्रेवी के लिए गरम स्वाद|चहा आणि ग्रेव्हीसाठी उष्ण चव
+Smooth skin. It should snap.|चिकना छिलका। चट से टूटना चाहिए।|गुळगुळीत साल. कटकन तुटले पाहिजे.
+Scrape the skin with a spoon.|छिलका चम्मच से खुरचें।|साल चमच्याने खरवडा.
+Very rich in vitamin C, but you eat little|विटामिन C से भरपूर, पर खाते कम हैं|व्हिटॅमिन C भरपूर, पण खातो कमी
+Bright, dry and firm.|चमकीली, सूखी और सख़्त।|चमकदार, कोरडी आणि घट्ट.
+Take out the seeds for less heat. Wash your hands after.|कम तीखा चाहिए तो बीज निकालें। बाद में हाथ धोएँ।|कमी तिखट हवे तर बिया काढा. नंतर हात धुवा.
+Rich in vitamin C|विटामिन C अच्छा|व्हिटॅमिन C चांगले
+Thin skin and heavy for its size.|पतला छिलका, आकार के हिसाब से भारी।|पातळ साल, आकाराच्या मानाने जड.
+Roll it on the table before cutting. You get more juice.|काटने से पहले मेज़ पर रोल करें। रस ज़्यादा निकलता है।|कापण्याआधी टेबलावर फिरवा. रस जास्त निघतो.
+Folate and fibre|फ़ोलेट और फ़ाइबर|फोलेट आणि फायबर
+Short and green. The tip should snap.|छोटी और हरी। सिरा चट से टूटना चाहिए।|लहान आणि हिरवी. टोक कटकन तुटले पाहिजे.
+Wash first, dry fully, then cut.|पहले धोएँ, पूरा सुखाएँ, फिर काटें।|आधी धुवा, पूर्ण कोरडी करा, मग चिरा.
+Rich in vitamin C, low in calories|विटामिन C अच्छा, कैलोरी कम|व्हिटॅमिन C चांगले, कॅलरी कमी
+Tight and heavy.|कसा और भारी।|घट्ट आणि जड.
+Quarter it, take out the core and shred fine.|चार टुकड़े करें, बीच का डंठल निकालें और बारीक काटें।|चार भाग करा, मधला देठ काढा आणि बारीक चिरा.
+Folate and potassium|फ़ोलेट और पोटैशियम|फोलेट आणि पोटॅशियम
+Hard, with smooth skin.|सख़्त, चिकने छिलके वाला।|घट्ट, गुळगुळीत सालीचे.
+Boil whole and peel after. The colour stays in.|साबुत उबालें, बाद में छीलें। रंग अंदर रहता है।|अख्खे उकडा, नंतर सोला. रंग आतच राहतो.
+Very few calories, with potassium|बहुत कम कैलोरी, पोटैशियम के साथ|अगदी कमी कॅलरी, पोटॅशियमसह
+White, closed caps.|सफ़ेद, बंद टोपी।|पांढरे, बंद टोपीचे.
+Wipe, do not soak. Quarter them.|पोंछें, भिगोएँ नहीं। चार टुकड़े करें।|पुसा, भिजवू नका. चार तुकडे करा.
+Potassium and quick energy|पोटैशियम और तुरंत ऊर्जा|पोटॅशियम आणि झटपट ऊर्जा
+Yellow, with a few brown spots when ripe.|पीला, पकने पर कुछ भूरे दाग़।|पिवळी, पिकल्यावर काही तपकिरी ठिपके.
+Cut last, just before serving.|परोसने से ठीक पहले, आख़िर में काटें।|वाढण्याआधी, शेवटी चिरा.
+Fibre, most of it near the skin|फ़ाइबर, ज़्यादातर छिलके के पास|फायबर, बहुतेक सालीजवळ
+Hard, with a sweet smell.|सख़्त, मीठी ख़ुशबू वाला।|घट्ट, गोड वासाचे.
+Cut around the core and dip in lemon water.|बीच का हिस्सा छोड़कर काटें और नींबू पानी में डुबोएँ।|मधला भाग सोडून कापा आणि लिंबाच्या पाण्यात बुडवा.
+Sweet smell near the stem, slightly soft.|डंठल के पास मीठी ख़ुशबू, थोड़ा नरम।|देठाजवळ गोड वास, थोडा मऊ.
+Cut along both sides of the seed.|गुठली के दोनों तरफ़ से काटें।|कोयीच्या दोन्ही बाजूंनी कापा.
+Heavy, with tight skin.|भारी, कसा छिलका।|जड, घट्ट सालीचे.
+Open it in water. The seeds sink and the white part floats.|पानी में खोलें। दाने नीचे बैठते हैं और सफ़ेद हिस्सा तैरता है।|पाण्यात उघडा. दाणे खाली बसतात आणि पांढरा भाग तरंगतो.
+Very rich in vitamin C, with fibre|विटामिन C से भरपूर, फ़ाइबर के साथ|व्हिटॅमिन C भरपूर, फायबरसह
+Light green, with a strong smell.|हल्का हरा, तेज़ ख़ुशबू।|फिकट हिरवा, छान वास.
+Cut in long wedges, seeds and all.|बीज के साथ लंबी फाँकें काटें।|बियांसह लांब फोडी करा.
+Half yellow and slightly soft.|आधा पीला और थोड़ा नरम।|अर्धी पिवळी आणि थोडी मऊ.
+Cut lengthwise and take out the seeds with a spoon.|लंबाई में काटें और चम्मच से बीज निकालें।|लांबीत कापा आणि चमच्याने बिया काढा.
+Mostly water, with vitamin A|ज़्यादातर पानी, विटामिन A के साथ|बहुतेक पाणी, व्हिटॅमिन A सह
+Yellow patch below and a deep sound.|नीचे पीला दाग़ और गहरी आवाज़।|खाली पिवळा डाग आणि खोल आवाज.
+Cut in half, then in triangles.|आधा काटें, फिर तिकोने टुकड़े।|अर्धे कापा, मग त्रिकोणी तुकडे.
+Red, juicy tomatoes for gravy, salad and chutney.|ग्रेवी, सलाद और चटनी के लिए लाल, रसीले टमाटर।|ग्रेव्ही, सॅलड आणि चटणीसाठी लाल, रसाळ टोमॅटो.
+Keep outside until fully ripe, then in the fridge.|पूरा पकने तक बाहर, फिर फ्रिज में रखें।|पूर्ण पिकेपर्यंत बाहेर, मग फ्रिजमध्ये ठेवा.
+Red onions for everyday cooking.|रोज़ के खाने के लिए लाल प्याज़।|रोजच्या जेवणासाठी लाल कांदा.
+Keep in a dry, airy basket, away from potatoes.|सूखी, हवादार टोकरी में रखें, आलू से दूर।|कोरड्या, हवेशीर टोपलीत ठेवा, बटाट्यांपासून दूर.
+All-purpose potatoes for sabzi, paratha and fries.|सब्ज़ी, पराठे और फ्राइज़ के लिए आलू।|भाजी, पराठे आणि फ्राइजसाठी बटाटे.
+Keep in a cool, dark place. Not in the fridge.|ठंडी, अँधेरी जगह रखें। फ्रिज में नहीं।|थंड, अंधाऱ्या जागी ठेवा. फ्रिजमध्ये नको.
+Crunchy carrots for salad, sabzi and halwa.|सलाद, सब्ज़ी और हलवे के लिए करारी गाजर।|सॅलड, भाजी आणि हलव्यासाठी कुरकुरीत गाजर.
+Cut off the leaves and keep in the fridge.|पत्ते काटकर फ्रिज में रखें।|पाने कापून फ्रिजमध्ये ठेवा.
+Glossy purple brinjals for bharta and sabzi.|भरता और सब्ज़ी के लिए चमकदार बैंगन।|भरीत आणि भाजीसाठी चमकदार वांगी.
+Use within 3 to 4 days.|3 से 4 दिन में इस्तेमाल करें।|3 ते 4 दिवसांत वापरा.
+Cool and crisp for salad and raita.|सलाद और रायते के लिए ठंडा, करारा।|सॅलड आणि कोशिंबिरीसाठी थंड, कुरकुरीत.
+Keep dry, in the fridge.|सूखा रखें, फ्रिज में।|कोरडी ठेवा, फ्रिजमध्ये.
+Green capsicum for sabzi, noodles and pulao.|सब्ज़ी, नूडल्स और पुलाव के लिए हरी शिमला मिर्च।|भाजी, नूडल्स आणि पुलावासाठी हिरवी ढोबळी मिरची.
+Keep unwashed in the fridge.|बिना धोए फ्रिज में रखें।|न धुता फ्रिजमध्ये ठेवा.
+Peas in the pod, to shell at home.|फली वाला मटर, घर पर छीलने के लिए।|शेंगांतील वाटाणा, घरी सोलण्यासाठी.
+Shell and freeze to keep them longer.|ज़्यादा दिन रखना हो तो छीलकर फ्रीज़र में रखें।|जास्त दिवस ठेवायचा तर सोलून फ्रीझरमध्ये ठेवा.
+One head of broccoli for stir fry and soup.|सब्ज़ी और सूप के लिए एक ब्रोकली।|भाजी आणि सूपसाठी एक ब्रोकोली.
+Keep in the fridge and use within 4 days.|फ्रिज में रखें और 4 दिन में इस्तेमाल करें।|फ्रिजमध्ये ठेवा आणि 4 दिवसांत वापरा.
+Sweet yellow corn to boil or roast.|उबालने या भूनने के लिए मीठी पीली मकई।|उकडण्यासाठी किंवा भाजण्यासाठी गोड पिवळा मका.
+Best eaten fresh, within 2 days.|2 दिन में ताज़ा खाना सबसे अच्छा।|2 दिवसांत ताजाच खाल्लेला छान.
+Leafy palak for dal, sabzi and paratha.|दाल, सब्ज़ी और पराठे के लिए पालक।|वरण, भाजी आणि पराठ्यासाठी पालक.
+Wrap in a dry cloth or paper and keep in the fridge.|सूखे कपड़े या काग़ज़ में लपेटकर फ्रिज में रखें।|कोरड्या कापडात किंवा कागदात गुंडाळून फ्रिजमध्ये ठेवा.
+Fresh dhaniya for garnish and chutney.|सजाने और चटनी के लिए ताज़ा धनिया।|सजावट आणि चटणीसाठी ताजी कोथिंबीर.
+Stand the stems in a little water, in the fridge.|डंठल थोड़े पानी में खड़े करके फ्रिज में रखें।|देठ थोड्या पाण्यात उभे करून फ्रिजमध्ये ठेवा.
+Whole garlic bulbs for tadka and paste.|तड़के और पेस्ट के लिए साबुत लहसुन।|फोडणी आणि पेस्टसाठी अख्खा लसूण.
+Keep dry and airy, outside the fridge.|सूखा और हवादार रखें, फ्रिज के बाहर।|कोरडा आणि हवेशीर ठेवा, फ्रिजबाहेर.
+Fresh adrak for chai, gravy and paste.|चाय, ग्रेवी और पेस्ट के लिए ताज़ा अदरक।|चहा, ग्रेव्ही आणि पेस्टसाठी ताजे आले.
+Keep unpeeled in the fridge.|बिना छीले फ्रिज में रखें।|न सोलता फ्रिजमध्ये ठेवा.
+Hot green chillies.|तीखी हरी मिर्च।|तिखट हिरवी मिरची.
+Remove the stems and keep dry in the fridge.|डंठल निकालकर सूखी रखें, फ्रिज में।|देठ काढून कोरडी ठेवा, फ्रिजमध्ये.
+Juicy lemons for nimbu pani, salad and pickle.|नींबू पानी, सलाद और अचार के लिए रसीले नींबू।|लिंबू सरबत, सॅलड आणि लोणच्यासाठी रसाळ लिंबे.
+Keep in a closed box in the fridge.|बंद डिब्बे में फ्रिज में रखें।|बंद डब्यात फ्रिजमध्ये ठेवा.
+Tender bhindi for a quick sabzi.|झटपट सब्ज़ी के लिए नरम भिंडी।|झटपट भाजीसाठी कोवळी भेंडी.
+Keep dry. Wash only just before cooking.|सूखी रखें। पकाने से ठीक पहले धोएँ।|कोरडी ठेवा. शिजवण्याआधीच धुवा.
+One firm cabbage for sabzi and salad.|सब्ज़ी और सलाद के लिए एक कसी हुई पत्ता गोभी।|भाजी आणि सॅलडसाठी एक घट्ट कोबी.
+Keep whole in the fridge.|फ्रिज में साबुत रखें।|फ्रिजमध्ये अख्खे ठेवा.
+Beetroot for salad, juice and halwa.|सलाद, जूस और हलवे के लिए चुकंदर।|सॅलड, ज्यूस आणि हलव्यासाठी बीट.
+Button mushrooms for masala and soup.|मसाला और सूप के लिए बटन मशरूम।|मसाला आणि सूपसाठी बटण मशरूम.
+Keep in a paper bag in the fridge. Use within 3 days.|काग़ज़ की थैली में फ्रिज में रखें। 3 दिन में इस्तेमाल करें।|कागदी पिशवीत फ्रिजमध्ये ठेवा. 3 दिवसांत वापरा.
+Ripe bananas, ready to eat.|पके केले, खाने के लिए तैयार।|पिकलेली केळी, खायला तयार.
+Keep outside, away from other fruits.|बाहर रखें, दूसरे फलों से दूर।|बाहेर ठेवा, इतर फळांपासून दूर.
+Crisp red apples.|करारे लाल सेब।|कुरकुरीत लाल सफरचंदे.
+Keep in the fridge to stay crisp.|करारे रखने के लिए फ्रिज में रखें।|कुरकुरीत राहण्यासाठी फ्रिजमध्ये ठेवा.
+Sweet, juicy mangoes.|मीठे, रसीले आम।|गोड, रसाळ आंबे.
+Ripen outside, then keep in the fridge.|बाहर पकाएँ, फिर फ्रिज में रखें।|बाहेर पिकवा, मग फ्रिजमध्ये ठेवा.
+Red anaar for salad, raita and juice.|सलाद, रायते और जूस के लिए लाल अनार।|सॅलड, रायता आणि ज्यूससाठी लाल डाळिंब.
+Fragrant guavas, best with a pinch of masala.|ख़ुशबूदार अमरूद, चुटकी भर मसाले के साथ बढ़िया।|सुगंधी पेरू, चिमूटभर मसाल्यासोबत छान.
+Eat within 2 to 3 days once ripe.|पकने पर 2 से 3 दिन में खा लें।|पिकल्यावर 2 ते 3 दिवसांत खा.
+One ripe papaya.|एक पका पपीता।|एक पिकलेली पपई.
+Once cut, cover and keep in the fridge.|काटने के बाद ढककर फ्रिज में रखें।|कापल्यावर झाकून फ्रिजमध्ये ठेवा.
+One whole watermelon.|एक पूरा तरबूज़।|एक पूर्ण कलिंगड.
+Once cut, cover and use within 2 days.|काटने के बाद ढकें और 2 दिन में खा लें।|कापल्यावर झाका आणि 2 दिवसांत खा.

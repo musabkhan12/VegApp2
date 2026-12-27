@@ -1,0 +1,106 @@
+'use strict';
+/* ---------- Bhaav check: our price next to other apps ---------- */
+const rivals = (p) => p.rivals || [];
+const lowRival = (p) => rivals(p).reduce((a, r) => !a || r.price < a.price ? r : a, null);
+const under = (p) => { const r = lowRival(p); return r && r.price > p.price ? { ...r, less: r.price - p.price } : null; }; // cheaper than every price the shop checked
+const checkedOn = (at) => `${day(at)}, ${clock(at)}`;
+const vsLine = (p) => { const u = p.stock && under(p); return u ? `<button class="vs" data-go="#bhaav" title="Checked ${esc(checkedOn(u.at))}"><b>${rs(u.less)} less</b> than ${esc(u.app)}</button>` : ''; };
+function basketVs() { // the same items here and there. Only what was really checked is counted.
+  const l = lines(), by = {}; for (const { p, qty } of l) for (const r of rivals(p)) { const b = by[r.app] ||= { app: r.app, here: 0, there: 0, n: 0, all: l.length }; b.here += p.price * qty; b.there += r.price * qty; b.n++; }
+  return Object.values(by).filter((b) => b.n >= Math.min(2, b.all)).sort((a, b) => b.n - a.n || b.there - a.there);
+}
+/* the whole bill, not only the items: what the other app adds is typed in by the shop and hides after 7 days */
+const fees = (app) => shop.rivalFees[app], ride = (n, fee, above) => above && n >= above ? 0 : fee;
+const fullHere = (n) => n + ride(n, shop.fee, shop.freeAbove), fullThere = (n, app) => { const f = fees(app); return f ? n + f.extra + ride(n, f.fee, f.above) : null; };
+function twoBills() { // the customer's own basket when we can compare all of it, otherwise the items people order most
+  const mine = basketVs().filter((b) => b.n === b.all && b.n > 1 && b.app !== 'Local bazaar').map((b) => ({ app: b.app, own: true, rows: lines().map(({ p, qty }) => ({ p, qty })) }));
+  const usual = shop.products.filter((p) => p.stock).sort((a, b) => b.sold - a.sold), apps = [...new Set(usual.flatMap((p) => rivals(p).map((r) => r.app)))].filter((a) => a !== 'Local bazaar').map((app) => ({ app, rows: usual.filter((p) => rivals(p).some((r) => r.app === app)).slice(0, 6).map((p) => ({ p, qty: 1 })) })).filter((x) => x.rows.length > 3);
+  return [...mine, ...apps].map((x) => { const rows = x.rows.map(({ p, qty }) => ({ p, qty, here: p.price * qty, there: rivals(p).find((r) => r.app === x.app).price * qty, at: rivals(p).find((r) => r.app === x.app).at })), here = rows.reduce((a, r) => a + r.here, 0), there = rows.reduce((a, r) => a + r.there, 0), f = fees(x.app); return { ...x, rows, here, there, f, endHere: f ? fullHere(here) : here, endThere: f ? fullThere(there, x.app) : there }; }).filter((x) => x.endThere > x.endHere).sort((a, b) => !!b.own - !!a.own || !!b.f - !!a.f)[0];
+}
+const billPaper = (b, mine) => { const n = mine ? b.here : b.there, f = b.f; return `<div class="receipt ${mine ? 'mine' : ''}"><h3>${esc(mine ? shop.name : b.app)}</h3><ul>${b.rows.map((r) => `<li><span>${esc(title(r.p))} <small>${esc(pack(r.p.size, r.p.unit))}${r.qty > 1 ? ` × ${r.qty}` : ''}</small></span><b>${rs(mine ? r.here : r.there)}</b></li>`).join('')}${f ? `<li class="fee"><span>Delivery</span><b>${rs(mine ? ride(n, shop.fee, shop.freeAbove) : ride(n, f.fee, f.above))}</b></li><li class="fee"><span>Handling, other charges</span><b>${rs(mine ? 0 : f.extra)}</b></li>` : ''}</ul><p class="tot"><span>${f ? 'Total' : 'Items only'}</span><b>${rs(mine ? b.endHere : b.endThere)}</b></p></div>`; };
+const billsHtml = () => { const b = twoBills(); return b ? `<section class="bills" data-key="bills"><h2>Sabzi ek, bill do</h2><p>${b.own ? 'This is your basket, here and there.' : `${b.rows.length} items people order most, at today's price.`}</p><div class="billrow">${billPaper(b, true)}${billPaper(b)}<div class="stamp8"><span>Yahan</span><b>${rs(b.endThere - b.endHere)}</b><span>kam</span></div></div><p class="small">Prices looked up by the shop, the oldest on ${esc(checkedOn(Math.min(...b.rows.map((r) => r.at))))}${b.f ? `. Charges on ${esc(day(b.f.at))}` : '. Delivery and other charges are not counted'}. Other apps change by area and hour, and quality can differ.</p></section>` : ''; };
+const cartVs = () => { const b = basketVs().filter((x) => x.n === x.all).sort((x, y) => x.there - y.there)[0]; return b && b.there > b.here ? `<button class="open vsopen" data-go="#bhaav">${icon('scale')}<span class="grow"><b>${rs(b.there - b.here)} less than ${esc(b.app)}</b><br><span class="small soft">Same items: here ${rs(b.here)}, there ${rs(b.there)}. ${fees(b.app) ? `With delivery and charges: ${rs(fullHere(b.here))} and ${rs(fullThere(b.there, b.app))}.` : 'Without delivery.'}</span></span>${icon('chevron-right')}</button>` : ''; };
+const vsHome = () => {
+  const l = shop.products.filter((p) => p.stock && under(p)).sort((a, b) => under(b).less / b.price - under(a).less / a.price).slice(0, 4); if (l.length < 2) return '';
+  return `<section class="vshome" data-key="vs"><div class="vshead"><h2>Bhaav check</h2><p>Same weight, checked by us on ${esc(checkedOn(Math.min(...l.map((p) => under(p).at))))}</p><button class="bbtn" data-go="#bhaav">Compare everything</button></div><div class="vsbars">${l.map((p) => { const u = under(p); return `<button data-open="${p.id}" class="vsrow"><span class="vspic">${thumb(p)}</span><span class="grow"><b>${esc(title(p))}</b> <small>${esc(pack(p.size, p.unit))}</small><span class="vb us" style="--w:${p.price / u.price * 100}%"><i></i><em>${rs(p.price)}</em> Here</span><span class="vb" style="--w:100%"><i></i><em>${rs(u.price)}</em> ${esc(u.app)}</span></span></button>`; }).join('')}</div></section>`;
+};
+function bhaavPage() {
+  redraw = () => {
+    const l = shop.products.filter((p) => p.stock && rivals(p).length), apps = [...new Set(l.flatMap((p) => rivals(p).map((r) => r.app)))], bv = basketVs(), wins = l.filter(under).length;
+    paint(app, `<main class="page bhaav">${bar('Bhaav check')}${l.length ? `<section class="vstop"><b class="vsbig">${wins} of ${l.length}</b><span>items are cheaper here than every price we checked</span></section>
+      ${bv.length ? `<section class="card stack"><h3>Your basket</h3>${bv.map((b) => { const m = Math.max(b.here, b.there), d = b.there - b.here; return `<div class="vsbasket"><span class="vb us" style="--w:${b.here / m * 100}%"><i></i><em>${rs(b.here)}</em> Here</span><span class="vb" style="--w:${b.there / m * 100}%"><i></i><em>${rs(b.there)}</em> ${esc(b.app)}</span><p class="small ${d > 0 ? 'green' : 'soft'}">${d > 0 ? `${rs(d)} less here` : d < 0 ? `${rs(-d)} more here` : 'The same price'}${b.n < b.all ? `, for the ${b.n} of ${b.all} items we could compare` : ''}</p></div>`; }).join('')}</section>` : ''}
+      ${billsHtml()}
+      <div class="vstable card"><table><thead><tr><th scope="col">Item</th><th scope="col">Here</th>${apps.map((a) => `<th scope="col">${esc(a)}</th>`).join('')}<th><span class="sr">Add</span></th></tr></thead><tbody>${l.map((p) => { const low = Math.min(p.price, ...rivals(p).map((r) => r.price)), c = (v, t = '') => `<td class="${v === low ? 'low' : ''}" ${t ? `title="${esc(t)}"` : ''}>${v ? rs(v) : '<span class="soft">not checked</span>'}</td>`; return `<tr data-key="v${p.id}"><th scope="row"><button data-open="${p.id}"><span class="vspic">${thumb(p)}</span><span><b>${esc(title(p))}</b><br><small>${esc(pack(p.size, p.unit))}</small></span></button></th>${c(p.price)}${apps.map((a) => { const r = rivals(p).find((x) => x.app === a); return c(r?.price, r && `${rs(r.raw)} for ${pack(r.size, p.unit)}, ${checkedOn(r.at)}`); }).join('')}<td>${step(p)}</td></tr>`; }).join('')}</tbody></table></div>
+      <p class="fact">${icon('scale')}<span><b>How we compare</b><br>The shop looked up these prices by hand between ${esc(checkedOn(Math.min(...l.flatMap((p) => rivals(p).map((r) => r.at)))))} and ${esc(checkedOn(Math.max(...l.flatMap((p) => rivals(p).map((r) => r.at)))))}. Each one is changed to our pack size. ${Object.keys(shop.rivalFees).length ? 'The table compares items only. Charges are counted in the two bills.' : 'Delivery and other charges are not counted.'} Other apps can show a different price by area and hour, and quality can differ. We are not linked with these apps, and their names belong to their owners.</span></p>` : empty('c-daily', 'No fresh comparison right now', 'We show a price only on the day we check it and the day after. Please look again soon.', '#all', 'See our prices')}</main>`);
+  };
+  redraw();
+}
+
+/* ---------- Meri Rasoi: what is at home, what to use first, what to cook. Kept only on this phone. ---------- */
+const KEEPS = { Tomato: 5, Onion: 20, Potato: 20, Carrot: 10, Brinjal: 4, Cucumber: 5, Capsicum: 7, 'Green Peas': 4, Broccoli: 4, 'Sweet Corn': 3, Spinach: 2, Coriander: 4, Garlic: 30, Ginger: 20, 'Green Chilli': 8, Lemon: 14, Okra: 3, Cabbage: 10, Beetroot: 10, Mushroom: 3, Banana: 3, Apple: 14, Mango: 3, Pomegranate: 12, Guava: 3, Papaya: 3, Watermelon: 5 }; // days, when kept as the item's tip says
+let home0 = store.get('rasoi', []), used = store.get('rasoiUsed', []);
+const midnight = (t) => new Date(t).setHours(0, 0, 0, 0), daysLeft = (x) => (KEEPS[x.name] || 5) - Math.round((midnight(Date.now()) - midnight(x.at)) / 864e5);
+const atHomeNow = () => home0.map((x) => ({ ...x, p: P(x.id), left: daysLeft(x) })).filter((x) => x.p).sort((a, b) => a.left - b.left);
+const saveHome = () => { store.set('rasoi', home0); store.set('rasoiUsed', used = used.slice(0, 200)); };
+function putHome(id, at = Date.now()) { const p = P(id); if (!p) return; home0 = [{ id: p.id, name: p.name, at }, ...home0.filter((x) => x.id !== p.id)].slice(0, 80); }
+async function fillKitchen() { // delivered orders put their vegetables here by themselves
+  const seen = store.get('rasoiSeen', []), todo = store.get('orders', []).filter((t) => !seen.includes(t)).slice(0, 8); if (!todo.length) return;
+  let n = 0; for (const o of (await Promise.all(todo.map((t) => api('/api/orders/' + t).then((x) => ({ ...x, t })).catch((e) => e.code === 404 ? { t, status: 'cancelled' } : null)))).filter(Boolean).reverse()) {
+    if (o.status === 'delivered' && Date.now() - o.delivered < 14 * 864e5) for (const i of o.items) if (!(home0.find((x) => x.id === i.product_id)?.at >= o.delivered)) { putHome(i.product_id, o.delivered); n++; }
+    if (['delivered', 'cancelled'].includes(o.status)) seen.unshift(o.t);
+  }
+  store.set('rasoiSeen', seen.slice(0, 100)); if (n) { saveHome(); if (atHome() || location.hash === '#rasoi') redraw(); }
+}
+const cookNow = () => { // dishes that use what is at home, the ones that save something first
+  const have = new Map(atHomeNow().map((x) => [x.name, x.left]));
+  return DISHES.map(([name, need]) => { const all = need.split(', '), got = all.filter((n) => have.has(n)), miss = all.filter((n) => !have.has(n)), buy = miss.map((n) => shop.products.find((p) => p.name === n && p.stock)); return { name, all, got, buy: buy.filter(Boolean), gone: buy.some((p) => !p), save: got.filter((n) => have.get(n) <= 1) }; })
+    .filter((d) => d.got.length >= 2 && !d.gone).sort((a, b) => b.save.length - a.save.length || a.buy.length - b.buy.length).slice(0, 6);
+};
+const leftText = (n) => n < 0 ? 'Check it first' : n === 0 ? 'Use today' : n === 1 ? 'Use by tomorrow' : `About ${n} days`;
+const kitchenCard = () => { const l = atHomeNow().filter((x) => x.left <= 1).slice(0, 3); return l.length ? `<button class="usecard" data-go="#rasoi" data-key="use"><span class="usepics">${l.map((x) => `<img src="${esc(cutout(x.p.img))}" alt="" class="${x.p.img?.startsWith('p/') ? '' : 'round'}">`).join('')}</span><span class="grow"><b>Use first: ${esc(l.map((x) => title(x.p)).join(', '))}</b><br><span class="small">See what you can cook with ${l.length > 1 ? 'them' : 'it'} today</span></span>${icon('chevron-right')}</button>` : ''; };
+function kitchenPage() {
+  let picking = false;
+  const shelf = (name, l, tone) => l.length ? `<section class="rack r-${tone}" data-key="r-${tone}"><h2>${name}</h2><div class="rrow">${l.map((x) => `<div class="rit" data-key="h${x.id}"><button class="rpic ${x.p.img?.startsWith('p/') ? '' : 'round'}" data-open="${x.id}" aria-label="See ${esc(x.p.name)}">${x.p.img ? `<img src="${esc(cutout(x.p.img))}" alt="">` : `<b>${esc(x.p.emoji || x.p.name[0])}</b>`}</button><span class="rtag"><b>${esc(title(x.p))}</b><small>${leftText(x.left)}</small></span><span class="ract"><button class="btn plain sm" data-used="${x.id}">Used up</button><button class="icon" data-waste="${x.id}" aria-label="${esc(x.p.name)} was thrown away">${icon('trash-2')}</button></span></div>`).join('')}</div></section>` : '';
+  redraw = () => {
+    const l = atHomeNow(), month = new Date(); month.setDate(1); month.setHours(0, 0, 0, 0); const m = used.filter((u) => u.at >= month), bin = m.filter((u) => u.bin), run = [...new Set(used.filter((u) => !home0.some((x) => x.id === u.id)).map((u) => u.id))].map(P).filter((p) => p?.stock).slice(0, 10), cook = cookNow();
+    paint(app, `<main class="page wide2 rasoi">${bar('Meri Rasoi')}<p class="soft klead">Your delivered sabzi comes here by itself. See what to use first, so nothing goes to waste.</p>
+      ${l.length ? `<div class="fridge">${shelf('Use first', l.filter((x) => x.left <= 1), 'red')}${shelf('This week', l.filter((x) => x.left > 1 && x.left <= 6), 'yellow')}${shelf('Keeps well', l.filter((x) => x.left > 6), 'green')}</div>` : `<section class="emptyrack"><img src="/art/tokri.webp" alt="" width="720" height="624"><h2>Your kitchen is empty here</h2><p>It fills by itself when an order is delivered. You can also add what you already have.</p></section>`}
+      <button class="open dash" id="addhome">${icon(picking ? 'check' : 'plus')}<b class="grow">${picking ? 'Done' : 'Add what I have at home'}</b></button>
+      ${picking ? `<div class="wpool homepool">${shop.products.filter((p) => !home0.some((x) => x.id === p.id)).map((p) => `<button data-have="${p.id}" data-key="a${p.id}"><span>${thumb(p)}</span><b>${esc(title(p))}</b><i>${icon('plus')}</i></button>`).join('')}</div>` : ''}
+      ${cook.length ? `<section class="sec"><div class="head"><h2>Cook with what you have</h2>${more('#dishes')}</div><div class="cookgrid">${cook.map((d) => `<article class="cook" data-key="c${esc(d.name)}"><img src="/photos/${DISH_PIC[d.name]}.webp" alt="" loading="lazy"><div><h3>${esc(d.name)}</h3><p class="small">You have ${d.got.length} of ${d.all.length}${d.save.length ? `. <b class="green">Saves your ${esc(d.save.map((n) => title(shop.products.find((p) => p.name === n))).join(', '))}</b>` : ''}</p>${d.buy.length ? `<button class="btn sm" data-buy="${d.buy.map((p) => p.id).join()}">Add ${esc(d.buy.slice(0, 2).map(title).join(', '))}${d.buy.length > 2 ? ` +${d.buy.length - 2}` : ''}, ${rs(d.buy.reduce((a, p) => a + p.price, 0))}</button>` : `<span class="ready">${icon('check')}You have everything</span>`}</div></article>`).join('')}</div></section>` : ''}
+      ${run.length ? `<section class="sec"><div class="head"><h2>Finished at home</h2><button data-buy="${run.filter((p) => !cart[p.id]).map((p) => p.id).join()}">Add all</button></div><div class="rail">${run.map(card).join('')}</div></section>` : ''}
+      ${m.length ? `<section class="card row flat binrow"><i class="ncoin ${bin.length ? 'haldi' : 'go'}">${icon('leaf')}</i><span class="grow"><b>${bin.length ? `${plural(bin.length, 'item')} thrown away this month` : 'Nothing thrown away this month'}</b><br><span class="small soft">${plural(m.length - bin.length, 'item')} used up. ${bin.length ? 'Smaller packs of those can help.' : 'Well done!'}</span></span></section>` : ''}
+      <p class="soft small">The days are a guide for sabzi kept in the right place. Trust your eyes and nose. This list stays on this phone.</p></main>`);
+  };
+  redraw(); fillKitchen();
+  app.onclick = (e) => {
+    if (location.hash !== '#rasoi') return; const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+    if (b.id === 'addhome') { picking = !picking; redraw(); }
+    else if (d.have) { putHome(+d.have); saveHome(); redraw(); }
+    else if (d.used || d.waste) { const id = +(d.used || d.waste), old = [home0, used], p = P(id); home0 = home0.filter((x) => x.id !== id); used = [{ id, at: Date.now(), bin: !!d.waste }, ...used]; saveHome(); redraw(); toast(d.waste ? `${title(p)} removed` : `${title(p)} is finished`, ['Undo', () => { [home0, used] = old; saveHome(); redraw(); }], 'info'); }
+    else if (d.buy !== undefined) { const ids = d.buy.split(',').filter(Boolean).map(Number).filter((id) => !cart[id]); ids.forEach((id) => change(id, 1)); redraw(); toast(ids.length ? `${plural(ids.length, 'item')} added to your basket` : 'Already in your basket', null, ids.length ? 'ok' : 'info'); }
+  };
+  stop = () => { app.onclick = null; };
+}
+
+/* ---------- Gullak: savings that come back on the next order ---------- */
+let pot = store.get('gullak', { balance: 0, rows: [] }), usePot = false;
+const setPot = (g) => { pot = g || { balance: 0, rows: [] }; store.set('gullak', pot); };
+const potUse = (b) => usePot && user ? Math.max(0, Math.min(pot.balance, b - 1)) : 0;
+const potOn = () => shop.gullakPct > 0 || pot.balance > 0;
+const gullakCard = () => shop.gullakPct > 0 ? `<button class="gcard" data-go="#gullak" data-key="gc"><span class="wtext"><span class="big">${user && pot.balance ? `${rs(pot.balance)} in your Gullak` : 'Bachat ka Gullak'}</span><span class="bsub">${user && pot.balance ? 'Use it on your next order' : `${shop.gullakPct}% of every order comes back to you`}</span><span class="bbtn">${user ? 'Open Gullak' : 'Start saving'}</span></span><img src="/art/gullak.svg" alt="" loading="lazy"></button>` : '';
+function gullakPage() {
+  redraw = () => paint(app, `<main class="page">${bar('Gullak')}<section class="ghero"><img src="/art/gullak.svg" alt=""><div>${user ? `<span>Your savings</span><b class="gbig">${rs(pot.balance)}</b>` : '<b class="gbig">Bachat ka Gullak</b>'}<p>${shop.gullakPct ? `${shop.gullakPct}% of every delivered order drops in here. Use it on any later order.` : 'You can use what is inside on any order.'}</p></div></section>
+    ${user ? `<button class="btn wide" data-go="${lines().length ? '#cart' : '#all'}">${lines().length ? 'Go to my basket' : 'Start shopping'}</button><section class="card"><h3>What went in and out</h3>${pot.rows.map((r, i) => `<div class="row between flat grow0" data-key="g${i}${r.at}"><span><b>${esc(r.why)}</b><br><span class="small soft">${day(r.at)}</span></span><b class="num ${r.amount > 0 ? 'green' : ''}">${r.amount > 0 ? '+' : '−'}${rs(Math.abs(r.amount))}</b></div>`).join('') || '<p class="soft">Your first savings drop in when an order is delivered.</p>'}</section>` : '<section class="card stack"><p>Your Gullak needs an account, so your savings stay yours on every phone.</p><button class="btn wide" data-go="#me">Log in or create an account</button></section>'}
+    <p class="soft small">Gullak is a discount from ${esc(shop.name)}. It cannot be taken out as cash.</p></main>`);
+  redraw(); if (user) api('/api/me').then((r) => { takeAccount(r); if (location.hash === '#gullak') redraw(); }).catch(() => {});
+}
+
+/* ---------- not fresh? tell the shop ---------- */
+const promise = () => shop.freshHours ? `<section class="promise" data-key="pr"><i class="ncoin go">${icon('badge-check')}</i><span class="grow"><b>Not fresh? Tell us.</b><br><span class="small">Report it from your order within ${shop.freshHours} hours. The shop reads every report.</span></span></section>` : '';
+const issueHtml = (o) => o.issue ? `<p class="note" data-key="is">${{ open: 'We got your report. The shop will answer soon.', credit: `${rs(o.issue.amount)} was added to your Gullak. Sorry about that.`, replace: 'Fresh ones come with your next order. Sorry about that.', no: 'The shop looked at your report. Message the shop if you want to talk about it.' }[o.issue.status]}</p>` : o.reportUntil ? `<button class="open noprint" id="notfresh">${icon('leaf')}<span class="grow"><b>Something was not fresh?</b><br><span class="small soft">Tell us until ${clock(o.reportUntil)}, ${day(o.reportUntil)}</span></span>${icon('chevron-right')}</button>` : '';
+function issueSheet(o, token, done) {
+  openSheet(`<div class="sheethead"><h2>What was not fresh?</h2><button class="icon" data-close aria-label="Close">${icon('x')}</button></div><form id="isf" class="stack" style="padding-bottom:18px"><div>${o.items.map((i) => `<label class="need"><input type="checkbox" value="${i.product_id}">${i.img ? `<img src="${esc(photo(i.img))}" alt="">` : '<span></span>'}<span><b>${esc(i.name)}</b><br><span class="soft small">${esc(pack(i.size, i.unit))} × ${i.qty}</span></span><b>${rs(i.qty * i.price)}</b></label>`).join('')}</div><label class="f">What was wrong? (optional)<input name="what" maxlength="300" placeholder="Two tomatoes were soft"></label><button class="btn wide" disabled>Send to the shop</button></form>`);
+  const f = $('#isf'), pick = () => [...f.querySelectorAll('input:checked')].map((x) => +x.value); f.onchange = () => { $('.btn', f).disabled = !pick().length; };
+  f.onsubmit = (e) => { e.preventDefault(); busy($('.btn', f), async () => { await api(`/api/orders/${token}/issue`, { items: pick(), what: f.what.value }); closeSheet(); toast('Sent. The shop will answer here.'); await done(); }); };
+}
