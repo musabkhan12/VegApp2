@@ -86,3 +86,4 @@ body.work,.shell{background:var(--bg) var(--paper)}
 .daypick{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}.daypick legend{margin-bottom:8px;font-weight:650}.daypick label{display:flex;gap:6px;align-items:center;border:1px solid var(--line);border-radius:6px;padding:7px 10px;font-size:15px}.daypick input{width:18px;height:18px;min-height:0;accent-color:var(--go)}
 
 /* ===== version 10 ===== */
+.pkpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px}.tag.verified{background:#e2f4e8;color:#0b5c36}.tag.community{background:#fff0c7;color:#6b4a00}.tag.unverified{background:#edf0ee;color:#4a5a52}.tipn{background:var(--tamatar,#cf3426);color:#fff;border-radius:99px;font-style:normal;font-size:13px;font-weight:700;padding:1px 8px;margin-left:auto}#view>.card.stack+.card.stack{margin-top:16px}

@@ -1,6 +1,6 @@
 {
   "name": "sabzi-app",
-  "version": "10.0.0",
+  "version": "11.0.0",
   "private": true,
   "description": "Vegetable delivery shop: customer app, admin panel and rider app",
   "main": "server.js",

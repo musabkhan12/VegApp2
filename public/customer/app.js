@@ -305,24 +305,23 @@ function cartPage() {
 }
 
 /* ---------- address ---------- */
-const POPULAR = [['Shri Nagar', 19.17605, 77.3046], ['Taroda Naka', 19.18611, 77.30046], ['Vazirabad', 19.1538, 77.31034], ['Hazur Sahib Nanded Railway Station', 19.16018, 77.30988], ['Nanded Bus Stand', 19.15939, 77.30611], ['Anand Nagar', 19.17279, 77.31564], ['Bhagya Nagar', 19.17728, 77.30939]];
-const SPOT = { area: 'map-pinned', village: 'map-pinned', road: 'navigation', shop: 'store', food: 'cooking-pot' };
-function addressMap(me) { // the pin stays in the middle and the map moves under it
-  const pos = { lat: me.lat ?? null, lng: me.lng ?? null, near: me.near || '' }, tip = $('#tip'), pinEl = $('.cross'); let map, wait, ask1, turn = 0, dot;
+const POPULAR = [['Shri Nagar', 19.17605, 77.3046], ['Taroda Naka', 19.18611, 77.30046], ['Vazirabad', 19.1538, 77.31034], ['Hazur Sahib Nanded Railway Station', 19.16018, 77.30988, 'train'], ['Nanded Bus Stand', 19.15939, 77.30611, 'bus'], ['Anand Nagar', 19.17279, 77.31564], ['Bhagya Nagar', 19.17728, 77.30939]].map(([name, lat, lng, kind = 'area']) => ({ name, lat, lng, kind }));
+function addressMap(me, found) { // the pin stays in the middle and the map moves under it
+  const pos = { lat: me.lat ?? null, lng: me.lng ?? null, sure: me.sure || 0 }, tip = $('#tip'), pinEl = $('.cross'); let map, wait, turn = 0, dot;
   const show = (r) => {
     const el = $('#far'); if (!el) return;
-    if (r) { pos.near = [r.near && `near ${r.near}`, r.text].filter(Boolean).join(', '); $('#near').textContent = r.text || 'Pin is set'; $('#near2').textContent = r.near ? `Near ${r.near}` : ''; }
+    if (r) { found(r); $('#near').textContent = r.text || 'Pin is set'; $('#near2').textContent = r.near ? `Near ${r.near}` : ''; }
     const out = r?.inside === false, d = pos.lat === null || shop.lat === null ? null : kmBetween(pos.lat, pos.lng, shop.lat, shop.lng), bad = out || (d !== null && d > shop.radiusKm);
     pos.bad = bad; el.className = bad ? 'red small' : 'green small'; el.textContent = out ? 'We deliver only in Nanded.' : d === null ? '' : bad ? `${d.toFixed(1)} km away. We deliver up to ${shop.radiusKm} km.` : `${d.toFixed(1)} km from the shop. We deliver here.`;
     tip.textContent = bad ? 'We do not deliver here yet' : 'Move the pin to your gate';
   };
   const name = () => { clearTimeout(wait); const n = ++turn; wait = setTimeout(async () => { const r = await api(`/api/place/${pos.lat.toFixed(5)},${pos.lng.toFixed(5)}`).catch(() => ({ text: '' })); if (n === turn) show(r); }, 180); };
-  const set = (lat, lng) => { pos.lat = lat; pos.lng = lng; name(); };
+  const set = (lat, lng) => { pos.sure = 0; pos.lat = lat; pos.lng = lng; name(); };
   makeMap($('.map'), me.lat ?? shop.lat, me.lng ?? shop.lng, me.lat ? 17.6 : 15, { flat: true, corner: 'bottom-right', sat: shop.sat }).then((m) => {
     map = m; if (!m) return; skyButton(m, $('.amap')); if (shop.lat !== null) { zone(m, shop.lat, shop.lng, shop.radiusKm); const s = document.createElement('div'); s.className = 'shoppin'; s.innerHTML = icon('store'); s.title = shop.name; new m.ml.Marker({ element: s }).setLngLat([shop.lng, shop.lat]).addTo(m); }
     if (pos.lat !== null && !me.lat) m.jumpTo({ center: [pos.lng, pos.lat], zoom: 17.6 });
     m.on('movestart', () => pinEl.classList.add('up'));
-    m.on('moveend', (e) => { pinEl.classList.remove('up'); if (!e.originalEvent && !m.own) return; m.own = false; const c = m.getCenter(); if (m.getZoom() >= 14) set(c.lat, c.lng); else { pos.lat = null; $('#near').textContent = 'Zoom in closer to your gate'; $('#near2').textContent = ''; $('#far').textContent = ''; } });
+    m.on('moveend', (e) => { pinEl.classList.remove('up'); if (!e.originalEvent && !m.own) return; m.own = false; const c = m.getCenter(); if (m.getZoom() >= 14) set(c.lat, c.lng); else { pos.lat = null; pos.sure = 0; $('#near').textContent = 'Zoom in closer to your gate'; $('#near2').textContent = ''; $('#far').textContent = ''; } });
     for (const p of places) if (p.lat && p.id !== me.id) { const e = document.createElement('div'); e.className = 'hometag'; e.innerHTML = icon(LABELS[p.label] || 'house'); e.append(p.label || 'Home'); new m.ml.Marker({ element: e, anchor: 'bottom' }).setLngLat([p.lng, p.lat]).addTo(m); }
   });
   const fly = (a, b, zoom) => { if (map) { map.own = true; map.flyTo({ center: [b, a], zoom, duration: 1100 }); } set(a, b); };
@@ -331,18 +330,10 @@ function addressMap(me) { // the pin stays in the middle and the map moves under
     if (map) { const el = document.createElement('div'); el.className = 'me'; dot?.remove(); dot = new map.ml.Marker({ element: el }).setLngLat([b, a]).addTo(map); }
     fly(a, b, acc > 400 ? 15.5 : 17.8); toast(acc > 150 ? 'This is only roughly your place. Move the map until the pin is on your gate.' : 'Found you. Check that the pin is on your gate.');
   });
-  const pf = $('#pq'), hits = $('#phits'); let list = [], q = 0;
-  const draw = (l, none) => { list = l; hits.innerHTML = l.map((p, i) => `<button type="button" class="rowhit" data-hit="${i}">${icon(SPOT[p.kind] || 'map-pin')}<span><b>${esc(p.name)}</b>${p.hi ? ` <span class="soft">${esc(p.hi)}</span>` : ''}<br><span class="soft small">${esc([p.area, 'Nanded'].filter(Boolean).join(', '))}</span></span></button>`).join('') || (none ? '<p class="soft small">Nothing found. Try your area name, or a landmark near you.</p>' : ''); };
-  const look = async (deep) => { const t = pf.value.trim().replace(/[/?#%]/g, ' ').slice(0, 80), n = ++q; if (t.length < 2) return popular(); const r = await api(`/api/${deep && t.length > 2 ? 'find-place' : 'city-search'}/${encodeURIComponent(t)}`).catch((e) => { if (deep) oops(e.message); return { places: [] }; }); if (n === q && pf.isConnected) draw(r.places, true); };
-  pf.oninput = () => { clearTimeout(ask1); $('#pwipe').hidden = !pf.value; ask1 = setTimeout(look, 130); };
-  const popular = () => { if (document.activeElement !== pf) return draw([]); draw(POPULAR.map(([name, lat, lng]) => ({ name, lat, lng, kind: 'area', area: '' }))); hits.insertAdjacentHTML('afterbegin', '<p class="soft small">Known places in Nanded</p>'); };
-  pf.onfocus = () => { if (!pf.value) popular(); }; pf.onblur = () => setTimeout(() => { if (!pf.value && document.activeElement !== pf) draw([]); }, 180);
-  pf.onkeydown = (e) => { if (e.key === 'Enter') { e.preventDefault(); clearTimeout(ask1); if (list.length) pick(0); else look(true); } else if (e.key === 'Escape') draw([]); };
-  $('#pwipe').onclick = () => { pf.value = ''; $('#pwipe').hidden = true; q++; draw([]); pf.focus(); };
-  const pick = (i) => { const p = list[i]; q++; draw([]); pf.value = p.name; pf.blur(); fly(p.lat, p.lng, p.kind === 'area' || p.kind === 'village' || p.kind === 'road' ? 16.2 : 17.6); };
-  hits.onclick = (x) => { const b = x.target.closest('[data-hit]'); if (b) pick(+b.dataset.hit); };
+  const box = placeSearch({ input: $('#pq'), hits: $('#phits'), wipe: $('#pwipe'), known: POPULAR, at: () => pos.lat === null ? null : [pos.lat, pos.lng], here: ([a, b]) => fly(a, b, 17.8), found: (a, b) => { if (!map || map.inCity(a, b)) fly(a, b, 17.8); },
+    pick: (p) => fly(p.lat, p.lng, ['area', 'village', 'road'].includes(p.kind) ? 16.2 : 17.8), drop: () => toast('Move the map until the pin is on your gate', null, 'info'), add: (t) => { const c = map?.getCenter?.(); tipForm('add', { name: t, kind: 'hall', lat: c?.lat ?? shop.lat ?? 19.16, lng: c?.lng ?? shop.lng ?? 77.31 }); } });
   if (pos.lat !== null) name();
-  return { pos, end() { clearTimeout(wait); clearTimeout(ask1); map?.remove(); }, ready() { if (pos.lat !== null && !pos.bad) return true; $('.amap').scrollIntoView({ block: 'start', behavior: 'smooth' }); toast(pos.bad ? 'We do not deliver at this pin. Move it to your gate.' : 'Set the pin on your gate first', null, 'info'); return false; } };
+  return { pos, end() { clearTimeout(wait); box.end(); map?.remove(); }, ready() { if (pos.lat !== null && !pos.bad) return true; $('.amap').scrollIntoView({ block: 'start', behavior: 'smooth' }); toast(pos.bad ? 'We do not deliver at this pin. Move it to your gate.' : 'Set the pin on your gate first', null, 'info'); return false; } };
 }
 function addressPage(id) {
   const pinned = id ? null : store.get('pinned', null); store.set('pinned', null);
@@ -354,18 +345,26 @@ function addressPage(id) {
     <form class="asheet stack"><h2>${id ? 'Change address' : 'Where should we deliver?'}</h2>
       <div class="aplace">${icon('map-pin')}<span><b id="near">${esc(a.lat ? 'Checking the place' : 'Move the map to your home')}</b><br><span id="near2" class="soft small"></span><br><span id="far" class="small"></span></span></div>
       <label class="f">House number, floor, building<input name="house" required data-need="The rider needs your house or flat number" minlength="2" maxlength="160" autocomplete="address-line1" placeholder="24/B, first floor, Sai Apartment" value="${esc(a.house || a.address)}"></label>
+      <div class="two"><label class="f">Street or gali<input name="street" maxlength="80" autocomplete="address-line2" value="${esc(a.street)}"></label><label class="f">Area or colony<input name="area" maxlength="80" value="${esc(a.area)}"></label></div>
+      <div class="two"><label class="f">Landmark close to you<input name="mark" maxlength="80" placeholder="Opposite the water tank" value="${esc(a.mark)}"></label><label class="f">PIN code<input name="pin" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="postal-code" value="${esc(a.pin)}"></label></div>
+      <p class="soft small" id="filled" hidden>We filled these from the map. Please check them.</p>
+      <label class="f">How to find your door (optional)<input name="tell" maxlength="160" placeholder="Blue gate, second lane after the temple" value="${esc(a.tell)}"></label>
       <fieldset class="who"><legend>Who will take the order?</legend><label><input type="radio" name="who" value="me" ${other ? '' : 'checked'}>Me</label><label><input type="radio" name="who" value="other" ${other ? 'checked' : ''}>Someone else</label></fieldset>
       <div class="two"><label class="f">Name<input name="name" autocomplete="name" required minlength="2" maxlength="60" value="${esc(who.name)}"></label><label class="f">Mobile number${tel(who.phone)}</label></div>
       <div class="chips" role="group" aria-label="Save as">${Object.entries(LABELS).map(([l, i]) => `<button type="button" class="chip" data-label="${l}" aria-pressed="${l === label}">${icon(i)}${l}</button>`).join('')}</div>
       <div class="asave"><button class="btn wide">Save address</button>${id ? '<button type="button" class="btn danger wide" id="drop">Delete this address</button>' : ''}</div></form></main>`;
-  let as = label; const m = addressMap(a), f = $('form', app);
+  let as = label; const f = $('form', app), own = new Set(['street', 'area', 'mark', 'pin'].filter((k) => a[k] !== undefined && a.house)); // what the customer typed is never changed by the map
+  const m = addressMap(a, (r) => { if (r.inside === false || r.street === undefined) return; for (const [k, v] of [['street', r.street], ['area', r.area], ['mark', r.near], ['pin', r.pin]]) if (!own.has(k)) f.elements[k].value = v || ''; $('#filled').hidden = own.size > 3; });
+  f.addEventListener('input', (e) => { if (['street', 'area', 'mark', 'pin'].includes(e.target.name)) own.add(e.target.name); });
   f.addEventListener('click', (e) => { const b = e.target.closest('[data-label]'); if (!b) return; as = b.dataset.label; f.querySelectorAll('[data-label]').forEach((x) => x.setAttribute('aria-pressed', x === b)); });
   f.addEventListener('change', (e) => { if (e.target.name !== 'who') return; const me = e.target.value === 'me'; f.elements.name.value = me ? mine.name : ''; f.phone.value = me ? nicePhone(mine.phone) : ''; [f.elements.name, f.phone].forEach((i) => mark(i)); if (!me || !mine.name) f.elements.name.focus(); });
-  f.onsubmit = (e) => {
+  f.onsubmit = async (e) => {
     e.preventDefault(); if (!m.ready()) return;
-    const { who: _, ...v } = Object.fromEntries(new FormData(f)); v.phone = digits(v.phone);
-    v.house = v.house.trim(); v.address = (/nanded/i.test(v.house) ? v.house : [v.house, m.pos.near || 'Nanded'].join(', ')).slice(0, 300);
-    const { bad, ...at } = m.pos, n = { ...a, ...v, ...at, label: as, id: a.id || newId() };
+    const { who: _, ...v } = Object.fromEntries([...new FormData(f)].map(([k, x]) => [k, x.trim()])); v.phone = digits(v.phone);
+    const said = v.house.toLowerCase(), parts = [v.street, v.area, v.mark && (/^(near|opp|behind|beside|next)/i.test(v.mark) ? v.mark : `near ${v.mark}`)].filter((x) => x && !said.includes(x.toLowerCase()));
+    v.address = [v.house, ...parts, [/nanded/i.test(v.house) ? '' : 'Nanded', v.pin && !said.includes(v.pin) ? v.pin : ''].filter(Boolean).join(' ')].filter(Boolean).join(', ').slice(0, 300);
+    const { bad, sure, ...at } = m.pos; if (!sure && !await gateCheck({ ...v, ...at })) { $('.amap').scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
+    const n = { ...a, ...v, ...at, near: undefined, sure: 1, label: as, id: a.id || newId() };
     places = a.id ? places.map((x) => x.id === a.id ? n : x) : [n, ...places].slice(0, 20);
     savePlaces(); store.set('here', n.id); reqId = null; toast('Address saved'); goBack();
   };
@@ -403,9 +402,10 @@ function checkout() {
   f.onsubmit = (e) => {
     e.preventDefault(); const me = place(); if (!me) { location.hash = '#address'; return; }
     busy(e.submitter || $('#place'), async () => {
+      if (!me.sure) { if (!await gateCheck(me)) { location.hash = '#address/' + me.id; return; } places = places.map((x) => x.id === me.id ? { ...x, sure: 1 } : x); savePlaces(); }
       reqId = reqId || newId();
       try {
-        const r = await api('/api/orders', { name: me.name, phone: me.phone, address: me.address, lat: me.lat, lng: me.lng, slot: draft.slot, note: [...(draft.tell || []), draft.note].filter(Boolean).join('. ').slice(0, 200), method: draft.method, gali: galiOn() ? gali.code : undefined, total: bill().total, coupon: bill().off ? coupon.code : undefined, gullak: bill().pot || undefined, reqId, items: lines().map((l) => ({ id: l.p.id, qty: l.qty })) });
+        const r = await api('/api/orders', { name: me.name, phone: me.phone, address: me.address, lat: me.lat, lng: me.lng, slot: draft.slot, note: [me.tell, ...(draft.tell || []), draft.note].filter(Boolean).join('. ').slice(0, 200), method: draft.method, gali: galiOn() ? gali.code : undefined, total: bill().total, coupon: bill().off ? coupon.code : undefined, gullak: bill().pot || undefined, reqId, items: lines().map((l) => ({ id: l.p.id, qty: l.qty })) });
         store.set('orders', [r.token, ...store.get('orders', []).filter((t) => t !== r.token)].slice(0, 50));
         const paid = bill(), vs0 = { mrp: paid.saved, ride: galiFree() && paid.sub < shop.freeAbove ? shop.fee : 0 }; store.set('saves', { ...store.get('saves', {}), [r.token]: vs0 }); if (galiOn()) store.set('galiDone', [gali.code, ...galiDone()].slice(0, 20));
         store.set('bought', [...new Set([...lines().map((l) => l.p.id), ...store.get('bought', [])])].slice(0, 30));
@@ -596,7 +596,7 @@ function broken(e) { // never leave the customer with an empty page
   $('#re').onclick = () => { try { localStorage.removeItem('shop'); } catch { /* private mode */ } location.replace('/'); location.reload(); };
 }
 function pages(h) {
-  if (h === '#cart') cartPage(); else if (h === '#checkout') checkout(); else if (h === '#address') addressPage(); else if (h.startsWith('#address/')) addressPage(h.slice(9)); else if (h === '#orders') ordersPage(); else if (h === '#search') searchPage(); else if (h === '#dishes') dishesPage(); else if (h === '#calendar') calendarPage(); else if (h === '#menu') menuPage(); else if (/^#(dish|cook|compare|gyan)\b/.test(h)) { const [k, a = '', b = ''] = h.slice(1).split('/').map(decodeURIComponent); ({ dish: dishPage, cook: cookPage, compare: comparePage, gyan: gyanPage })[k](a, b); } else if (h === '#saved') savedPage(); else if (h === '#me') accountPage(); else if (h === '#news') newsPage(); else if (h === '#weekly') weeklyPage(); else if (h === '#map') mapPage(); else if (h === '#bhaav') bhaavPage(); else if (h === '#rasoi') kitchenPage(); else if (h === '#gullak') gullakPage(); else if (h === '#parchi') parchiPage(); else if (h === '#budget') budgetPage(); else if (h === '#gali') galiPage(); else if (h.startsWith('#gali/')) galiPage(h.slice(6).toUpperCase()); else if (h === '#hisaab') accountsPage(); else if (h === '#kyun') whyPage(); else if (h === '#all') listPage();
+  if (h === '#cart') cartPage(); else if (h === '#checkout') checkout(); else if (h === '#address') addressPage(); else if (h.startsWith('#address/')) addressPage(h.slice(9)); else if (h.startsWith('#map/')) mapPage(h.slice(5)); else if (h === '#orders') ordersPage(); else if (h === '#search') searchPage(); else if (h === '#dishes') dishesPage(); else if (h === '#calendar') calendarPage(); else if (h === '#menu') menuPage(); else if (/^#(dish|cook|compare|gyan)\b/.test(h)) { const [k, a = '', b = ''] = h.slice(1).split('/').map(decodeURIComponent); ({ dish: dishPage, cook: cookPage, compare: comparePage, gyan: gyanPage })[k](a, b); } else if (h === '#saved') savedPage(); else if (h === '#me') accountPage(); else if (h === '#news') newsPage(); else if (h === '#weekly') weeklyPage(); else if (h === '#map') mapPage(); else if (h === '#bhaav') bhaavPage(); else if (h === '#rasoi') kitchenPage(); else if (h === '#gullak') gullakPage(); else if (h === '#parchi') parchiPage(); else if (h === '#budget') budgetPage(); else if (h === '#gali') galiPage(); else if (h.startsWith('#gali/')) galiPage(h.slice(6).toUpperCase()); else if (h === '#hisaab') accountsPage(); else if (h === '#kyun') whyPage(); else if (h === '#all') listPage();
   else if (/^#(cat|col)\//.test(h)) listPage(h); else if (h.startsWith('#o/')) track(h.slice(3)); else home();
 }
 async function refresh() { // new prices and stock, without disturbing the page

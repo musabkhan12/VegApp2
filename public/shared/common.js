@@ -164,7 +164,7 @@ async function makeMap(el, lat, lng, zoom, opts = {}) { // the city map comes fr
     map.addControl(new ml.NavigationControl({ visualizePitch: tilt, showCompass: tilt }), opts.corner || 'top-right');
     map.ml = ml; map.inCity = city.inCity; map.city = city;
     map.on('style.load', () => { city.drawIcons(map).catch(() => {}); if (tilt) { map.setLayoutProperty('houses3d', 'visibility', 'visible'); } });
-    map.on('styleimagemissing', () => {});
+    city.hideNames(map); map.on('styleimagemissing', () => {});
     map.once('load', () => el.classList.remove('loading'));
     map.on('error', () => el.classList.remove('loading'));
     return map;

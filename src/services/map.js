@@ -3,7 +3,9 @@
 const { Bad, limit, ipOf, km } = require('../lib/helpers');
 const { city } = require('./map-data');
 const { findRoad, hasRoads } = require('./router');
-const { all, settings, one } = require('../db/connection');
+const { settings, one } = require('../db/connection');
+const P = require('./places');
+const { plain, sound } = require('./words');
 
 const places = new Map();
 let placeTurn = Promise.resolve(), waiting = 0;
@@ -12,13 +14,10 @@ const GEO = process.env.GEOCODER_URL ?? 'https://nominatim.openstreetmap.org';
 const CITY = { w: 77.2, s: 19.05, e: 77.42, n: 19.25, name: 'Nanded' };
 const inCity = (lat, lng) => lat >= CITY.s && lat <= CITY.n && lng >= CITY.w && lng <= CITY.e;
 const tileOf = city?.prepare('SELECT data FROM tiles WHERE z=? AND x=? AND y=?');
-const plain = (t) => String(t).toLowerCase().normalize('NFC').replace(/ee/g, 'i').replace(/oo/g, 'u').replace(/sh/g, 's').replace(/w/g, 'v').replace(/([a-z])\1/g, '$1').replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ').trim(); // so "shree nagar" also finds "Shri Nagar"
-const spots = city ? city.prepare('SELECT name,kind,lat,lng,weight FROM places').all().map((p) => { const [name, hi = ''] = p.name.split('|'); return { ...p, name, hi, key: ' ' + plain(`${name} ${hi}`) }; }) : [];
-const areaSpots = spots.filter((p) => p.kind === 'area' || p.kind === 'village'), marks = spots.filter((p) => p.weight > 80 || (!['area', 'village', 'road', 'shop', 'medical'].includes(p.kind) && p.weight >= 22 && /hospital|school|college|mandir|temple|gurud|masjid|church|station|stand|office|garden|park|stadium|police|statue|tower|bridge|hall|library/i.test(p.name))); // only names a rider will recognise
 /* Every lane has our own gali number, "G12" in "Shri Nagar", because free map data has the lines but no names. Counted by tools/nanded-2-build.py. */
 const M_LAT = 111000, M_LNG = 105000, CELL = .002, galis = [], grid = new Map();
 if (city?.prepare("SELECT 1 x FROM sqlite_master WHERE name='galis'").get()) for (const g of city.prepare('SELECT * FROM galis').all()) {
-  const line = JSON.parse(g.line), it = { area: g.area, no: g.no, len: g.len, homes: g.homes, joins: g.joins ? g.joins.split('|') : [], big: g.big, more: g.more ? g.more.split(',').map(Number) : [], lat: g.lat, lng: g.lng, line, key: ' ' + plain(`${g.area} g${g.no} gali ${g.no}`) };
+  const line = JSON.parse(g.line), it = { area: g.area, no: g.no, len: g.len, homes: g.homes, joins: g.joins ? g.joins.split('|') : [], big: g.big, more: g.more ? g.more.split(',').map(Number) : [], lat: g.lat, lng: g.lng, line, key: plain(g.area).split(' ').map(sound).join('') };
   galis.push(it);
   for (const part of line) for (let i = 1; i < part.length; i++) { // every small square of the map remembers the pieces of lane inside it
     const [a, b] = [part[i - 1], part[i]], x0 = Math.floor(Math.min(a[0], b[0]) / CELL), x1 = Math.floor(Math.max(a[0], b[0]) / CELL), y0 = Math.floor(Math.min(a[1], b[1]) / CELL), y1 = Math.floor(Math.max(a[1], b[1]) / CELL);
@@ -33,26 +32,26 @@ function galiAt(lat, lng, max = 45) { // the lane nearest to a point
   }
   return best;
 }
-const metres = (a, b, c, d) => Math.hypot((a - c) * 111000, (b - d) * 105000);
-const nearestOf = (list, lat, lng, max) => list.reduce((best, p) => { const d = metres(lat, lng, p.lat, p.lng); return d < best.d ? { p, d } : best; }, { p: null, d: max }).p;
+const metres = P.metres;
 function sendTile(res, z, x, y) {
   const row = tileOf?.get(z, x, y);
   const head = { 'Content-Type': 'application/x-protobuf', 'Cache-Control': 'public, max-age=2592000' };
   if (!row) { res.writeHead(204, head); return res.end(); }
   res.writeHead(200, { ...head, 'Content-Encoding': 'gzip', 'Content-Length': row.data.length }); res.end(row.data);
 }
-const ownNames = () => all('SELECT * FROM map_names ORDER BY id DESC'); // names the shop added itself
-const ownSpots = () => ownNames().map((n) => ({ ...n, kind: n.kind === 'gali' ? 'road' : n.kind, weight: 70, key: ' ' + plain(`${n.name} ${n.hi}`) }));
+const isArea = (p) => p.kind === 'area' || p.kind === 'village', isRoad = (p) => p.kind === 'road', ownRoad = (lat, lng) => P.near(lat, lng, 90, (p) => p.own && isRoad(p))[0]?.p;
+const ownNames = () => P.everything().filter((p) => p.own); // names the shop added or corrected itself
+const hiddenNames = () => P.hidden();
+const mark = (p) => P.SIGHTS.has(p.kind) && (p.own || p.weight >= 26) && p.name.length < 42; // only names a rider will recognise
 function around(lat, lng) { // what is at this point: colony, gali and what is close by
   if (!city || !inCity(lat, lng)) return { inside: false };
-  const own = ownSpots(), list = [...own, ...spots], d = (p) => Math.round(metres(lat, lng, p.lat, p.lng)), pick = (l, max, n) => l.map((p) => ({ p, d: d(p) })).filter((x) => x.d <= max).sort((a, b) => a.d - b.d).slice(0, n);
-  const area = pick(list.filter((p) => p.kind === 'area' || p.kind === 'village'), 1200, 1)[0]?.p, road = pick(list.filter((p) => p.kind === 'road'), 250, 1)[0]?.p, seen = new Set();
-  const near = pick(list.filter((p) => !['area', 'village', 'road'].includes(p.kind)), 700, 60).filter((x) => !seen.has(x.p.name) && seen.add(x.p.name)), kinds = {};
+  const area = P.near(lat, lng, 1200, isArea)[0]?.p, road = P.near(lat, lng, 250, isRoad)[0]?.p, seen = new Set();
+  const near = P.near(lat, lng, 700, (p) => !isArea(p) && !isRoad(p)).filter((x) => !seen.has(x.p.name) && seen.add(x.p.name)).slice(0, 60), kinds = {};
   for (const x of near) if (!kinds[x.p.kind]) kinds[x.p.kind] = x;
-  const close = [...near.slice(0, 3), ...['hospital', 'medical', 'school', 'temple', 'mosque', 'gurudwara', 'bank', 'bus'].map((k) => kinds[k]).filter(Boolean)];
-  const g = galiAt(lat, lng, 90), shop = settings(), own1 = own.filter((p) => p.kind === 'road').map((p) => ({ p, d: d(p) })).sort((a, b) => a.d - b.d)[0];
-  const gali = g && { no: g.no, area: g.area, len: g.len, homes: g.homes, joins: g.joins, more: g.more, line: g.line, name: own1 && own1.d < 90 ? own1.p.name : '' };
-  return { inside: true, area: g?.area || area?.name || '', road: road?.name || '', gali: gali || null, km: shop.lat === null ? null : +km(shop.lat, shop.lng, lat, lng).toFixed(1), within: shop.lat === null ? null : km(shop.lat, shop.lng, lat, lng) <= shop.radiusKm, near: [...new Set(close)].sort((a, b) => a.d - b.d).slice(0, 8).map((x) => ({ name: x.p.name, hi: x.p.hi || '', kind: x.p.kind, m: x.d, lat: x.p.lat, lng: x.p.lng })) };
+  const close = [...near.slice(0, 3), ...['hospital', 'medical', 'school', 'temple', 'mosque', 'gurudwara', 'church', 'vihara', 'bank', 'bus'].map((k) => kinds[k]).filter(Boolean)];
+  const g = galiAt(lat, lng, 90), shop = settings(), own = ownRoad(lat, lng), away = shop.lat === null ? null : km(shop.lat, shop.lng, lat, lng);
+  const gali = g && { no: g.no, area: g.area, len: g.len, homes: g.homes, joins: g.joins, more: g.more, line: g.line, name: own?.name || '' };
+  return { inside: true, area: g?.area || area?.name || '', road: road?.name || '', pin: P.pinAt(lat, lng), gali: gali || null, km: away === null ? null : +away.toFixed(1), within: away === null ? null : away <= shop.radiusKm, near: [...new Set(close)].sort((a, b) => a.m - b.m).slice(0, 8).map((x) => P.show(x.p, x.m)) };
 }
 async function sendPhoto(req, res, z, x, y) { // satellite pictures from Esri with the shop's own key. The key stays on the server.
   const { satKey } = settings(); if (!satKey) throw new Bad('Not found', 404); limit('sat:' + ipOf(req), 1500, 10 * 60e3);
@@ -62,22 +61,19 @@ async function sendPhoto(req, res, z, x, y) { // satellite pictures from Esri wi
   if (!r?.ok || !/^image\/(jpeg|png|webp)$/.test(type)) throw new Bad('The satellite picture did not load', 502);
   const buf = Buffer.from(await r.arrayBuffer()); res.writeHead(200, { 'Content-Type': type, 'Content-Length': buf.length, 'Cache-Control': 'private, max-age=86400' }); res.end(buf);
 }
-function citySearch(text) {
-  const words = plain(text).split(' ').filter((w) => w && w !== 'nanded'); if (!words.length) return [];
-  const areaOf = (p) => { const a = p.kind === 'area' || p.kind === 'village' ? null : nearestOf(areaSpots, p.lat, p.lng, 1500); return a && a.name !== p.name ? a.name : ''; };
-  const found = new Set(), num = /^g?(\d+)$/.exec(words.at(-1))?.[1];
+function citySearch(text, at) {
+  const words = plain(text).split(' ').filter((w) => w && w !== 'nanded'), num = /^g?(\d{1,3})$/.exec(words.at(-1))?.[1]; if (!words.length && !plain(text)) return { places: [], type: '', missing: false, more: [] };
   if (num && words.length > 1) { // "shri nagar g12" or "shrinagar gali 12"
-    const where = words.slice(0, -1).filter((w) => !/^g(ali|alli)?$/.test(w)), hit = where.length ? galis.filter((g) => g.no === +num && where.every((w) => g.key.includes(' ' + w))).slice(0, 5) : [];
-    if (hit.length) return hit.map((g) => ({ name: `Gali G${g.no}, ${g.area}`, hi: '', area: g.area, kind: 'road', lat: g.lat, lng: g.lng }));
+    const where = words.slice(0, -1).filter((w) => !/^g(ali|alli)?$/.test(w)).map(sound).join(''), hit = where ? galis.filter((g) => g.no === +num && g.key.startsWith(where)).slice(0, 5) : [];
+    if (hit.length) return { places: hit.map((g) => ({ id: '', name: `Gali G${g.no}, ${g.area}`, hi: '', ur: '', alt: [], area: g.area, address: '', pin: P.pinAt(g.lat, g.lng), kind: 'road', lat: g.lat, lng: g.lng, status: 'numbered', source: 'Our own gali number' })), type: 'road', missing: false, more: [] };
   }
-  return [...ownSpots(), ...spots].filter((p) => words.every((w) => p.key.includes(' ' + w))).sort((a, b) => b.weight - a.weight || a.name.length - b.name.length)
-    .filter((p) => { const k = p.key + p.lat.toFixed(2); return found.has(k) ? false : found.add(k); }).slice(0, 8).map((p) => ({ name: p.name, hi: p.hi, area: areaOf(p), kind: p.kind, lat: p.lat, lng: p.lng }));
+  return P.search(text, at);
 }
 async function placeName(req, lat, lng) {
   if (city && inCity(lat, lng)) {
-    const own = ownSpots(), a = nearestOf([...own.filter((p) => p.kind === 'area'), ...areaSpots], lat, lng, 1200), g = nearestOf(own.filter((p) => p.kind === 'road'), lat, lng, 90), m = nearestOf(marks, lat, lng, 220);
-    const n = galiAt(lat, lng);
-    return { text: [g?.name || (n && 'Gali G' + n.no), n?.area || a?.name, 'Nanded'].filter(Boolean).join(', '), near: m && m.name !== a?.name ? m.name : '', inside: true };
+    const n = galiAt(lat, lng), a = n?.area || P.near(lat, lng, 1200, isArea)[0]?.p.name || '', own = ownRoad(lat, lng), road = P.near(lat, lng, 60, isRoad)[0]?.p, m = P.near(lat, lng, 220, mark)[0]?.p;
+    const street = own?.name || (n && 'Gali G' + n.no) || road?.name || '';
+    return { text: [street, a, 'Nanded'].filter(Boolean).join(', '), near: m && m.name !== a ? m.name : '', street, area: a, pin: P.pinAt(lat, lng), inside: true };
   }
   if (city) return { text: 'Outside Nanded', near: '', inside: false };
   return outsidePlace(req, lat, lng);
@@ -124,7 +120,8 @@ async function roadFor(o) {
   return mine;
 }
 async function findPlace(req, text) { // the customer types an area or street and the map goes there
-  const own = citySearch(text); if (own.length || !GEO) return { places: own };
+  const own = citySearch(text); if (own.places.length || !GEO) return own;
+  const key = 'find:' + plain(text); if (places.has(key)) return { ...own, places: places.get(key) }; // the free service asks us to keep its answers
   limit('find:' + ipOf(req), 20, 10 * 60e3);
   if (waiting > 5) throw new Bad('The map search is busy. Try again in a moment.', 429);
   waiting++;
@@ -133,11 +130,12 @@ async function findPlace(req, text) { // the customer types an area or street an
     try {
       const r = await fetch(`${GEO}/search?format=jsonv2&limit=5&countrycodes=in${box}&q=${encodeURIComponent(text)}`, { signal: AbortSignal.timeout(6000), headers: { 'User-Agent': `sabzi-app/3 (${process.env.DOMAIN || 'local test'})`, 'Accept-Language': 'en' } });
       if (!r.ok) throw new Error();
-      return { places: (await r.json()).map((p) => ({ name: String(p.display_name), lat: Number(p.lat), lng: Number(p.lon) })) };
+      const l = (await r.json()).map((p) => { const [name, ...rest] = String(p.display_name).split(', '); return { id: '', name, hi: '', ur: '', alt: [], kind: 'place', area: '', address: rest.join(', '), pin: String(p.address?.postcode || ''), lat: Number(p.lat), lng: Number(p.lon), status: 'unverified', source: 'OpenStreetMap search' }; });
+      if (places.size > 5000) places.clear(); places.set(key, l); return { ...own, places: l };
     } catch { throw new Bad('The map search did not answer. Move the map by hand instead.', 502); } finally { waiting--; }
   });
   placeTurn = mine.catch(() => {}).then(() => new Promise((ok) => setTimeout(ok, 1100)));
   return mine;
 }
 
-module.exports = { CITY, sendTile, ownNames, around, sendPhoto, citySearch, placeName, roadFor, findPlace };
+module.exports = { CITY, inCity, sendTile, ownNames, hiddenNames, around, sendPhoto, citySearch, placeName, roadFor, findPlace };

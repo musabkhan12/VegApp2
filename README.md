@@ -103,6 +103,12 @@ Customer ek baar tokri banata hai: saaman, din, time aur pata. Har hafte (ya har
 - Rider: naye delivery ka alert.
 - Yeh free hai, koi account nahi chahiye. Phone par alerts ke liye website https par honi chahiye (computer par `localhost` chalta hai). iPhone par pehle app ko Home Screen par add karna padta hai.
 
+## Jagah ki list (Admin > Places)
+- App mein Nanded ki 3,283 jagah hain, free data se. Customer Hindi, Marathi, English ya Urdu mein dhoondh sakta hai. Galat spelling bhi chalti hai.
+- Har jagah par likha hota hai ki dukaan ne check ki hai ya nahi. **Admin > Places** mein jagah dhoondho, naam aur pin theek karo, "I have checked this place" chalu karo.
+- Jagah nahi mili to app andaza nahi lagata. Customer "Add this place" se bhejta hai, aap Admin > Places mein dekh kar map par daalte ho.
+- Band ho chuki jagah ko "Closed or wrong" se hatao. Baad mein wapas la sakte ho.
+
 ## Live map (Admin)
 
 Admin > Live map par saare khule order aur rider ek saath dikhte hain. Pin dabane par order khulta hai.

@@ -213,6 +213,27 @@ test('the Nanded map, its search and its place names work without any outside se
   const p = await call('/api/place/19.1491,77.3156'); assert.equal(p.inside, true); assert.match(p.near, /Hazur Sahib/);
   assert.equal((await call('/api/place/18.52,73.85')).inside, false);
 });
+test('places are found in four languages, with spelling mistakes, by type, near a point and by PIN code', async () => {
+  const get = (q, at = '') => call('/api/city-search/' + encodeURIComponent(q) + at), first = async (q) => (await get(q)).places[0];
+  for (const q of ['Shree Nagar', 'shrinagar', 'srinagr', 'श्रीनगर']) assert.equal((await first(q)).name, 'Shri Nagar', q);
+  for (const [q, kind] of [['Masjid', 'mosque'], ['مسجد ناندیڑ', 'mosque'], ['मंदिर', 'temple'], ['गुरुद्वारा नांदेड', 'gurudwara'], ['church', 'church'], ['बुद्ध विहार', 'vihara'], ['ہسپتال', 'hospital'], ['sabzi mandi', 'vegmarket'], ['फंक्शन हॉल', 'hall'], ['bus stop', 'bus']]) { const r = await get(q); assert.equal(r.type, kind, q); assert.ok(r.places.length && r.places.every((p) => p.kind === kind), q); }
+  const near = (await get('Masjid near my location', '/19.17605,77.3046')).places; assert.ok(near.length > 5 && near.every((p, i) => !i || p.m >= near[i - 1].m)); assert.equal((await get('hospital near me')).needPlace, true); assert.equal((await get('My locality', '/19.17605,77.3046')).here, true);
+  assert.equal((await get('hospital shri nagar')).around, 'Shri Nagar'); assert.ok((await get('431601')).places.some((p) => p.name === 'Vazirabad'));
+  for (const q of ['MK Function Hall', 'M K Function Hall', 'mk function hall nanded']) { const r = await get(q); assert.deepEqual([r.places, r.missing], [[], true], q); assert.ok(r.more.every((p) => p.kind === 'hall')); } // not in the data, so it is never guessed
+  const p = await first('Golden Function Hall'); for (const k of ['id', 'name', 'alt', 'kind', 'address', 'pin', 'lat', 'lng', 'source', 'status', 'updated']) assert.ok(k in p, k); assert.equal(p.status, 'unverified'); assert.equal((await call('/api/places/one/' + p.id)).name, p.name);
+  const box = await call('/api/places/box/77.30,19.15,77.32,19.17/hospital,mosque'); assert.ok(box.features.length > 5 && box.features.every((f) => /hospital|mosque/.test(f.properties.kind) && f.geometry.coordinates[0] <= 77.32)); assert.equal((await call('/api/places/box/70,19.15,77.32,19.17/hospital')).status, 400);
+});
+test('a customer adds or corrects a place, and only the shop can put it on the map, close it or bring it back', async () => {
+  const tip = { what: 'add', name: 'Zed Function Hall', kind: 'hall', lat: 19.1621, lng: 77.3122, note: 'Next to the tank' }, find = async (q) => (await call('/api/city-search/' + q)).places;
+  assert.equal((await call('/api/places/tip', { ...tip, lat: 18.5 })).status, 400); assert.equal((await call('/api/places/tip', { ...tip, pin: '12' })).status, 400); assert.equal((await call('/api/places/tip', { ...tip, kind: 'x' })).status, 400); assert.equal((await call('/api/places/tip', { ...tip, what: 'fix', id: 'nothing' })).status, 404);
+  assert.equal((await call('/api/places/tip', tip)).ok, true); assert.deepEqual(await find('zed hall'), []); assert.equal((await call('/api/admin/places')).status, 401);
+  let all = await call('/api/admin/places', null, admin); const t = all.tips.at(-1); assert.equal(t.name, tip.name); assert.equal((await call('/api/admin/place-tips/' + t.id, { ...tip, do: 'verified' })).status, 401);
+  await call('/api/admin/place-tips/' + t.id, { ...tip, alt: 'Zed Banquet, Zed Lawn', do: 'community' }, admin); let p = (await find('zed banquet'))[0]; assert.deepEqual([p.name, p.status, p.source, p.lat], [tip.name, 'community', 'Customer', tip.lat]); assert.equal((await call('/api/admin/place-tips/' + t.id, { do: 'no' }, admin)).status, 404);
+  await call('/api/admin/places', { ...p, alt: '', id: p.id, status: 'verified' }, admin); assert.equal((await find('zed hall'))[0].status, 'verified'); await call('/api/admin/places/close', { id: p.id }, admin); assert.deepEqual(await find('zed hall'), []);
+  const g = (await find('golden function hall'))[0]; await call('/api/admin/places', { ...g, alt: '', name: 'Golden Palace Hall', status: 'verified' }, admin); assert.deepEqual((await find('golden palace')).map((x) => [x.name, x.status]), [['Golden Palace Hall', 'verified']]); assert.ok((await call('/api/map-names')).hide.includes('Golden Function Hall'));
+  await call('/api/admin/places/close', { id: (await find('golden palace'))[0].id }, admin); assert.ok(!(await find('golden palace hall')).some((x) => /Golden/.test(x.name) && x.kind === 'hall')); all = await call('/api/admin/places', null, admin); assert.equal(all.closed.length, 1);
+  await call('/api/admin/places/open/' + all.closed[0].id, {}, admin); assert.equal((await find('golden function hall'))[0].name, 'Golden Function Hall');
+});
 test('alerts reach the right device, sealed so only that browser can read them', async () => {
   const got = [], box = http.createServer((q, r) => { const c = []; q.on('data', (x) => c.push(x)); q.on('end', () => { got.push({ url: q.url, auth: q.headers.authorization, body: Buffer.concat(c) }); r.writeHead(q.url === '/gone' ? 410 : 201); r.end(); }); }).listen(38126);
   const device = (url) => { const e = crypto.createECDH('prime256v1'), pub = e.generateKeys(), auth = crypto.randomBytes(16); return { e, pub, auth, sub: { endpoint: 'http://localhost:38126' + url, keys: { p256dh: pub.toString('base64url'), auth: auth.toString('base64url') } } }; };

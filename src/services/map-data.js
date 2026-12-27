@@ -5,7 +5,7 @@ const path = require('path');
 const { DatabaseSync } = require('node:sqlite');
 const { ROOT } = require('../config');
 
-const MAP = path.join(ROOT, 'map', 'nanded.db');
-const city = fs.existsSync(MAP) ? new DatabaseSync(MAP, { readOnly: true }) : null;
+const open = (name) => { const f = path.join(ROOT, 'map', name); return fs.existsSync(f) ? new DatabaseSync(f, { readOnly: true }) : null; };
+const city = open('nanded.db'), places = open('places.db'); // places.db is the searchable list, built by tools/nanded-3-places.py
 
-module.exports = { city };
+module.exports = { city, places };

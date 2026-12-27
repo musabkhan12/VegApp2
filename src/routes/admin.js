@@ -36,7 +36,7 @@ module.exports = [
     products: all('SELECT * FROM products ORDER BY active DESC,id'), coupons: all('SELECT * FROM coupons ORDER BY active DESC,code'),
     library: fs.readdirSync(path.join(PUBLIC, 'products')).filter((f) => f.endsWith('.webp')).map((f) => f.slice(0, -5)),
     riders: all('SELECT id,name,phone,active,loc_at FROM riders ORDER BY active DESC,name'),
-    weekly: all("SELECT * FROM weekly WHERE status<>'ended' ORDER BY status,next,id LIMIT 500").map(({ token, ...w }) => { const e = weeklyPrice(w); return { ...w, items: JSON.parse(w.items), total: e.total, missing: e.missing }; }), mapNames: ownNames(),
+    weekly: all("SELECT * FROM weekly WHERE status<>'ended' ORDER BY status,next,id LIMIT 500").map(({ token, ...w }) => { const e = weeklyPrice(w); return { ...w, items: JSON.parse(w.items), total: e.total, missing: e.missing }; }), mapNames: ownNames().map((n) => ({ ...n, id: n.own, kind: n.kind === 'road' ? 'gali' : n.kind, names: undefined })), placeTips: one("SELECT COUNT(*) n FROM place_tips WHERE status='open'").n,
     stories: stories(), galis: Object.fromEntries(all('SELECT id,code,place,need,free FROM galis WHERE at>?', Date.now() - 4 * DAY).map((g) => [g.id, { ...g, count: homes(galiOrders(g.id)) }])), rivalApps: RIVALS, rivalHours: RIVAL_HOURS, rivals: all('SELECT * FROM rivals'),
     issues: all("SELECT i.*,o.name,o.phone,o.customer_id FROM issues i JOIN orders o ON o.id=i.order_id ORDER BY i.status<>'open',i.at DESC LIMIT 60").map((x) => { const l = JSON.parse(x.items), its = itemsOf(x.order_id).filter((i) => l.includes(i.product_id)); return { ...x, items: its, most: its.reduce((a, i) => a + i.qty * i.price, 0) }; }),
     gullakOwed: one('SELECT COALESCE(SUM(amount),0) n FROM gullak').n,

@@ -1,5 +1,6 @@
 'use strict';
 const crypto = require('crypto');
+const P = require('../services/places');
 const { Bad, num, str, phone } = require('../lib/helpers');
 const { CITY } = require('../services/map');
 const { changeWeekly, tellWeekly, dayText } = require('../services/weekly');
@@ -25,11 +26,11 @@ module.exports = [
     changed(o); return { ok: true };
   }, 'admin'],
   ['POST', /^\/api\/admin\/map-names(?:\/(\d+))?$/, (req, res, b, id) => {
-    if (b.remove) { run('DELETE FROM map_names WHERE id=?', Number(id)); return { ok: true }; }
+    if (b.remove) { run('DELETE FROM map_names WHERE id=?', Number(id)); P.touch(); return { ok: true }; }
     const v = [str(b.name, 'name', 2, 60), str(b.hi ?? '', 'Marathi or Hindi name', 0, 60), String(b.kind), num(b.lat, 'map location', CITY.s, CITY.n, false), num(b.lng, 'map location', CITY.w, CITY.e, false)];
-    if (!['gali', 'area', 'shop', 'temple', 'mosque', 'school', 'hospital', 'office', 'hall', 'food'].includes(v[2])) throw new Bad('Choose what it is');
+    if (!['gali', 'area', 'shop', 'temple', 'mosque', 'school', 'hospital', 'office', 'hall', 'food', ...P.KINDS].includes(v[2])) throw new Bad('Choose what it is');
     if (one('SELECT COUNT(*) n FROM map_names').n >= 3000) throw new Bad('The map is full. Remove some names first.');
-    run('INSERT INTO map_names(name,hi,kind,lat,lng) VALUES(?,?,?,?,?)', ...v); return { ok: true };
+    run('INSERT INTO map_names(name,hi,kind,lat,lng,updated_at) VALUES(?,?,?,?,?,?)', ...v, Date.now()); P.touch(); return { ok: true };
   }, 'admin'],
   ['POST', /^\/api\/admin\/weekly\/(\d+)$/, (req, res, b, id) => {
     const w = one('SELECT * FROM weekly WHERE id=?', Number(id)); if (!w) throw new Bad('Weekly basket not found', 404); if (!['pause', 'resume', 'stop'].includes(b.do)) throw new Bad('Please try again');

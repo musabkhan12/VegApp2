@@ -344,6 +344,98 @@ Turn on location so customers can see you coming|लोकेशन चालू
 , {} km, about {} min|, {} किमी, क़रीब {} मिनट|, {} किमी, सुमारे {} मिनिटे
 Could not open|नहीं खुला|उघडले नाही
 Wrong number or PIN|नंबर या पिन ग़लत है|नंबर किंवा पिन चुकीचा आहे
+Colony|कॉलोनी|कॉलनी
+Village|गाँव|गाव
+Housing society|हाउसिंग सोसायटी|गृहनिर्माण सोसायटी
+Market|बाज़ार|बाजार
+Vegetable market|सब्ज़ी मंडी|भाजी मंडई
+Function hall|फंक्शन हॉल|मंगल कार्यालय
+Masjid or dargah|मस्जिद या दरगाह|मशीद किंवा दर्गा
+Mandir|मंदिर|मंदिर
+Masjid|मस्जिद|मशीद
+Gurudwara|गुरुद्वारा|गुरुद्वारा
+Church|चर्च|चर्च
+Buddha vihar|बुद्ध विहार|बुद्ध विहार
+College|कॉलेज|महाविद्यालय
+School|स्कूल|शाळा
+Hospital|अस्पताल|रुग्णालय
+Hotel or lodge|होटल या लॉज|हॉटेल किंवा लॉज
+Kirana shop|किराना दुकान|किराणा दुकान
+Bus stop|बस स्टॉप|बस थांबा
+Railway station|रेलवे स्टेशन|रेल्वे स्टेशन
+Government or public office|सरकारी या सार्वजनिक दफ़्तर|शासकीय किंवा सार्वजनिक कार्यालय
+Place|जगह|ठिकाण
+Checked by the shop|दुकान ने जाँचा है|दुकानाने तपासले आहे
+Added by a customer, not checked yet|ग्राहक ने जोड़ा, अभी जाँचा नहीं|ग्राहकाने जोडले, अजून तपासले नाही
+From free map data, not checked yet|मुफ़्त नक्शे से, अभी जाँचा नहीं|मोफत नकाशातून, अजून तपासले नाही
+Our own gali number|हमारा अपना गली नंबर|आमचा स्वतःचा गल्ली नंबर
+Source:|स्रोत:|स्रोत:
+. Updated: {}|. अपडेट: {}|. अपडेट: {}
+Use my location|मेरी लोकेशन लें|माझे लोकेशन वापरा
+To show what is near you|ताकि आपके पास की जगहें दिखें|म्हणजे तुमच्या जवळची ठिकाणे दिसतील
+We could not find “|हमें यह नहीं मिला: “|हे सापडले नाही: “
+It may be missing from our map. We never guess a place.|हो सकता है यह हमारे नक्शे में न हो। हम जगह का अंदाज़ा नहीं लगाते।|हे कदाचित आमच्या नकाशात नसेल. आम्ही ठिकाणाचा अंदाज लावत नाही.
+Addresses that name it|इन पतों में यह नाम है|या पत्त्यांमध्ये हे नाव आहे
+Did you mean|क्या आपका मतलब था|तुम्हाला हे म्हणायचे होते का
+Others of this type|इसी तरह की दूसरी जगहें|याच प्रकारची इतर ठिकाणे
+Drop a pin|पिन लगाएँ|पिन लावा
+Add this place|यह जगह जोड़ें|हे ठिकाण जोडा
+Share my location|मेरी लोकेशन भेजें|माझे लोकेशन पाठवा
+Recent searches|हाल की खोज|अलीकडचे शोध
+Near me|मेरे पास|माझ्या जवळ
+Near {}|{} के पास|{} जवळ
+Link copied. Send it to anyone.|लिंक कॉपी हो गया। किसी को भी भेजें।|लिंक कॉपी झाली. कोणालाही पाठवा.
+Share this place|यह जगह भेजें|हे ठिकाण पाठवा
+Copy this link|यह लिंक कॉपी करें|ही लिंक कॉपी करा
+Move the map until the pin is exactly on the place.|नक्शा खिसकाएँ, जब तक पिन ठीक उसी जगह पर न आ जाए।|पिन नेमकी त्या ठिकाणी येईपर्यंत नकाशा सरकवा.
+Name of the place|जगह का नाम|ठिकाणाचे नाव
+What is it?|यह क्या है?|हे काय आहे?
+Address (optional)|पता (ज़रूरी नहीं)|पत्ता (आवश्यक नाही)
+PIN code (optional)|पिन कोड (ज़रूरी नहीं)|पिन कोड (आवश्यक नाही)
+Correct this place|यह जगह ठीक करें|हे ठिकाण दुरुस्त करा
+Add a missing place|छूटी हुई जगह जोड़ें|राहिलेले ठिकाण जोडा
+The shop checks every tip before it goes on the map.|नक्शे पर आने से पहले दुकान हर जानकारी जाँचती है।|नकाशावर येण्यापूर्वी दुकान प्रत्येक माहिती तपासते.
+What is wrong?|क्या ग़लत है?|काय चुकले आहे?
+How can we find it? (optional)|हम इसे कैसे ढूँढें? (ज़रूरी नहीं)|आम्ही ते कसे शोधू? (आवश्यक नाही)
+Send to the shop|दुकान को भेजें|दुकानाला पाठवा
+Thank you. The shop will check it.|धन्यवाद। दुकान इसे जाँचेगी।|धन्यवाद. दुकान हे तपासेल.
+Is this your gate?|क्या यह आपका गेट है?|हे तुमचे गेट आहे का?
+The rider comes to this pin. A wrong pin means a late delivery.|राइडर इसी पिन पर आएगा। पिन ग़लत हुआ तो डिलीवरी में देर होगी।|रायडर याच पिनवर येईल. पिन चुकली तर डिलिव्हरीला उशीर होईल.
+Move the pin|पिन खिसकाएँ|पिन सरकवा
+Yes, this is my gate|हाँ, यही मेरा गेट है|हो, हेच माझे गेट आहे
+Move the map until the pin is on your gate|नक्शा खिसकाएँ, जब तक पिन आपके गेट पर न आ जाए|पिन तुमच्या गेटवर येईपर्यंत नकाशा सरकवा
+Street or gali|सड़क या गली|रस्ता किंवा गल्ली
+Area or colony|इलाक़ा या कॉलोनी|परिसर किंवा कॉलनी
+Landmark close to you|पास की पहचान वाली जगह|जवळची ओळखीची जागा
+Opposite the water tank|पानी की टंकी के सामने|पाण्याच्या टाकीसमोर
+PIN code|पिन कोड|पिन कोड
+We filled these from the map. Please check them.|ये हमने नक्शे से भरे हैं। कृपया जाँच लें।|हे आम्ही नकाशातून भरले आहे. कृपया तपासा.
+How to find your door (optional)|आपका दरवाज़ा कैसे मिलेगा (ज़रूरी नहीं)|तुमचे दार कसे सापडेल (आवश्यक नाही)
+Blue gate, second lane after the temple|नीला गेट, मंदिर के बाद दूसरी गली|निळे गेट, मंदिरानंतर दुसरी गल्ली
+Masjid, mandir, hospital, gali|मस्जिद, मंदिर, अस्पताल, गली|मशीद, मंदिर, दवाखाना, गल्ली
+Places of worship|पूजा और इबादत की जगहें|प्रार्थनास्थळे
+Function halls|फंक्शन हॉल|मंगल कार्यालये
+Kirana and shops|किराना और दुकानें|किराणा आणि दुकाने
+Markets|बाज़ार|बाजार
+Colonies and societies|कॉलोनी और सोसायटी|कॉलनी आणि सोसायटी
+Bus and train|बस और ट्रेन|बस आणि रेल्वे
+Offices and police|दफ़्तर और पुलिस|कार्यालये आणि पोलीस
+Banks and ATMs|बैंक और एटीएम|बँका आणि एटीएम
+Hotels|होटल|हॉटेल
+Also called|दूसरा नाम|दुसरे नाव
+Locality|इलाक़ा|परिसर
+City|शहर|शहर
+Position|नक्शे पर जगह|नकाशावरील स्थान
+{} (most places here)|{} (यहाँ ज़्यादातर जगहों का)|{} (इथल्या बहुतेक ठिकाणांचा)
+Show me the way|रास्ता दिखाएँ|रस्ता दाखवा
+Share|भेजें|पाठवा
+Something is wrong|कुछ ग़लत है|काहीतरी चुकले आहे
+Add a place here|यहाँ जगह जोड़ें|इथे ठिकाण जोडा
+Tap the place on the map|नक्शे पर उस जगह को दबाएँ|नकाशावर त्या ठिकाणी टॅप करा
+A PIN code has 6 digits|पिन कोड में 6 अंक होते हैं|पिन कोडमध्ये 6 अंक असतात
+Please check: map location. Our map covers only Nanded.|कृपया नक्शे पर जगह जाँचें। हमारा नक्शा सिर्फ़ नांदेड़ का है।|कृपया नकाशावरील जागा तपासा. आमचा नकाशा फक्त नांदेडचा आहे.
+This place is not on our map any more|यह जगह अब हमारे नक्शे पर नहीं है|हे ठिकाण आता आमच्या नकाशावर नाही
+Next: {}|अगली डिलीवरी: {}|पुढची डिलिव्हरी: {}
 Home|होम|होम
 Only {} packs of {} left today|आज {2} के सिर्फ़ {1} पैक बचे हैं|आज {2} चे फक्त {1} पॅक उरले आहेत
 {} removed|{} हटाया|{} काढले

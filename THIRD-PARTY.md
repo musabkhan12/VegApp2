@@ -4,6 +4,7 @@
 |---|---|---|
 | Map display (MapLibre GL JS 6.23.1) | BSD-3-Clause | https://github.com/maplibre/maplibre-gl-js |
 | Nanded map file (map/nanded.db), release 2026-12-16.0 | ODbL for roads, water and buildings. CDLA-Permissive-2.0 and similar open licences for places. Credit required | https://overturemaps.org and https://docs.overturemaps.org/attribution/ |
+| List of places (map/places.db), same release | CDLA-Permissive-2.0 (Meta, Microsoft and others), Apache-2.0 (Foursquare), CC0-1.0 (AllThePlaces), ODbL (OpenStreetMap). The source is kept with every place | https://docs.overturemaps.org/attribution/ |
 | Map data and street names | ODbL, credit required | https://www.openstreetmap.org/copyright |
 | Icons (Lucide) | ISC | https://lucide.dev |
 | Font (Anek Latin and Anek Devanagari, by Ek Type) | SIL Open Font License 1.1 | https://github.com/EkType/Anek |

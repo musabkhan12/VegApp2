@@ -8,6 +8,10 @@ const { run, one, db, tx, all } = require('./connection');
 
 const addStarter = (p, active) => run('INSERT INTO products(name,hindi,category,emoji,size,unit,price,cost,stock,active,img,about,tip) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)',
   p[0], p[1], p[2], p[3], p[4], p[5], p[6], Math.round(p[6] * 0.7), 40, active, `p/${p[7]}.webp`, p[8], p[9]);
+if (one('PRAGMA user_version').user_version === 8) { // before the list of places
+  const copy = path.join(DATA, 'before-v9.db');
+  if (!fs.existsSync(copy)) db.prepare('VACUUM INTO ?').run(copy);
+}
 if (one('PRAGMA user_version').user_version < 1 && one('SELECT 1 x FROM products LIMIT 1')) { // keep a copy of the old data first
   const copy = path.join(DATA, 'before-update.db');
   if (!fs.existsSync(copy)) db.prepare('VACUUM INTO ?').run(copy);
@@ -91,3 +95,10 @@ if (one('PRAGMA user_version').user_version < 7) tx(() => db.exec(`CREATE TABLE 
   ALTER TABLE orders ADD COLUMN gali_id INTEGER REFERENCES galis(id) ON DELETE SET NULL;
   CREATE INDEX orders_gali ON orders(gali_id); PRAGMA user_version=7;`));
 if (one('PRAGMA user_version').user_version < 8) tx(() => { if (!all('PRAGMA table_info(customers)').some((c) => c.name === 'verified')) db.exec('ALTER TABLE customers ADD COLUMN verified INTEGER NOT NULL DEFAULT 0'); db.exec('PRAGMA user_version=8;'); });
+if (one('PRAGMA user_version').user_version < 9) tx(() => db.exec(`ALTER TABLE map_names ADD COLUMN base TEXT; ALTER TABLE map_names ADD COLUMN alt TEXT NOT NULL DEFAULT ''; ALTER TABLE map_names ADD COLUMN ur TEXT NOT NULL DEFAULT '';
+  ALTER TABLE map_names ADD COLUMN address TEXT NOT NULL DEFAULT ''; ALTER TABLE map_names ADD COLUMN pin TEXT NOT NULL DEFAULT ''; ALTER TABLE map_names ADD COLUMN source TEXT NOT NULL DEFAULT 'Shop';
+  ALTER TABLE map_names ADD COLUMN status TEXT NOT NULL DEFAULT 'verified'; ALTER TABLE map_names ADD COLUMN hidden INTEGER NOT NULL DEFAULT 0; ALTER TABLE map_names ADD COLUMN updated_at INTEGER NOT NULL DEFAULT 0;
+  CREATE UNIQUE INDEX map_names_base ON map_names(base) WHERE base IS NOT NULL;
+  CREATE TABLE IF NOT EXISTS place_tips(id INTEGER PRIMARY KEY, at INTEGER NOT NULL, what TEXT NOT NULL, place_id TEXT, name TEXT NOT NULL, kind TEXT NOT NULL, address TEXT NOT NULL DEFAULT '', pin TEXT NOT NULL DEFAULT '', lat REAL NOT NULL, lng REAL NOT NULL,
+    note TEXT NOT NULL DEFAULT '', customer_id INTEGER REFERENCES customers(id) ON DELETE SET NULL, status TEXT NOT NULL DEFAULT 'open', done_at INTEGER);
+  CREATE INDEX IF NOT EXISTS place_tips_status ON place_tips(status,id); PRAGMA user_version=9;`));

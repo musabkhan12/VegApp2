@@ -1,7 +1,7 @@
 // The app opens instantly from the phone and checks for a newer version in the background.
 // Prices and orders always come live from the server.
-const CACHE = 'shop-v100', MEDIA = 'media-v6';
-const SHELL = ['/', '/admin', '/rider', ...['style.css', 'staff.css', 'i18n.js', 'common.js', 'art.js', 'city.js', 'calendar.js'].map((f) => '/shared/' + f), ...['app', 'login', 'weekly', 'map-page', 'kitchen', 'extras', 'recipes', 'cook'].map((f) => `/customer/${f}.js`), '/lang/en.js', '/lang/hi.js', '/lang/mr.js', '/admin/admin.js', '/rider/rider.js', ...['anek-latin', 'anek-rupee', 'anek-devanagari'].map((f) => `/vendor/${f}.woff2`), '/icons/ui.svg'];
+const CACHE = 'shop-v110', MEDIA = 'media-v6';
+const SHELL = ['/', '/admin', '/rider', ...['style.css', 'staff.css', 'i18n.js', 'common.js', 'art.js', 'city.js', 'places.js', 'calendar.js'].map((f) => '/shared/' + f), ...['app', 'login', 'weekly', 'map-page', 'kitchen', 'extras', 'recipes', 'cook'].map((f) => `/customer/${f}.js`), '/lang/en.js', '/lang/hi.js', '/lang/mr.js', '/admin/admin.js', '/rider/rider.js', ...['anek-latin', 'anek-rupee', 'anek-devanagari'].map((f) => `/vendor/${f}.woff2`), '/icons/ui.svg'];
 const isShell = (p) => SHELL.includes(p);
 self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then((c) => Promise.all(SHELL.map((u) => fetch(u, { cache: 'no-cache' }).then((r) => r.ok && c.put(u, r)))))); });
 self.addEventListener('activate', (e) => e.waitUntil((async () => {

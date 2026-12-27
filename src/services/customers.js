@@ -14,6 +14,7 @@ const mine = (c) => ({ user: { name: c.name, phone: c.phone, reset: !!c.reset, n
 const saved = (id) => one('SELECT COALESCE(SUM(amount),0) n FROM gullak WHERE customer_id=?', id).n;
 const putIn = (customer, amount, why, order) => run('INSERT INTO gullak(customer_id,at,amount,why,order_id) VALUES(?,?,?,?,?)', customer, Date.now(), amount, why, order);
 const placeFrom = (a) => ({ id: str(a?.id, 'address', 1, 64), label: str(a.label ?? 'Home', 'Label', 0, 20), name: str(a.name, 'name', 2, 60), phone: phone(a.phone),
-  address: str(a.address, 'house number and address', 8, 300), lat: num(a.lat, 'map location', -90, 90, false), lng: num(a.lng, 'map location', -180, 180, false) });
+  address: str(a.address, 'house number and address', 8, 300), lat: num(a.lat, 'map location', -90, 90, false), lng: num(a.lng, 'map location', -180, 180, false),
+  ...Object.fromEntries(Object.entries({ house: 160, street: 80, area: 80, mark: 80, pin: 6, tell: 160 }).map(([k, n]) => [k, str(a[k] ?? '', 'address', 0, n)])), sure: a.sure ? 1 : 0 }); // the parts of the address, and if the customer confirmed the gate
 
 module.exports = { NO_PW, customerOf, mine, saved, putIn, placeFrom };
